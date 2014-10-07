@@ -1,5 +1,3 @@
-# Awakening to the Universe
-
 Throughout the course of our lives, the spirit of youth slowly fades into systematic complexity. A vivacious and wandering spirit once full of colour and life becomes a dull monotonous tone. Long forgotten are the days where moments had the weight of the universe. Far gone are the romantic melodies of the curious mind. And most of all; the beautify of the simple is lost in the blaring static.
 
 The voices that flood our lives and govern our thoughts now drown out our own imaginations. There is but one voice that rings out against the clutter, one song that rises against the faded grey. The cure for a fading world, a call for enterprise and excitement, the experience.
@@ -36,3 +34,7 @@ The universe is not merely all around us. The universe is not merely found withi
 
 
 Then, and only then, can you understand the universe.
+
+---
+
+See: [The Universe](https://vimeo.com/100541681) on Vimeo.
