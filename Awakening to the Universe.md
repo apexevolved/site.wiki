@@ -37,4 +37,4 @@ Then, and only then, can you understand the universe.
 
 ---
 
-See: [The Universe](https://vimeo.com/100541681) on Vimeo.
+Written by Ian Watt, from [The Universe](https://vimeo.com/100541681) on Vimeo.
