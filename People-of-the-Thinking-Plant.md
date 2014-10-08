@@ -1,3 +1,7 @@
+# peirspapres
+
+<sup>(thinking-type-of-plant-type-of-person, noun)</sup>
+
 * Homeworld
 	* Gravity is 1.2 Earth normal.
 	* The planetary radius is 0.85 Earth's.
