@@ -6,7 +6,7 @@
 # Universe
 
 * [People of the Thinking Plant](./People-of-the-Thinking-Plant), one of the extraterrestrial races.
-
+* [Dreamer](./Dreamer), a story of becoming an avatar, by Willow.
 
 # Fiction
 
