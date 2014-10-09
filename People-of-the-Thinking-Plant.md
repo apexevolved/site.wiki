@@ -2,16 +2,16 @@
 
 <sup>(thinking-type-of-plant-type-of-person, noun)</sup>
 
-* Homeworld
+* **Homeworld:** Kratedlunras (origin-type-of-homeworld-type-of-moon, noun)
 	* Gravity is 1.2 Earth normal.
 	* The planetary radius is 0.85 Earth's.
 	* Mass is 1.02 Earth-standard, indicating a planetoid of substantial density.
 	* Inclined at 41 degrees with a semi-major axis of 0.004 AU from its parent body.
 	* 0.63 of the surface is water.
-	* Orbiting a pre-stellar gas giant:
+	* Orbiting Kragapcyplinis, a pre-stellar gas giant:
 		* Planetary radius 12.4 Earth.
 		* 4 AU from the primary.
-	* Around a Class M0V main sequence red dwarf.
+	* Itself orbiting Xu'esolris, a Class M0V main sequence red dwarf.
 		* 0.62 solar mass.
 		* 0.60 solar radius.
 		* 0.075 solar luminosity.
