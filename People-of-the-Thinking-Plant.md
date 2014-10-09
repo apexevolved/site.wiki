@@ -47,7 +47,7 @@ Stories of Pafmunjes are sparse, with only one reported visitation or vision of 
 
 > "The Mother of All Things created the People of the Thinking Plant in her image.  We are all her dream."
 
-In what time researchers were able to get with Sailces first-hand, the stories told surrounding the creation of the universe were the most difficult to grasp.  We're pretty sure if things happened this way all of existence is a paradox.  The lowly Technical Assistant, Class 2 attempting to write this summary is, ironically, at a loss of where to begin.  We'll go with the biblical approach.
+In what time researchers were able to get with Sailces first-hand, the stories told surrounding the creation of the universe were the most difficult to grasp.  We're pretty sure if things happened this way all of existence is a paradox.  The lowly Technical Assistant, Class 2 attempting to write this summary is, ironically, at a loss of where to begin.
 
 There was once a girl.  Or will be.  Or is.  Their language can define things so precisely, yet they so rarely actually choose to.  I'll stick with past tense since the universe exists, after all.
 
