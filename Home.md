@@ -1,6 +1,6 @@
 # Rules
 
-* [Character Creation] guidelines
+* [Character Creation](./Character-Creation) guidelines
 * The [Effects of Gamma](./Effects-of-Gamma)
 
 
