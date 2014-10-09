@@ -37,6 +37,8 @@ Peirspapres worship a god, Pafmunjes (the Father of All Things), and a goddess, 
 
 Stories of Pafmunjes are sparse, with only one reported visitation or vision of him.  Avatar Rijyjimcas ("Silver Bough") was the first to tell of encountering a being whose skin was that of a cloudless, moonless night, stars and galaxies afire.  Stories of Mammu'es are far more common by comparison.
 
+An entire caste of their people is dedicated to the preservation of knowledge and the teaching of the wisdom imparted by the Mother.  Their duties fall into the standard clerical range, though more in the buddhist sense.  They ascribe to the philosophy that the ultimate goal of life is to know the universe and attain enlightenment or "completeness of the soul".  Members of this caste will often go on pilgrimages to further broaden their own knowledge, accepting various day jobs, by generally helping all those they encounter who are in need of aid, or by performing acts that enrich the lives of others to help them on their own path to enlightenment, referred to as "worthy acts".
+
 ### Creation
 
 > .i goi mammu'e  
@@ -57,13 +59,9 @@ And that, Sailces said, is when the universe began.  You can see why this gets a
 
 During his transformation the big bang and all subsequent events unfolded.  The girl went along for a ride through all of time and space, and was apparently not fully prepared to witness all of existence.  Her physical form developed some characteristic features—distinctive eyes and hair, I'm told—and during the experience the two had an extensive hand in the development of the universe.  Afterwords all knowledge of their lives on Earth vanished, as if they never existed.
 
-After the creation of the universe the Father as they call him all but disappeared from sight, playing less of detail-oriented role in the development of affairs, though apparently he still watches over the "big picture" of deep time.  The Mother, the entity the girl became, however, seems to interact quite frequently with the universe.  Sailces was quite matter-of-fact about saying she had met her goddess on several occasions and that her entire species was guided to intelligence by the Mother millions of years ago.
+After the creation of the universe the Father as they call him all but disappeared from sight, playing less of detail-oriented role in the development of affairs, though apparently he still watches over the "big picture" of deep time.  The Mother, the entity the girl became, however, seems to interact quite frequently with the universe; at least once per seasonal cycle of their homeworld.
 
-Avatars of the Mother, apparently, are hand-picked by their namesake.  See the IRFC-11897-2 supplement on the Avatars for details down that line of research.
+Sailces was quite matter-of-fact about saying she had met her goddess on several occasions and that her entire species was guided to intelligence by the Mother millions of years ago.  Avatars of the Mother, apparently, are also hand-picked by their namesake.  See the IRFC-11897-2 supplement on the Avatars for details down that line of research.
 
-An entire caste of their people is dedicated to the preservation of knowledge and the teaching of the wisdom imparted by the Mother.  Their duties fall into the standard clerical range, though more in the buddhist sense.  They ascribe to the philosophy that the ultimate goal of life is to know the universe and attain enlightenment or "completeness of the soul".  Members of this caste will often go on pilgrimages to further broaden their own knowledge, accepting various day jobs, by generally helping all those they encounter who are in need of aid, or by performing acts that enrich the lives of others to help them on their own path to enlightenment, referred to as "worthy acts".
-
-*To be continued...*
 
 ## Avatars of the Mother
-
