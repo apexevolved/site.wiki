@@ -39,7 +39,9 @@ Stories of Pafmunjes are sparse, with only one reported visitation or vision of 
 
 ### Creation
 
-> .i goi mammu'e .i ko'a fa la fetcei loi peirspapre goi fo'a ne ta'i le tarmi be vo'a .i ma'a selsne ko'a
+> .i goi mammu'e  
+> .i ko'a fa la fetcei loi peirspapre goi fo'a ne ta'i le tarmi be vo'a  
+> .i ma'a selsne ko'a
 
 > *She is the Mother of All Things.  She invents [mass-of] thinking-[type-of]-plant-[type-of]-person [in-association] [with-form] [the-shape of] her.  We (speaker, listener, others) dream-subject-of her.*
 
