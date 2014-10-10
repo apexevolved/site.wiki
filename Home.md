@@ -8,6 +8,7 @@
 
 ## Heroes
 
+* [Sailces](./Sailces), an Avatar of the Mother.
 
 ## Races
 
