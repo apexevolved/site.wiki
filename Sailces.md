@@ -32,11 +32,9 @@ After selection as an Avatar, Sailces underwent extremely focused training in or
 
 Because Avatars of the Mother inherit the complete genetic memory of all prior Avatars during selection and not at birth, much of the initial training was spent ensuring she did not go insane from the thoughts and memories flooding her mind that were not hers.  Sailces was a particularly adept student, utterly excelling at absorbing new information and recalling it later.  She is a trained observer with eidetic memory; the latter a “graduation” gift from Mammu’es herself.
 
-## Powers
+## Powers & Abilities
 
 No known innate supernatural powers, though Sailces does radiate a weak supernatural aura for those sensitive enough to detect it.
-
-## Abilities
 
 People of the Thinking Plant are driven by curiosity and a desire for experience—duties of almost religious significance and tasks which Sailces is well suited to.  She is known to have trained eidetic memory, extreme dexterity in Earth-normal gravities, and minor conscious control over her own physiology, as well as finely tuned senses of time and direction.
 
