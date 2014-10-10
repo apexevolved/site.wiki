@@ -42,9 +42,9 @@ People of the Thinking Plant are driven by curiosity and a desire for experience
 
 ## Weaponry & Defences
 
-Avatars of the mother are given two primary pieces of equipment: a bladed beam staff and an armour graft.  The armour becomes a living part of the host; it reacts to adrenaline analogs, participates in vascular activity such as skin respiration and sweating, and is grown from organic polymerized metals.
+Avatars of the mother are given two primary pieces of equipment: a bladed beam staff and an armour graft.  The armour becomes a living part of the host; it reacts to adrenaline analogs, participates in vascular activity such as skin respiration and sweating, and is grown from organic polymerized metals.  When inactive the armour appears as a pair of bracers and a protective covering of her primary neural bundle, or spine.
 
-The staff is its own living entity, specifically engineered to contain a biological cold fusion power plant, resonance crystals, and focusing plasma emitter, allowing it to emit devastating beams of energy.  The resonance crystals give the beam a very distinctive and very loud three-tone sawtooth sound.
+The staff is its own living entity, specifically engineered to contain a biological cold fusion power plant, resonance crystals, and focusing plasma emitter, allowing it to produce devastating beams of energy.  The resonance crystals give the beam a very distinctive and very loud three-tone sawtooth sound.  Control over the weapon is accomplished through surface chemical transfer in the hands; the staff is unusable as a ranged weapon by non-Avatars.
 
 ## Paraphernalia
 
