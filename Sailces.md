@@ -30,7 +30,7 @@ Because Avatars of the Mother inherit the complete genetic memory of all prior A
 
 * **Height:** 5' 6”
 * **Weight:** 125 lbs.
-* **Eyes:** Black, over-large.  (No sclera, has tapetum lucidum and plica semilunaris.) |
+* **Eyes:** Black, over-large.  (No sclera, has tapetum lucidum and plica semilunaris.)
 * **Hair:** Weeping willow-like flowering strands with white cherry blossom-like flowers, covered by broad, protective leaves, swept back from the face where the strands diverge from the scalp.
 
 ## Powers
