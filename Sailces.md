@@ -1,6 +1,5 @@
 # Sailces (Willow)
 
-* **Universe:** Apex
 * **Real Name:** Sailces
 * **Aliases:** Willow
 * **Identity:** Public; a respected celebrity among her people.
