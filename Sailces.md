@@ -51,3 +51,7 @@ The staff is its own living entity, specifically engineered to contain a biologi
 Because of the many exotic chemicals required for the growth of her armour and as a way to safely store her beam staff, Sailces has a backpack-like structure grafted to the small of her back.  This backpack stores material ingested that can be useful later, including raw elements like phosphorous, potassium, carbon, sulpfur, etc. and weighs about 40lbs.
 
 The backpack stores and keeps dangerous chemicals separate through encapsulation in a liquid storage medium.  The upper surface of the backpack constitutes a nano-fabrication factory, performing the tasks of constructing objects from the stored material and deconstructing objects for storage and later re-fabrication.
+
+## Related Fiction
+
+* [Dreamer](./Dreamer), Sailces story of becoming an Avatar.
