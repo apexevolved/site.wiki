@@ -54,7 +54,7 @@ You now have 200 creation points to spend on your character. Talk about progress
 |_. Category |_. Pip Cost |_. Category |_. Pip Cost |
 |Stats|5xp|Skills|3xp|
 |Merits|2xp|Abilities|5px|
-|Powers|/3.100xp for the first pip, then 5xp for additional pips|
+|Powers|\3.100xp for the first pip, then 5xp for additional pips|
 |Health|?|Willpower|10xp|
 |Gamma|8xp|Morality|3xp|
 |Specialties|?|||
