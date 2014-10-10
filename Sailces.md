@@ -1,5 +1,3 @@
-# Sailces (Willow)
-
 * **Real Name:** Sailces
 * **Aliases:** Willow
 * **Identity:** Public; a respected celebrity among her people.
