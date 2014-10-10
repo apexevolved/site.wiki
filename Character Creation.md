@@ -1,6 +1,6 @@
 `This is a place holder until Avi fills it out properly.`
 
-h1. The Basics
+# The Basics
 
 * **Character Name**, **Age**, and **Player Name** are self evident.
 * **Power/Concept** should be a one word description of their abilities.
@@ -8,7 +8,7 @@ h1. The Basics
 * **Persona** is a character's super-hero identity, if they have one.
 * **Group Affiliation** is the team name, if applicable.
 
-h2. Attributes
+## Attributes
 
 Attributes are used stand alone, or to augment skill rolls. Some also modify tertiary stats, such as Defence and Initiative. They are divided into three sets of three: 
 
@@ -19,7 +19,7 @@ Players begin with one dot in each stat, and then add 5, 4, and 3 dots in their 
 
 Are there any stat minimums for races?
 
-h2. Skills
+## Skills
 
 Skills are divided into Mental, Physical, and Social groupings.
 11/7/5
@@ -27,7 +27,7 @@ You can choose up to 3 specialties for free.
 
 Are there any racial skill requirements?
 
-h2. Merits
+## Merits
 
 7 merit pips to begin with
 Link to approved Merits
@@ -35,7 +35,7 @@ Link to approved Merits
 Talk about Racial Merit requirements.
 Talk about the Super-powered Objects merits.
 
-h2. Tertiary Stats
+## Tertiary Stats
 
 * Size is typically 5, barring unusual size merits.
 * Health begins at size + stamina
@@ -47,7 +47,7 @@ h2. Tertiary Stats
 * Initiative Bonus is 1/2 Speed
 * Defence is the lower of Dexterity or Wits, unless you have a merit that says otherwise.
 
-h1. Creation Points
+# Creation Points
 
 You now have 200 creation points to spend on your character. Talk about progressive costs.
 
@@ -61,6 +61,6 @@ You now have 200 creation points to spend on your character. Talk about progress
 
 Begin by spending 100xp on your initial power.
 
-h2. Abilities
+## Abilities
 
 Someone needs to explain what an ability/signature move is. Is it a specialized Merit?
