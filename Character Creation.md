@@ -51,15 +51,14 @@ Talk about the Super-powered Objects merits.
 
 You now have 200 creation points to spend on your character. Talk about progressive costs.
 
-|_. Category |_. Pip Cost |_. Category |_. Pip Cost |
-|Stats|5xp|Skills|3xp|
-|Merits|2xp|Abilities|5px|
-|Powers|\3.100xp for the first pip, then 5xp for additional pips|
-|Health|?|Willpower|10xp|
-|Gamma|8xp|Morality|3xp|
-|Specialties|?|||
+| Category  | Cost | Category | Cost |
+|-----------|------|----------|------|
+| Stat      | 5    | Skill    | 3    |
+| Merit     | 2    | Ability  | 5    |
+| Willpower | 10   | Gamma    | 8    |
+| Morality  | 3    | Power    | *    |
 
-Begin by spending 100xp on your initial power.
+Powers cost 100xp for the first pip, 5xp after that.  Begin by spending 100xp on your initial power.
 
 ## Abilities
 
