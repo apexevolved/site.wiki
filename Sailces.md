@@ -11,6 +11,13 @@
 * **Group Affiliation:** Avatars of the Mother
 * **Musical Accompaniment:** [on Soundcloud](https://soundcloud.com/gothalice/sets/apex-willow/s-rL0DG)
 
+## Physical Attributes
+
+* **Height:** 5' 6”
+* **Weight:** 125 lbs.
+* **Eyes:** Black, over-large.  (No sclera, has tapetum lucidum and plica semilunaris.)
+* **Hair:** Weeping willow-like flowering strands with white cherry blossom-like flowers, covered by broad, protective leaves, swept back from the face where the strands diverge from the scalp.
+
 ## Occupation
 
 As an Avatar of the Mother, Sailces is tasked with a number of duties:
@@ -25,13 +32,6 @@ As an Avatar of the Mother, Sailces is tasked with a number of duties:
 After selection as an Avatar, Sailces underwent extremely focused training in order to hone her physical abilities and more importantly, to hone her mental abilities.  Training was accomplished by the leaders of each caste and her village’s council of elders.  Infrequently, Mammu’es would visit and, for one day each visit, offer additional wisdom, council, and training.
 
 Because Avatars of the Mother inherit the complete genetic memory of all prior Avatars during selection and not at birth, much of the initial training was spent ensuring she did not go insane from the thoughts and memories flooding her mind that were not hers.  Sailces was a particularly adept student, utterly excelling at absorbing new information and recalling it later.  She is a trained observer with eidetic memory; the latter a “graduation” gift from Mammu’es herself.
-
-## Physical Attributes
-
-* **Height:** 5' 6”
-* **Weight:** 125 lbs.
-* **Eyes:** Black, over-large.  (No sclera, has tapetum lucidum and plica semilunaris.)
-* **Hair:** Weeping willow-like flowering strands with white cherry blossom-like flowers, covered by broad, protective leaves, swept back from the face where the strands diverge from the scalp.
 
 ## Powers
 
