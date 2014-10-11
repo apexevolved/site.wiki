@@ -1,6 +1,6 @@
-# peirspapres
+![peirspapres](http://cl.ly/image/3N3g1X2P0u0g/Screen%20Shot%202014-10-10%20at%208.58.35%20PM.png)
 
-<sup>(thinking-type-of-plant-type-of-person, noun)</sup>
+Peirspapres.  Literal translation: thinking-type-of-plant-type-of-person, noun.  From pensi: thinks/ponders/considers/cogitates/reasons/reflects upon; spati: plant/herb/greenery; and prenu: person/people.  Short-hand: spapre; plant-type-of-person.  Translation note: spapre do not capitalize written names as we do in English.  (Capitalization determines the stress of the word and is only used in foreign names.  In lojban, the language of spapre, this is written as a horizontal bar above the syllables to be stressed.)
 
 * **Homeworld:** Kratedlunras (origin-type-of-homeworld-type-of-moon, noun)
 	* Gravity is 1.2 Earth normal.
