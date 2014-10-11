@@ -2,7 +2,7 @@
 
 Peirspapres.  Literal translation: thinking-type-of-plant-type-of-person, noun.  From pensi: thinks/ponders/considers/cogitates/reasons/reflects upon; spati: plant/herb/greenery; and prenu: person/people.  Short-hand: spapre; plant-type-of-person.  Translation note: spapre do not capitalize written names as we do in English.  (Capitalization determines the stress of the word and is only used in foreign names.  In lojban, the language of spapre, this is written as a horizontal bar above the syllables to be stressed.)
 
-* **Homeworld:** Kratedlunras (origin-type-of-homeworld-type-of-moon, noun)
+* **Homeworld:** ![kratedlunras](http://cl.ly/image/3j0X101g3Z1r/Screen%20Shot%202014-10-10%20at%209.03.33%20PM.png) (kratedlunras; origin-type-of-homeworld-type-of-moon, noun)
 	* Gravity is 1.2 Earth normal.
 	* The planetary radius is 0.85 Earth's.
 	* Mass is 1.02 Earth-standard, indicating a planetoid of substantial density.
