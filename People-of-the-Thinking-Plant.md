@@ -17,7 +17,9 @@ Translation note: spapre do not capitalize written names as we do in English.  C
 		* **Class:** K; Pre-stellar gas giant.
 		* **Radius:** 12.4 Earths
 		* **Orbit:** 4 AU from the primary.
-		* **Orbiting:** Xu'esolris, a class M0V main sequence red dwarf.
+		* **Orbiting:** ![xu'esolris](http://cl.ly/image/3S1Z0t3r1D3U/Screen%20Shot%202014-10-10%20at%209.31.56%20PM.png)
+			* **Translation:** Xu'esolris
+			* **Class:** M0V main sequence red dwarf.
 			* 0.62 solar mass.
 			* 0.60 solar radius.
 			* 0.075 solar luminosity.
