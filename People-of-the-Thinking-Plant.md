@@ -1,21 +1,25 @@
 ![peirspapres](http://cl.ly/image/3N3g1X2P0u0g/Screen%20Shot%202014-10-10%20at%208.58.35%20PM.png)
 
-Peirspapres.  Literal translation: thinking-type-of-plant-type-of-person, noun.  From pensi: thinks/ponders/considers/cogitates/reasons/reflects upon; spati: plant/herb/greenery; and prenu: person/people.  Short-hand: spapre; plant-type-of-person.  Translation note: spapre do not capitalize written names as we do in English.  (Capitalization determines the stress of the word and is only used in foreign names.  In lojban, the language of spapre, this is written as a horizontal bar above the syllables to be stressed.)
+*Peirspapres.*  Literal translation: thinking-type-of-plant-type-of-person, noun.  From *pensi*: thinks / ponders / considers / cogitates / reasons / reflects upon; *spati*: plant / herb / greenery; and *prenu*: person / people.  Short-hand: *spapre*; plant-type-of-person.
 
-* **Homeworld:** ![kratedlunras](http://cl.ly/image/3j0X101g3Z1r/Screen%20Shot%202014-10-10%20at%209.03.33%20PM.png) (kratedlunras; origin-type-of-homeworld-type-of-moon, noun)
-	* Gravity is 1.2 Earth normal.
-	* The planetary radius is 0.85 Earth's.
-	* Mass is 1.02 Earth-standard, indicating a planetoid of substantial density.
-	* Inclined at 41 degrees with a semi-major axis of 0.004 AU from its parent body.
-	* 0.63 of the surface is water.
-	* Orbiting Kragapcyplinis, a pre-stellar gas giant:
-		* Planetary radius 12.4 Earth.
-		* 4 AU from the primary.
-	* Itself orbiting Xu'esolris, a Class M0V main sequence red dwarf.
-		* 0.62 solar mass.
-		* 0.60 solar radius.
-		* 0.075 solar luminosity.
-		* 3,850K mean surface temperature.
+Translation note: spapre do not capitalize written names as we do in English.  Capitalization determines the penultimate stress of the word and is only used in foreign names and borrowed words.  In the written language of spapre this is indicated as a horizontal bar above the syllables to be stressed, otherwise the stress is always at the end of the word.
+
+* **Homeworld:** ![kratedlunras](http://cl.ly/image/3j0X101g3Z1r/Screen%20Shot%202014-10-10%20at%209.03.33%20PM.png)
+	* **Translation:** Kratedlunras; origin-type-of-homeworld-type-of-moon, noun.
+	* **Gravity:** 1.2 Earths
+	* **Radius:** 0.85 Earths
+	* **Mass:** 1.02 Earths<sup>1</sup>
+	* **Inclination:** 41°
+	* **Semi-Major Axis:** 0.004 AU from parent body.
+	* **Water Coverage::** 63%
+	* **Orbiting:** Kragapcyplinis, a pre-stellar gas giant.
+		* **Radius:** 12.4 Earths
+		* **Orbit:** 4 AU from the primary.
+		* **Orbiting:** Xu'esolris, a class M0V main sequence red dwarf.
+			* 0.62 solar mass.
+			* 0.60 solar radius.
+			* 0.075 solar luminosity.
+			* 3,850K mean surface temperature.
 
 * Spapre (plant-type-of-people) do not have a voice box and vocal chords like Dalpre (animal-type-of-people), instead there is a broad membrane which vibrates.  Several factors will vary by jutsi (species[tree structure]), notably the number of these, specific placement along the respiratory tract, or presence of a resonance chamber.
 	* Willow doesn't have a nose.  Instead, she has a resonance chamber and two membranes.
@@ -65,3 +69,8 @@ Sailces was quite matter-of-fact about saying she had met her goddess on several
 
 
 ## Avatars of the Mother
+
+
+# Footnotes
+
+1. Indicates a planetoid of substantial density.
