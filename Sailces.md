@@ -1,8 +1,8 @@
 * **Real Name:** Sailces
 * **Aliases:** Willow
 * **Identity:** Public; a respected celebrity among her people.
-* **Citizenship:** Peirspapres
-* **Species:** Peirspapres
+* **Citizenship:** [Peirspapres](./People-of-the-Thinking-Plant)
+* **Species:** [Peirspapres](./People-of-the-Thinking-Plant)
 * **Place of Birth:** Ganrypezlyricflotcas Village on Kratedlunras, third moon of Kragapcyplinis in the Xu'esolris system.
 * **Known Relatives:** Parents; worker caste.
 * **Group Affiliation:** Avatars of the Mother
