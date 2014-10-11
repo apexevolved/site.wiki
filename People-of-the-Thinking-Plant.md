@@ -11,7 +11,7 @@ Translation note: spapre do not capitalize written names as we do in English.  C
 	* **Mass:** 1.02 Earths<sup>1</sup>
 	* **Inclination:** 41°
 	* **Semi-Major Axis:** 0.004 AU from parent body.
-	* **Water Coverage::** 63%
+	* **Water Coverage:** 63%
 	* **Orbiting:** ![kragapcyplinis](http://cl.ly/image/031i182O3r0K/Screen%20Shot%202014-10-10%20at%209.28.44%20PM.png)
 		* **Translation:** Kragapcyplinis
 		* **Class:** K; Pre-stellar gas giant.
@@ -20,10 +20,10 @@ Translation note: spapre do not capitalize written names as we do in English.  C
 		* **Orbiting:** ![xu'esolris](http://cl.ly/image/3S1Z0t3r1D3U/Screen%20Shot%202014-10-10%20at%209.31.56%20PM.png)
 			* **Translation:** Xu'esolris
 			* **Class:** M0V main sequence red dwarf.
-			* 0.62 solar mass.
-			* 0.60 solar radius.
-			* 0.075 solar luminosity.
-			* 3,850K mean surface temperature.
+			* **Mass:** 0.62 Sol
+			* **Radius:** 0.60 Sol
+			* **Luminosity:** 0.075 Sol
+			* **Mean Surface Temp.:** 3,850K
 
 * Spapre (plant-type-of-people) do not have a voice box and vocal chords like Dalpre (animal-type-of-people), instead there is a broad membrane which vibrates.  Several factors will vary by jutsi (species[tree structure]), notably the number of these, specific placement along the respiratory tract, or presence of a resonance chamber.
 	* Willow doesn't have a nose.  Instead, she has a resonance chamber and two membranes.
