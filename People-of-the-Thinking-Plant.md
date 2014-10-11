@@ -12,7 +12,9 @@ Translation note: spapre do not capitalize written names as we do in English.  C
 	* **Inclination:** 41°
 	* **Semi-Major Axis:** 0.004 AU from parent body.
 	* **Water Coverage::** 63%
-	* **Orbiting:** Kragapcyplinis, a pre-stellar gas giant.
+	* **Orbiting:** ![kragapcyplinis](http://cl.ly/image/031i182O3r0K/Screen%20Shot%202014-10-10%20at%209.28.44%20PM.png)
+		* **Translation:** Kragapcyplinis
+		* **Class:** K; Pre-stellar gas giant.
 		* **Radius:** 12.4 Earths
 		* **Orbit:** 4 AU from the primary.
 		* **Orbiting:** Xu'esolris, a class M0V main sequence red dwarf.
