@@ -1,12 +1,12 @@
 ![sailces](http://cl.ly/image/1q0h1C1l030P/Screen%20Shot%202014-10-11%20at%2012.50.08%20AM.png)
 
-* **Real Name:** Sailces
+* **Real Name:** Toljusybi'es Sailces
 * **Aliases:** Willow
 * **Identity:** Public; a respected celebrity among her people.
 * **Citizenship:** [Peirspapres](./People-of-the-Thinking-Plant)
 * **Species:** [Peirspapres](./People-of-the-Thinking-Plant)
 * **Place of Birth:** Ganrypezlyricflotcas Village on Kratedlunras, third moon of Kragapcyplinis in the Xu'esolris system.
-* **Known Relatives:** Parents; tercange caste.
+* **Known Relatives:** Parents; Toltinsyjimcas (father) and Sloskagenjas (father) of the Tercange caste.
 * **Group Affiliation:** Avatars of the Mother
 * **Musical Accompaniment:** [on Soundcloud](https://soundcloud.com/gothalice/sets/apex-willow/s-rL0DG)
 
