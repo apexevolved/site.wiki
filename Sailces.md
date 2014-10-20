@@ -6,7 +6,7 @@
 * **Citizenship:** [Peirspapres](./People-of-the-Thinking-Plant)
 * **Species:** [Peirspapres](./People-of-the-Thinking-Plant)
 * **Place of Birth:** Ganrypezlyricflotcas Village on Kratedlunras, third moon of Kragapcyplinis in the Xu'esolris system.
-* **Known Relatives:** Parents; worker caste.
+* **Known Relatives:** Parents; tercange caste.
 * **Group Affiliation:** Avatars of the Mother
 * **Musical Accompaniment:** [on Soundcloud](https://soundcloud.com/gothalice/sets/apex-willow/s-rL0DG)
 
