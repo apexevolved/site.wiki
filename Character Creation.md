@@ -1,6 +1,6 @@
 * **Attributes** 5/4/3
 * **Skills** 11/7/4 (+3 Specialties)
-* Personal strength (+1 bonus Attribute of choice)
+* **Personal strength** (+1 bonus Attribute of choice)
 * **Archetype**
 * **Mana/Gamma** 1 (May be increased with Merit points)
 * **Powers** (One dot in power of choice)
