@@ -1,7 +1,7 @@
 # Rules
 
 * [Character Creation](./Character-Creation) guidelines
-* The [Effects of Gamma](./Effects-of-Gamma)
+* The [Effects of Gamma or Mana](./Effects-of-Gamma-or-Mana,-The)
 
 
 # Universe
