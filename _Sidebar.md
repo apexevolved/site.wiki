@@ -7,11 +7,12 @@
 
 # Universe
 
-## Heroes / Villans
+## Heroes / Villains
 
 * [Europa](./Heroes,-Europa)
+* [Europa](./Villains,-Europa)
 * [Seattle](./Heroes,-Seattle)
-* [Spaaaaaace](./Heroes,-IN-SPACE)
+* [Cosmos,The](./Heroes,-IN-SPACE)
 * [Tokyo](./Heroes,-Tokyo)
 
 ## Races
