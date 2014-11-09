@@ -3,13 +3,13 @@
 # Rules
 
 * [Character Creation](./Character-Creation)
-* [Effects of Gamma or Mana, The](./Effects-of-Gamma-or-Mana,-The)
+* [Effects of Gamma or Mana](./Effects-of-Gamma-or-Mana,-The)
 
 # Universe
 
 * [Europa](./Europa)
 * [Seattle](./Seattle)
-* [Cosmos,The](./Cosmos)
+* [Cosmos](./Cosmos)
 * [Tokyo](./Tokyo)
 
 ## Races
