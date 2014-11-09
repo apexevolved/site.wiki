@@ -9,8 +9,8 @@
 
 ## Heroes / Villains
 
-* [Europa](./Heroes,-Europa)
-* [Europa](./Villains,-Europa)
+* [Europa](./Heroes,-Europa) (Heroes)
+* [Europa](./Villains,-Europa) (Villans)
 * [Seattle](./Heroes,-Seattle)
 * [Cosmos,The](./Heroes,-IN-SPACE)
 * [Tokyo](./Heroes,-Tokyo)
