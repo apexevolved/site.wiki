@@ -3,7 +3,7 @@
 
 # Heroes
 
-* Eve
+* [Eve Emmerson](./Eve)
 * Vincent
 * John Crane
 * [Sailces (Willow)](./Sailces)
