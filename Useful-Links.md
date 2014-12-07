@@ -1,0 +1,1 @@
+* [World of Darkness Canon Merits Index](http://wodindex.wikispaces.com/Merits)
