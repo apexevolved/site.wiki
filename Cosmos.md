@@ -6,8 +6,6 @@
 * John Crane
 * [Sailces (Willow)](./Sailces)
 
-terrestrial
-
 ## Fallen Heroes
 
 
