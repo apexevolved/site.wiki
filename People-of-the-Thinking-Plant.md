@@ -4,8 +4,9 @@
 
 Translation note: spapre do not capitalize written names as we do in English.  Capitalization determines the penultimate stress of the word and is only used in foreign names and borrowed words.  In the written language of spapre this is indicated as a horizontal bar above the syllables to be stressed, otherwise the stress is always at the end of the word.
 
-* **Homeworld:** ![kratedlunras](http://cl.ly/image/3j0X101g3Z1r/Screen%20Shot%202014-10-10%20at%209.03.33%20PM.png)
+* **Colony World:** ![kratedlunras](http://cl.ly/image/3j0X101g3Z1r/Screen%20Shot%202014-10-10%20at%209.03.33%20PM.png)
 	* **Translation:** Kratedlunras; origin-type-of-homeworld-type-of-moon, noun.
+	* **Local Date:** Approx. the 70th day of the 5th month, year 3180 after colonization.
 	* **Gravity:** 1.2 Earths
 	* **Radius:** 0.85 Earths
 	* **Mass:** 1.02 Earths<sup>1</sup>
