@@ -5,8 +5,7 @@
 
 * [Eve Emmerson](./Eve)
 * Vincent
-* John Crane
-* [Sailces (Willow)](./Sailces)
+* Delta-13
 
 ## Fallen Heroes
 
