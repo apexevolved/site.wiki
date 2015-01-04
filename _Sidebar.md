@@ -5,7 +5,7 @@
 
 * [Character Creation](./Character-Creation)
 * [Effects of Gamma or Mana](./Effects-of-Gamma-or-Mana,-The)
-* [Difficulty and Cost of Power Use](./Difficulty-and-Cost-of-Power-Use)
+* [Use of Powers](./Use-of-Powers)
 
 # Universe
 
