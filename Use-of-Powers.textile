@@ -1,0 +1,37 @@
+The difficulty (dice penalty) is the sum of the penalty from each applicable category.  The mana cost is the sum of the number of steps down each table.  The tables used are similar (though not identical) to the _Mage: The Awakening_ instant casting rules using advanced tables where available.
+
+TODO: Insert example.
+
+Also remember that alterations to self have no mana cost.
+
+|_. Number of Targets |_. Dice Penalty |
+| One | None (Basic Success) |
+| Two | –2 |
+| Four | –4 |
+| Eight | –6 |
+| 16 | –8 |
+| Each +x2 | –2 |
+
+|_. Size of Largest Target |_. Dice Penalty |
+| 20 or less | None (Basic Success) |
+| 21—30 | –2 |
+| 31—40 | –4 |
+| 41—50 | –6 |
+| 51—60 | –8 |
+| Each +10 | –2 |
+
+|_. Radius |_. or Volume |_. Dice Penalty |
+| 1–yard radius | 5 cu. yards | None (Basic Success) |
+| 4–yard radius | 20 cu. yards | –2 |
+| 16–yard radius | 80 cu. yards | –4 |
+| 64–yard radius | 320 cu. yards | –6 |
+| 256–yard radius | 1280 cu. yards | –8 |
+| Each +x4 radius | Each +x4 volume | –2 |
+
+|_. Duration |_. Dice Penalty |
+| One scene/hour | None (Basic Success) |
+| 24 hours | –2 |
+| 2 days | –4 |
+| 1 week | –6 |
+| 1 month | –8 |
+| Indefinite/until cancelled | -10 |
