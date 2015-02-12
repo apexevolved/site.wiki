@@ -2,7 +2,7 @@ The difficulty (dice penalty) is the sum of the penalty from each applicable cat
 
 An effect targeting a single person in close proximity for the duration of the scene will have a mana cost of one and a penalty of zero.
 
-Also remember that alterations to self have no mana cost.
+Also remember that alterations to self have no MP/GP cost as a step.
 
 |_. Number of Targets |_. Dice Penalty |
 | One | None (Basic Success) |
