@@ -1,5 +1,5 @@
-* **Attributes** 5/4/3
-* **Skills** 11/7/4 (+3 Specialties)
+* **Attribute Dots** 5/4/3
+* **Skill Dots** 11/7/4 (+3 Specialties)
 * **Personal strength** (+1 bonus Attribute of choice)
 * **Niche** (1 dot Signature move of choice or 2 free skill specializations)  
 * **Archetype** (Gamma, Mana or Alpha)
