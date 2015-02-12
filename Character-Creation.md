@@ -12,5 +12,5 @@
 * **Defense** = Lowest of Dexterity or Wits
 * **Initiative Mod** = Dexterity + Composure
 * **Speed** = Strength + Dexterity +5
-* **Starting Morality** = 7
-* **GP/MP** = d10 roll
+* **Starting Morality** = 7 (unless race stipulates otherwise)
+* **Starting GP/MP** = d10 roll
