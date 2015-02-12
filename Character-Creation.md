@@ -1,6 +1,7 @@
 * **Attributes** 5/4/3
 * **Skills** 11/7/4 (+3 Specialties)
 * **Personal strength** (+1 bonus Attribute of choice)
+* **Niche** (1 dot Signature move of choice or 2 free skill specializations)  
 * **Archetype** (Gamma, Mana or Alpha)
 * **Starting Mana/Gamma** (1 May be increased with Starting Merit dots at 3 dots per.)(Max of 2.)
 * **Passive & Activated Powers** (First dot of first power is free for Mana and Gamma, 75 XP for first dot in new power, 5 XP after first.)
