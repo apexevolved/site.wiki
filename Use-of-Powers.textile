@@ -35,3 +35,8 @@ Also remember that alterations to self have no mana cost.
 | 1 week | –6 |
 | 1 month | –8 |
 | Indefinite/until cancelled | -10 |
+
+|_. Damage Type |_. Dice Penalty |
+| Bashing | None (Basic Success) |
+| Lethal | –2 |
+| Aggravated | –4 |
