@@ -90,5 +90,5 @@ This lexicon—a compilation of many… many hours of work—is but a brief glan
 
 As an interesting peculiarity, native nouns, spoken as names, end with an "s" sound.  If a noun is a title or represents a group, use as a verb ("is member of X") is possible by dropping the "s".  Conversely, certain gismu often used as descriptors (such as insect-type-of-meat-eater) can be used as noun (to describe the overall group encompassed by all assigned that property) by appending an "s" to the end.
 
-* "Visit the Lexicon":http://vlasisku.lojban.org/vlasisku/ (Vlasisku)
-* "Ljuvo Constructor / Deconstructor":http://jwodder.freeshell.org/lojban/jvozba.cgi (Jvozba)
+* [Visit the Lexicon](http://vlasisku.lojban.org/vlasisku/) (Vlasisku)
+* [Ljuvo Constructor / Deconstructor](http://jwodder.freeshell.org/lojban/jvozba.cgi) (Jvozba)
