@@ -12,7 +12,7 @@
 
 ## Physical Attributes
 
-* **Height:** 5' 6”
+* **Height:** 5' 8”
 * **Weight:** 125 lbs.
 * **Eyes:** Black, over-large.  (No sclera, has tapetum lucidum and plica semilunaris.)
 * **Hair:** Weeping willow-like flowering strands with white cherry blossom-like flowers, covered by broad, protective leaves, swept back from the face where the strands diverge from the scalp.
