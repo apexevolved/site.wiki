@@ -1,6 +1,5 @@
-**Merits**
+h2. Mental
 
-|**Mental**|
 | Interstellar Explorer | (• to •••••) | Chance you may know something about locations within your galaxy |
 | Intergalactic Explorer | (• to •••••) (pre* interstellar Explorer •••••) | Same as _Interstellar Explorer_ but at galactic scale |
 | Emotionless | (•••) (Pre* Alien Anatomy •••+ | You exist without emotion |
@@ -12,7 +11,8 @@
 | 9 | 9 | 55 |
 | 10 | 10 | 125 |
 
-|**Physical**|
+h2. Physical
+
 | Alien Anatomy* | (• to •••••)(Must Be Taken at Character Creation) | have features that aren't quite human.  | 
 | Feel no pain | (••••)Pre* Alien Anatomy •••+ | Ignore damage penalties equal to your size | 
 | Power assist | (•••)Pre* relevant power | Gives bonus equal to dots in relevant power on selected skill roll | 
@@ -24,7 +24,8 @@
 | 9 | 9 | 55 | 
 | 10 | 10 | 125 |
 
-|**Social**|
+h2. Social
+
 | Franchise | (• to •••) | +1 to Fame and resources per dot | 
 | Nemesis | (• to •••••) | Bonus for each on roles investigate each other and grants a sympathetic connection | 
 | Secret Identity | (• to •••••) | -1 per dot on rolls to determine your true identity | 
@@ -36,7 +37,8 @@
 | 9 | 9 | 55 | 
 | 10 | 10 | 125 |
 
-|**Mortals Only**|
+h2. Mortals Only
+
 | Energy Vampire | (•••) | You drain 1 Mana or Gamma per hour spent with Supernatural being | 
 | Fanatic | •• | Chance you might know something about knowing supernaturals | 
 | 3 | 5 | 15 | 
@@ -48,10 +50,12 @@
 | 9 | 9 | 55 | 
 | 10 | 10 | 125 |
 
-|**Locations**|
+h2. Locations
+
 | Fortress | (• to •••••){Size, Amenities, Security, Traps} | 13 | 19 |
  
-|**Universal Fixtures**|
+h3. Universal Fixtures
+
 | Archive | (• to •••••) | Every dot is single topic, cuts study time. | 
 | Fortress Materials | (• to •••••) | increase strength of structure |
 | Portable | (•) | change location | 
@@ -62,7 +66,10 @@
 | Security | (• to •••••)| +1 initiative against break-ins per dot. |
 | Size | (• to •••••) | • - 1-2 rooms •• - 3-4 rooms ••• - 5-8 rooms •••• - 9-15 rooms ••••• - Countless rooms |
 
-|**Fortress Features**|           *pre:Fortress, Relevant Power or resources 
+h3. Fortress Features
+
+*pre:Fortress, Relevant Power or resources
+
 | Location | (• to •••••) | +1 to fame per dot or Penalizes attempts to find the Fortress | 
 | Lab | (• to •••••) (mult) | Bonus to roles related science or investigation roles | 
 | Guardian Ghost | (•• to •••••) (mult)| bound Ghost | 
@@ -73,7 +80,8 @@
 | Workshop| (• to •••••) *pre: Size >= Workshop | Bonuses, space and tools for various crafts, 1/dot | 
 | Mobile Fortress | (• to •••••) | More dots = further and faster, more control | 
 
-|**Styles**|
+h2. Combat Styles
+
 | Master Archer | (••••)Pre* Archery •••• | Allows you to make short bursts with a bow | 
 | Multilimbed Combat | (••••)Pre* Dexterity ••• Alien Anatomy •••+ | Allows you to make an extra brawl or weaponry attack against a target you threaten| 
 | Multilimbed Grapple| (••••)Pre* Dexterity ••• Alien Anatomy •••+ | Grants a bonus equal to size on opposed grapple checks | 
@@ -87,4 +95,3 @@
 
 
 
- 
