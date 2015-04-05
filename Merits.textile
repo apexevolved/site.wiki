@@ -13,7 +13,7 @@
 | 10 | 10 | 125 |
 
 |**Physical**|
-| Alien Anatomy* | (• to •••••)(Must Be Taken at Character Creation) | have features that aren't quite human. | 
+| Alien Anatomy* | (• to •••••)(Must Be Taken at Character Creation) | have features that aren't quite human.  | 
 | Feel no pain | (••••)Pre* Alien Anatomy •••+ | Ignore damage penalties equal to your size | 
 | Power assist | (•••)Pre* relevant power | Gives bonus equal to dots in relevant power on selected skill roll | 
 | 4 | 5 | 17 | 
