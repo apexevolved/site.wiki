@@ -13,8 +13,8 @@
 | 10 | 10 | 125 |
 
 |**Physical**|
-| Alien Anatomy* | (• to •••••) | have features that aren't quite human.(Must Be Taken at Character Creation) | 
-| 2 | 5 | 14 | 
+| Alien Anatomy* | (• to •••••)(Must Be Taken at Character Creation) | have features that aren't quite human. | 
+| Feel no pain | (••••)Pre* Alien Anatomy •••+ | Ignore damage penalties equal to your size | 
 | 3 | 5 | 15 | 
 | 4 | 5 | 17 | 
 | 5 | 5 | 18 | 
@@ -26,10 +26,10 @@
 
 |**Social**|
 | Franchise | (• to •••) | +1 to Fame and resources per dot | 
-| 2 | 5 | 14 | 
+| Nemesis | (• to •••••) | Bonus for each on roles investigate each other and grants a sympathetic connection | 
 | Secret Identity | (• to •••••) | -1 per dot on rolls to determine your true identity | 
-| 4 | 5 | 17 | 
-| 5 | 5 | 18 | 
+| Groupies | (• to •••••) | Ever increasing pool of sexual attention when u need it. Dots equal quality | 
+| Zoological prejudice | (• to •••) | Bonus on Social roles with chosen race and minus towards all others | 
 | 6 | 6 | 19 | 
 | 7 | 7 | 25 | 
 | 8 | 8 | 35 | 
@@ -74,9 +74,9 @@
 | Mobile Fortress | (• to •••••) | More dots = further and faster, more control | 
 
 |**Styles**|
-| 1 | 5 | 13 | 
-| 2 | 5 | 14 | 
-| 3 | 5 | 15 | 
+| Master Archer | (••••)Pre* Archery •••• | Allows you to make short bursts with a bow | 
+| Multilimbed Combat | (••••)Pre* Dexterity ••• Alien Anatomy •••+ | Allows you to make an extra brawl or weaponry attack against a target you threaten| 
+| Multilimbed Grapple| (••••)Pre* Dexterity ••• Alien Anatomy •••+ | Grants a bonus equal to size on opposed grapple checks | 
 | 4 | 5 | 17 | 
 | 5 | 5 | 18 | 
 | 6 | 6 | 19 | 
