@@ -29,7 +29,7 @@ h2. Social
 | Franchise | (• to •••) | +1 to Fame and resources per dot |
 | Nemesis | (• to •••••) | Bonus for each on roles investigate each other and grants a sympathetic connection |
 | Secret Identity | (• to •••••) | -1 per dot on rolls to determine your true identity |
-| Groupies | (• to •••••) | Ever increasing pool of sexual attention when u need it. Dots equal quality |
+| Groupies | (• to •••••) | Ever increasing pool of sexual attention when you need it. Dots equal quality |
 | Zoological prejudice | (• to •••) | Bonus on Social roles with chosen race and minus towards all others |
 | Worshiped |(• to •••••)(Pre* Gamma/Mana 6+ | Gain to the dots power followers |
 | Feared | ••• | Bonus equal to your Mana/Gamma on Intimidation |
