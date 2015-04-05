@@ -3,8 +3,8 @@
 |**Mental**|
 | Interstellar Explorer | (• to •••••) | Chance you may know something about locations within your galaxy | 
 | Intergalactic Explorer | (• to •••••) (pre* interstellar Explorer •••••) | Same as _Interstellar Explorer_ but at galactic scale   | 
-| Emotionless | ••• (Pre* Alien Anatomy •••+ | You exist without emotion | 
-| 4 | 5 | 17 | 
+| Emotionless | (•••) (Pre* Alien Anatomy •••+ | You exist without emotion | 
+| DHC | (•••)(Pre* Immortal or Alien Anatomy •••+ | Ignore morality but get no 10 agains on social roles | 
 | 5 | 5 | 18 | 
 | 6 | 6 | 19 | 
 | 7 | 7 | 25 | 
@@ -15,7 +15,7 @@
 |**Physical**|
 | Alien Anatomy* | (• to •••••)(Must Be Taken at Character Creation) | have features that aren't quite human. | 
 | Feel no pain | (••••)Pre* Alien Anatomy •••+ | Ignore damage penalties equal to your size | 
-| 3 | 5 | 15 | 
+| Power assist | (•••)Pre* relevant power | Gives bonus equal to dots in relevant power on selected skill roll | 
 | 4 | 5 | 17 | 
 | 5 | 5 | 18 | 
 | 6 | 6 | 19 | 
@@ -30,15 +30,15 @@
 | Secret Identity | (• to •••••) | -1 per dot on rolls to determine your true identity | 
 | Groupies | (• to •••••) | Ever increasing pool of sexual attention when u need it. Dots equal quality | 
 | Zoological prejudice | (• to •••) | Bonus on Social roles with chosen race and minus towards all others | 
-| 6 | 6 | 19 | 
-| 7 | 7 | 25 | 
+| Worshiped |(• to •••••)(Pre* Gamma/Mana 6+ | Gain to the dots power followers | 
+| Feared | ••• | Bonus equal to your Mana/Gamma on Intimidation | 
 | 8 | 8 | 35 | 
 | 9 | 9 | 55 | 
 | 10 | 10 | 125 |
 
 |**Mortals Only**|
-| 1 | 5 | 13 | 
-| 2 | 5 | 14 | 
+| Energy Vampire | (•••) | You drain 1 Mana or Gamma per hour spent with Supernatural being | 
+| Fanatic | •• | Chance you might know something about knowing supernaturals | 
 | 3 | 5 | 15 | 
 | 4 | 5 | 17 | 
 | 5 | 5 | 18 | 
