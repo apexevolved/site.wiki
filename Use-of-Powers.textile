@@ -40,3 +40,7 @@ Also remember that alterations to self have no MP/GP cost as a step.
 | Bashing | None (Basic Success) |
 | Lethal | –2 |
 | Aggravated | –4 |
+
+*Effect Potency:* There are times when someone with a similar ability to another may want to dispel or counter and ability the other uses. This is done by making a Power role against the Effect Potency and beating it. Effect Potency is determined by taking the successes and minusing from them the penalties required to generate your desired effect. 
+*Permanent effects:* A bonus giving permanent effect cannot be generated with a bonus greater than that of your Gamma or mana. 
+
