@@ -32,7 +32,7 @@ h2. Social
 | Groupies | (• to •••••) | Ever increasing pool of sexual attention when you need it. Dots equal quality |
 | Zoological prejudice | (• to •••) | Bonus on Social roles with chosen race and minus towards all others |
 | Worshiped |(• to •••••)(Pre* Gamma/Mana 6+ | Gain to the dots power followers |
-| Feared | ••• | Bonus equal to your Mana/Gamma on Intimidation |
+| Feared | (•••)(Pre* Relevant Infamy or Fame ••) | Bonus equal to your Mana/Gamma on Intimidation |
 | 8 | 8 | 35 |
 | 9 | 9 | 55 |
 | 10 | 10 | 125 |
@@ -92,6 +92,5 @@ h2. Combat Styles
 | 8 | 8 | 35 |
 | 9 | 9 | 55 |
 | 10 | 10 | 125 |
-
 
 
