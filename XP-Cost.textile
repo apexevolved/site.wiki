@@ -7,6 +7,6 @@
 | Power cost after first dot other archetype | New dots x 7 |
 | Artifacts/Supertech | New dots x 2 |
 | Merit | New dots x 2 |
-| Gamma/Mana | New dots x 8 |
+| Gamma/Mana/Source | New dots x 8 |
 | Morality | New dots x 3 |
 | Willpower | 8 experience points |
