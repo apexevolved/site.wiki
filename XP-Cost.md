@@ -1,4 +1,4 @@
-|_. Traits |_. cost |
+|_. **Traits** |_. **cost** |
 | Attribute | New dots x 5 |
 | Skill | New dots x 3 |
 | Skill Specialty | 3 |
