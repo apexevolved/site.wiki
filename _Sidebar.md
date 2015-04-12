@@ -9,6 +9,13 @@
 * [Merits](./Merits)
 * [XP Cost](./XP-Cost)
 
+## Archetypes
+
+* [Alpha](./Alpha)
+* [Gama](./Gama)
+* [Mana](./Mana)
+* [Source](./Source)
+
 # Universe
 
 * [Europa](./Europa)
