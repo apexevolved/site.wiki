@@ -4,7 +4,7 @@
 # Rules
 
 * [Character Creation](./Character-Creation)
-* [Effects of Gamma or Mana](./Effects-of-Gamma-or-Mana,-The)
+* [Effects of Gamma, Mana or Source](./Effects-of-Gamma,-Mana-or-Source,-The)
 * [Use of Powers](./Use-of-Powers)
 * [Merits](./Merits)
 * [XP Cost](./XP-Cost)
