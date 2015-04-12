@@ -61,6 +61,7 @@ h3. Universal Fixtures
 | Portable | (•) | change location |
 | Geomantic Nexus | (• to •••••) Size and (• to •••) +1 attribute per dot | Feng Shui |
 | Guardian Retainer | (• to •••••) (mult) | armed guard |
+| Computer Systems | (• to •••••) | Quality of computer systems from desktop to A.I. |
 | Dedicated Internet | (• to •••) | Access to the internet and bonus to related roles. |
 | Library | 1/dot topics of research |
 | Security | (• to •••••)| +1 initiative against break-ins per dot. |
