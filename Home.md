@@ -6,5 +6,4 @@ For now, feel free to browse the sections using the menu on the right-hand side.
 
 ## TODO
 
-* [XP Cost](./XP-Cost)
 * [Archetypes](./Archetypes)
