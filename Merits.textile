@@ -87,7 +87,7 @@ h2. Combat Styles
 | Multilimbed Combat | (••••)Pre* Dexterity ••• Alien Anatomy •••+ | Allows you to make an extra brawl or weaponry attack against a target you threaten |
 | Multilimbed Grapple | (••••)Pre* Dexterity ••• Alien Anatomy •••+ | Grants a bonus equal to size on opposed grapple checks |
 | Hurl to the Horizon | (•••)Pre* Strength ••••••+,Alpha or Super Strength | x2 range for thrown items |
-| Deft Hands | (•••)Pre* Quickdraw, Dex or Wits ••••••+ | Auto succeed when catching item moving slower than sound |
+| Deft Hands | (•••)Pre* Quickdraw, Dex or Wits ••••••+ | Auto succeed when catching item moving slower than sound while your hands are free |
 | 6 | 6 | 19 |
 | 7 | 7 | 25 |
 | 8 | 8 | 35 |
