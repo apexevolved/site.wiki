@@ -6,7 +6,8 @@
 * [Character Creation](./Character-Creation)
 * [Effects of Gamma or Mana](./Effects-of-Gamma-or-Mana,-The)
 * [Use of Powers](./Use-of-Powers)
-* [Mertis](./Merits)
+* [Merits](./Merits)
+* [XP Cost](./XP-Cost)
 
 # Universe
 
