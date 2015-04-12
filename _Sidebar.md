@@ -15,7 +15,7 @@
 * [Omega](./Omega)
 * [Pestis](.Pestis) 
 
-## Origin  
+## Origins  
 
 * [Gamma](./Gamma)
 * [Mana](./Mana)
