@@ -12,9 +12,14 @@
 ## Archetypes
 
 * [Alpha](./Alpha)
-* [Gamma](./Gamma)
-* [Mana](./Mana)
-* [Source](./Source)
+* [Omega](./Omega)
+* [Pestis](.Pestis) 
+
+## Power Source
+
+*[Gamma](./Gamma)
+*[Mana](./Mana)
+*[Source](./Source)
 
 # Universe
 
