@@ -17,7 +17,7 @@ h2. Physical
 | Feel no pain | (••••)Pre* Alien Anatomy •••+ or Composure •••+ | Ignore damage penalties equal to your size |
 | Power assist | (•••)Pre* relevant power | Gives bonus equal to dots in relevant power on selected skill roll |
 | No guts no glory | (••••)Pre* Feel no pain  | Take Bashing rather than Lethal when Pushing your limits |
-| 5 | 5 | 18 |
+| God Like Anatomy* | (•••••)Pre* Alien Anatomy, | You can create or play a race that starts with a super Power |
 | 6 | 6 | 19 |
 | 7 | 7 | 25 |
 | 8 | 8 | 35 |
