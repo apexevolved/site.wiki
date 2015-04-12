@@ -1,8 +1,0 @@
-# Alpha
-
-# Gamma
-
-# Mana
-
-# Source
-
