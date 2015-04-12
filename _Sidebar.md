@@ -17,9 +17,9 @@
 
 ## Power Source
 
-*[Gamma](./Gamma)
-*[Mana](./Mana)
-*[Source](./Source)
+* [Gamma](./Gamma)
+* [Mana](./Mana)
+* [Source](./Source)
 
 # Universe
 
