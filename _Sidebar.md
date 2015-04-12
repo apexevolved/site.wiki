@@ -12,7 +12,7 @@
 ## Archetypes
 
 * [Alpha](./Alpha)
-* [Gama](./Gama)
+* [Gamma](./Gamma)
 * [Mana](./Mana)
 * [Source](./Source)
 
