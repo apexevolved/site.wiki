@@ -3,6 +3,7 @@
 | Skill | New dots x 3 |
 | Skill Specialty | 3 |
 | First dot in a Power | 75 |
+| Alpha | 75 |
 | Power cost after first dot same archetype | New dots x 5 |
 | Power cost after first dot other archetype | New dots x 7 |
 | Artifacts/Supertech | New dots x 2 |
