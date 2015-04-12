@@ -2,7 +2,7 @@ h2. Mental
 
 | Interstellar Explorer | (• to •••••) | Chance you may know something about locations within your galaxy |
 | Intergalactic Explorer | (• to •••••) (pre* interstellar Explorer •••••) | Same as _Interstellar Explorer_ but at galactic scale |
-| Emotionless | (•••) (Pre* Alien Anatomy •+ or Morality •••- | You exist without emotion |
+| Emotionless | (•••) (Pre* Alien Anatomy •+ or Morality •••• or less | You exist without emotion |
 | DHC | (•••)(Pre* Immortal or Alien Anatomy •••+ | Ignore morality but get no 10 agains on social roles |
 | 5 | 5 | 18 |
 | 6 | 6 | 19 |
