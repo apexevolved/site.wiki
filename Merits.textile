@@ -4,7 +4,7 @@ h2. Mental
 | Intergalactic Explorer | (• to •••••) (pre* interstellar Explorer •••••) | Same as _Interstellar Explorer_ but at galactic scale |
 | Emotionless | (•••) (Pre* Alien Anatomy •+ or Morality •••• or less | You exist without emotion |
 | DHC | (•••)(Pre* Immortal or Alien Anatomy •••+ | Ignore morality but get no 10 agains on social roles |
-| 5 | 5 | 18 |
+| Savant* | (••••)Pre* Max Either Intelligence/Wits • | Select a Mental or Social skill and gain 9-again on roles involving that skill |
 | 6 | 6 | 19 |
 | 7 | 7 | 25 |
 | 8 | 8 | 35 |
@@ -18,7 +18,7 @@ h2. Physical
 | Power assist | (•••)Pre* relevant power | Gives bonus equal to dots in relevant power on selected skill roll |
 | No guts no glory | (••••)Pre* Feel no pain  | Take Bashing rather than Lethal when Pushing your limits |
 | God Like Anatomy* | (•)Pre* Alien Anatomy •••••, | You can create or play a race that starts with a Power |
-| 6 | 6 | 19 |
+| Retard Strong | (••••)Pre* max Intelligence and Wits • | gain 9-again on strength based roles |
 | 7 | 7 | 25 |
 | 8 | 8 | 35 |
 | 9 | 9 | 55 |
