@@ -9,7 +9,7 @@ A Star-soul divorced from their stellar form is a being of Plasma, loosely given
 ## Physical Description 
 
 
-## Habitat Requirements
+## Home World/Habitat Requirements
 
 Plasma beings devour very nearly everything they encounter, absorbing matter and energy. They do not displace atmosphere so much as absorb it. In space, they can subsist on interstellar medium. Interacting with objects without devouring them requires them to use their electro-magnetic containment as a barrier.
 
