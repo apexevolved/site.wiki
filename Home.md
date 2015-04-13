@@ -1,5 +1,5 @@
 # Apex: The Evolved
 
-Insert general summary here.  Lorem ipsum.  Auto-correct wanted to turn “ipsum" into “opossum”.  Auto-correct has no class, nor knowledge of latin.
+<center><param name="movie" value="http://www.thefreelogomakers.com/free-services/flash-generator/output.swf?gstyle=glitter6.swf&ta=Apex&bgcolor=0x000000&fs=50&sr=2&sa=0.9&sc=3342591&tst=7&rpx1=1.05&rpy1=46&dom=www.thefreelogomakers.com&swfw=468&swfh=193&pa=http://www.thefreelogomakers.com/free-services/flash-generator/"><param name="quality" value="high"><embed src="http://www.thefreelogomakers.com/free-services/flash-generator/output.swf?&gstyle=glitter6.swf&ta=Apex&bgcolor=0x000000&fs=50&sr=2&sa=0.9&sc=3342591&tst=7&rpx1=1.05&rpy1=46&dom=www.thefreelogomakers.com&swfw=468&swfh=193&pa=http://www.thefreelogomakers.com/free-services/flash-generator/" quality="high" pluginspage="http://www.macromedia.com/go/getflashplayer" type="application/x-shockwave-flash" width="468" height="193"></embed><br/> <a .  Lorem ipsum.  Auto-correct wanted to turn “ipsum" into “opossum”.  Auto-correct has no class, nor knowledge of latin.
 
 For now, feel free to browse the sections using the menu on the right-hand side.
