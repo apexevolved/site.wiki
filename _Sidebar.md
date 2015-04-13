@@ -23,10 +23,9 @@
 
 # Universe
 
-* [Europa](./Europa)
-* [Seattle](./Seattle)
-* [Cosmos](./Cosmos)
-* [Tokyo](./Tokyo)
+* [Earth](./Earth)
+* [Space](./Space)
+
 
 ## Races
 
