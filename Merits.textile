@@ -31,8 +31,8 @@ h2. Social
 | Secret Identity | (• to •••••) | -1 per dot on rolls to determine your true identity |
 | Groupies | (• to •••••) | Ever increasing pool of sexual attention when you need it. Dots equal quality |
 | Zoological prejudice | (• to •••) | Bonus on Social roles with chosen race and minus towards all others |
-| Worshiped |(• to •••••)(Pre* Gamma/Mana 6+ | Gain to the dots power followers |
-| Feared | (•••)(Pre* Relevant Infamy or Fame ••) | Bonus equal to your Mana/Gamma on Intimidation |
+| Worshiped |(• to •••••)Pre* Gamma/Mana 6+ | Gain to the dots power followers |
+| Feared | (•••)Pre* Relevant Infamy or Fame •• | Bonus equal to your Mana/Gamma on Intimidation |
 | 8 | 8 | 35 |
 | 9 | 9 | 55 |
 | 10 | 10 | 125 |
@@ -40,8 +40,8 @@ h2. Social
 h2. Mortals Only
 
 | Energy Vampire | (•••) | You drain 1 Mana or Gamma per hour spent with Supernatural being |
-| Fanatic | •• | Chance you might know something about knowing supernaturals |
-| 3 | 5 | 15 |
+| Fanatic | (••) | Chance you might know something about knowing supernaturals |
+| Irresistible Fragility | (••••)Pre*No second sight merits | Powerful beings are drawn to you.  |
 | 4 | 5 | 17 |
 | 5 | 5 | 18 |
 | 6 | 6 | 19 |
