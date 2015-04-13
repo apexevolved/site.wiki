@@ -5,13 +5,6 @@ Stars rarely have need, or desire, to interact with biological life. Usually it�
 
 A Star-soul divorced from their stellar form is a being of Plasma, loosely given shape by a personal magnetic field. This provides them with a variety of vulnerabilities, invulnerabilities, needs and abilities.
 
-## Combat
-
-Plasma forms are invulnerable to physical attack. Any melee attack will cause aggravated damage to their opponents. Physical projectiles will be vaporized, and any cutting implement is useless on a being that isn’t solid to begin with.
-
-Plasma weapons behave much like a blood transfusion; if it’s their ‘type’, it can make them stronger. More often it isn’t, and the resulting effect can vary wildly, from feeling less energized or poisoned to a loss of control, in which case everyone has a bad day. Carbon-based Plasma, specifically, will cause a massive explosion.
-
-Plasma beings are highly conductive -- nearly super-conductive -- and are extremely vulnerable to strong electro-magnetic fields. They can forcibly modify a plasma being’s form and be used to contain them.
 
 ## Habitat Requirements
 
