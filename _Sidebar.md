@@ -13,7 +13,7 @@
 
 * [Alpha](./Alpha)
 * [Omega](./Omega)
-* [Pestis](.Pestis) 
+* [Desmos](./Desmos) 
 
 ## Origins  
 
