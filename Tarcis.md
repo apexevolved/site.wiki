@@ -21,7 +21,7 @@ The specific abilities of a Plasma being can vary. They may include:
 * Thermo Kinetics
 * Radiation Control
 * Gravity Control/Temporal Warping
-* Electro-Magnatism Control
+* Electro-Magnetism Control
 * Controlled Fusion
 
 ### Conductivity
