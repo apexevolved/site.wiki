@@ -1,4 +1,4 @@
-# Tarcis
+# **Tarcis** (God Like People)
 __(Pron. Tar-sees)__
 
 Stars rarely have need, or desire, to interact with biological life. Usually it’s an indication that something has gone terribly wrong; some unnatural mistake that has interrupted their cycle. It's such a rare occurrence that they do not even have a name for themselves as a group, or even a developed language. The [People of the Thinking Plant](./People-of-the-Thinking-Plant) have encountered one in the past, and called her Tarcis. Though they do sing, the tone modulates only as their state of being changes; they typically have nothing to communicate.
