@@ -1,4 +1,4 @@
-# Galaxies(./Galaxies) 
+# [Galaxies](./Galaxies) 
 
 
 # Heroes
