@@ -6,6 +6,9 @@ Stars rarely have need, or desire, to interact with biological life. Usually itâ
 A Star-soul divorced from their stellar form is a being of Plasma, loosely given shape by a personal magnetic field. This provides them with a variety of vulnerabilities, invulnerabilities, needs and abilities.
 
 
+## Physical Description 
+
+
 ## Habitat Requirements
 
 Plasma beings devour very nearly everything they encounter, absorbing matter and energy. They do not displace atmosphere so much as absorb it. In space, they can subsist on interstellar medium. Interacting with objects without devouring them requires them to use their electro-magnetic containment as a barrier.
@@ -28,8 +31,12 @@ The specific abilities of a Plasma being can vary. They may include:
 
 Under increased pressure, a plasma being becomes super-conductive. This causes magnetic fields to lock relative to them; their movement through fields will meet with greater resistance, but they are able to hold themselves in perfect tandem with powerful fields. Flight, hovering, and atmospheric drops become possible.
 
-They will begin to store electro-magnetic energy, absorbing and/or warping anything in their area. Should they loose super-conductivity before syncing this excess energy, it will be abruptly released.
+They will begin to store electromagnetic energy, absorbing and/or warping anything in their area. Should they loose super-conductivity before syncing this excess energy, it will be abruptly released.
 
 ## Philosophy and Goals
 
 Stars, as a race, have very few concerns. They are born, evolve, and die, returning to the universe. If a star has a purpose, a reason to exist, it is to create a system capable of sustaining life. Other stars are seen as siblings, or former lives; the life they create and sustain are their 'children'. Not all stars are able to do this, but those who do are considered blessed.
+ 
+## Enemies 
+
+## Allies   
