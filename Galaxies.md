@@ -1,12 +1,11 @@
-# Heroes
-
-* John Crane
-* [Corona](./Corona)
-* [Sailces (Willow)](./Sailces)
-
-## Fallen Heroes
-
-
-# Villans
-
-* [Penumbra](./Penumbra)
+# [Milky Way](./Milky Way)
+# [Andromeda](./Andromeda)
+# [Gaura,IC 342](./Gaura)
+# [Canis Major Dwarf](./Canis Major Dwarf)
+# [Draco Dwarf](./Draco Dwarf)
+# [Large Magellanic Cloud](./Large Magellanic Cloud)
+# [Orion Nebula](./Orion Nebula)
+# [Sagittarius Dwarf](./Sagittarius Dwarf)
+# [Small Magellanic Cloud](./Small Magellanic Cloud)
+# [Tapestry,The](./Tapestry,The)
+# [The astral waterfall](./The astral waterfall)
