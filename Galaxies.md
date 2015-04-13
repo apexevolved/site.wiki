@@ -7,5 +7,4 @@
 # [Orion Nebula](./Orion Nebula)
 # [Sagittarius Dwarf](./Sagittarius Dwarf)
 # [Small Magellanic Cloud](./Small Magellanic Cloud)
-# [Tapestry,The](./Tapestry,The)
 # [The astral waterfall](./The astral waterfall)
