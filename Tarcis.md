@@ -27,7 +27,7 @@ The specific abilities of a Plasma being can vary. They may include:
 * Electro-Magnetism Control
 * Controlled Fusion
 
-### Conductivity
+### _Conductivity_
 
 Under increased pressure, a plasma being becomes super-conductive. This causes magnetic fields to lock relative to them; their movement through fields will meet with greater resistance, but they are able to hold themselves in perfect tandem with powerful fields. Flight, hovering, and atmospheric drops become possible.
 
