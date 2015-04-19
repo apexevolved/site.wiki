@@ -4,7 +4,7 @@
 
 ## [Outer,Milky Way](./Places of Interest,Milky Way)
 
-# [Places of Interest](./Places of Interest)
+## [Places of Interest](./Places of Interest)
 
 
 # [Heros](./Heros)
