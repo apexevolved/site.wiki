@@ -1,0 +1,1 @@
+To have a power source of gamma is to have your power come from ones biological self.
