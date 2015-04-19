@@ -2,7 +2,7 @@
 
 ## [Mid,Milky Way](./Mid,Milky Way)
 
-## [Outer,Milky Way](./Places of Interest,Milky Way)
+## [Outer,Milky Way](./Outer,Milky Way)
 
 ## [Places of Interest](./Places of Interest)
 
