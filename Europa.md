@@ -5,11 +5,9 @@
 
 * Vincent
 * Delta-13
+* [Id'saar, Gene Bardio](./Id'saar, Gene Bardio)
 
 ## Fallen Heroes
-
-* Ground Control
-* [Eve Emmerson](./Eve)
 
 # Villans
 
