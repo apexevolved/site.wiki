@@ -15,6 +15,6 @@
 # [Verrux](./Verrux)
 # [Vollia](./Vollia)
 # [Xuasha](./Xuasha)
-# [Xu'esolris](./Xu'esolris
+# [Xu'esolris](./Xu'esolris)
 # [Yellia](./Yellia)
 # [Zoit](./Zoit)
