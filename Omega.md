@@ -1,0 +1,1 @@
+Omegas are beings with amazing and sometimes unbelievable powers. They can manifest in a plethora of ways; everything from Telekinesis to Morph and everything in between. Unlike Alphas and Desmos, these beings are able to draw on their powers in obvious ways without worry of repercussion.
