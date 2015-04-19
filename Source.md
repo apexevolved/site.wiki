@@ -1,0 +1,1 @@
+These individuals receive their powers from a source outside themselves. They may channel an ancient god's power as a blessing or possession of an artifact, or wield a super suit. This power has the capacity to be taken away, even if at great difficulty.
