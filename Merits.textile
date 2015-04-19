@@ -1,7 +1,7 @@
 h2. Mental
 
 | Interstellar Explorer | (• to •••••) | Chance you may know something about locations within your galaxy |
-| Intergalactic Explorer | (• to •••••) (pre* interstellar Explorer •••••) | Same as _Interstellar Explorer_ but at galactic scale |
+| Intergalactic Explorer | (• to •••••) (pre* interstellar Explorer •••••) | Same as _Interstellar Explorer_ but at universal scale |
 | Emotionless | (•••) (Pre* Alien Anatomy •+ or Morality •••• or less | You exist without emotion |
 | DHC | (•••)(Pre* Immortal or Alien Anatomy •••+ | Ignore morality but get no 10 agains on social roles |
 | Savant* | (••••)Pre* Max Either Intelligence/Wits • | Select a Mental or Social skill and gain 9-again on roles involving that skill |
