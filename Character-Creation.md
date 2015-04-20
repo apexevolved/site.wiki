@@ -17,4 +17,4 @@
 * **Starting Morality** = 7 (unless race stipulates otherwise)
 * **Starting GP/MP** = d10 roll
 
-**Starting Ego:**A PLayers starting Ego is equal to the number of powers she has at character creation. 
+**Starting Ego:**A players starting Ego is equal to the number of powers she has at character creation. 
