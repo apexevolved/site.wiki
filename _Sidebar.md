@@ -7,6 +7,7 @@
 * [Effects of Gamma, Mana or Source](./Effects-of-Gamma,-Mana-or-Source,-The)
 * [Ego](./Ego)
 * [Passive and Active Powers](./Passive and Active Powers)
+* [Specimen](./Specimen)
 * [Use of Powers](./Use-of-Powers)
 * [Merits](./Merits)
 * [XP Cost](./XP-Cost)
