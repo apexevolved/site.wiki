@@ -1,4 +1,4 @@
-These individuals receive their powers from a source outside themselves. They may channel an ancient god's power as a blessing or be in the possession of an artifact, or wield a super suit. In some cases their power comes directly from another Super. This method of tapping power is inherently easier to increase but this font of power has the capacity to be taken away, even if at great difficulty.
+There are many Beings whose powers come from a source other than themselves, such as The juggernaut and the Red Stone of Cyttorak, Tony Stark and his Arch Reactor, Super Man and Stars, etc... These individuals receive their powers from a _Source_ outside themselves. They may channel an ancient god's power as a blessing or be in the possession of an artifact, or wield a super suit. In some cases their power comes directly from another Super. This method of tapping power is inherently easier to increase but this font of power has the capacity to be taken away, even if at great difficulty.
 
 **Benefits:**  A Source Character my buy dots in their Source at 1 x dots cheaper than normal.  
 
