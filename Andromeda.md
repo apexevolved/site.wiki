@@ -1,1 +1,1 @@
-![](http://cl.ly/image/353F0s0K3Z2k/galaxy_ii_by_lairis77-d31k8u0.jpg)
+![](http://cl.ly/image/383T0l2Y3I2r/andromeda-galaxy-46505.jpg)
