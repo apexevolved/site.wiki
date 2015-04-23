@@ -6,7 +6,7 @@
 * **Niche** (1 dot in a Signature move of choice or 2 free skill specializations)  
 * **Archetype** (Alpha, Omega or Desmos)
 * **Origine** (Gamma, Mana, Source)
-* **Passive & Activated Powers** (First dot of first power is free for Mana and Gamma, 75 XP for first dot in new power, 5 XP times the dot after the first.)
+* **Passive & Activated Powers** (First dot of first power is free , 75 XP for first dot in new power, 5 XP times the dot after the first.)
 * (Buying the fifth dot in Attributes, Skills or Merits costs two points with starting dots)
 * **Health** = Stamina + Size
 * **Willpower** = Resolve + Composure
