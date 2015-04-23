@@ -1,3 +1,4 @@
+![](http://cl.ly/image/1C2l301L2A3d/galaxies_map_pg_galaxies_styles_2_944x809.jpg)
 # [Milky Way](./Milky Way)
 # [Andromeda](./Andromeda)
 # [Gaura,IC 342](./Gaura)
