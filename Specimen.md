@@ -1,0 +1,3 @@
+A being with Specimen is a being who is for one reason or another just better than other members of her species. These are characters like Captain America, Batman, Ronan and Spider man. In most ways they simply overshadow there mortal counterparts.
+
+**Effects:** A being with specimen can spend a point of GP,MP or SP to add half her dots in her G,M,S to all her attributes as temporary dots for the scene and increase the duration by one step for each point spent this way. Points spent to increase duration cannot exceed a players G,M,S. Even Captain America gets tired. 
