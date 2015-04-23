@@ -6,4 +6,4 @@ In the case of permanent spells, such as a red hurricane that rains blood and ne
 
 **Drawbacks:** The functions that allow a Mana to control their power exists in the mind whether conscious subconscious and because of this a Mana needs to rest her mind. Mana require 12 hours of sleep rather than the usual 7 to 9 hours. When they do not they suffer the effects of exhaustion and receive a -1 penalty per day of unrest on all power based rolls. This stacks with the normal effects of exhaustion. 
 
-**MP Regeneration** Manas gain back there Stamina in MP per full nights rest.
+**MP Regeneration:** Manas gain back there Stamina in MP per full nights rest.
