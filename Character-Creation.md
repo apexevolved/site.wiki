@@ -4,7 +4,7 @@
 * **Starting Mana/Gamma** (1 May be increased with Starting Merit dots at 3 dots per.)(Max of 2.)
 * **Personal strength** (+1 bonus Attribute of choice)  
 * **Archetype** (Alpha, Omega or Desmos)
-* **Origine** (Gamma, Mana, Source)
+* **Origin** (Gamma, Mana, Source)
 * **Passive & Activated Powers** (First dot of first power is free , 75 XP for first dot in new power, 5 XP times the dot after the first.)
 * (Buying the fifth dot in Attributes, Skills or Merits costs two points with starting dots)
 * **Health** = Stamina + Size
