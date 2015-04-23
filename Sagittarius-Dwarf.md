@@ -1,0 +1,1 @@
+![](http://cl.ly/image/1r2p1B0R3S26/20111130-fourtails-milkyway_sgr.jpg)
