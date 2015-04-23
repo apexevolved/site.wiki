@@ -2,6 +2,8 @@ These are beings whose powers originate as a function of their biology or some o
 
  Someone's Gamma might fuel super strength while another's Gamma might give them the power to become a cloud of mist. Gammas that have mental-type abilities, such as Telekinesis or Telepathy, are known as Psions. These abilities affect reality directly with indirect methods. That is, a Telekinetic Psionic can directly increase certain particles' vibration, thus creating heat, but without any obviously discernible cause to anyone who is not aware of the Psionics actions.
 
-**Benefits:**
+**Benefits:**A gammas power comes from within so when they run out of energy they must simply rest for a short while and recoop. A gamma may take a 3 to 4 hour nap accompanied with a small meal, or a large meal if they don't require sleep, to recover their Stamina back in GP.
 
 **Drawbacks:** Gammas burn through the energy within their bodies and because of this they require twice as much of the substances they sustain them(food, water, fuel, etc..). If a gamma cannot do this they suffer the effects of exhaustion and suffer a -1 penalty per day underfed to all power based roles. This stacks with the normal effects of exhaustion.  
+
+**GP Regeneration** A Gamma gains GP back at the rate of 2 x Stamina. 
