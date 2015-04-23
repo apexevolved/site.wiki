@@ -6,4 +6,4 @@ These are beings whose powers originate as a function of their biology or some o
 
 **Drawbacks:** Gammas burn through the energy within their bodies and because of this they require twice as much of the substances they sustain them(food, water, fuel, etc..). If a gamma cannot do this they suffer the effects of exhaustion and suffer a -1 penalty per day underfed to all power based roles. This stacks with the normal effects of exhaustion.  
 
-**GP Regeneration** A Gamma gains GP back at the rate of 2 x Stamina. 
+**GP Regeneration:** A Gamma gains GP back at the rate of 2 x Stamina. 
