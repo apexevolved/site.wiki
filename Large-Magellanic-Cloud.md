@@ -1,0 +1,1 @@
+![](http://cl.ly/image/1T0w2l1A0c3q/large-magellanic-cloud-galaxy.jpg)
