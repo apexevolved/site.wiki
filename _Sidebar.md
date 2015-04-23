@@ -3,6 +3,7 @@
 
 # Rules
 
+* [Character Sheet](./Character-Sheet)
 * [Character Creation](./Character-Creation)
 * [Effects of Gamma, Mana or Source](./Effects-of-Gamma,-Mana-or-Source,-The)
 * [Ego](./Ego)
