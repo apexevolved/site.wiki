@@ -31,7 +31,7 @@ The specific Powers of a Plasma being can vary. They may include:
 * Invulnerability
 * Cosmetic Shape Changing
 
-* Regardless of their ability to affect external Electro-Magnetics, all Plasma beings are able to create containment for themselves. 
+* Regardless of their ability to affect external Electro-Magnetics, all Plasma beings are able to create      containment for themselves. 
 * Most can sense and see EM, and would consider any Tarcis who couldn't to be blind. 
 * The Tarcis are a multi core surrounded by burning gas. Due to this any being who makes a melee attack on them take a point one aggravated damage and five points when they are grappled. 
 * Plasma weapons can harm or heal, depending on how compatible the plasma is with their own physiology.
