@@ -1,4 +1,4 @@
-(ba-leeth)
+(ba-leeth)(God-Like People)
 
 These beings were created as slaves by the Helian, and as such are egotistical and formidable.
 
@@ -12,15 +12,15 @@ Balith resemble humanoid domestic cats, and are human-sized. They come in innume
 Balithi require a mostly carnivorous diet, and an oxygenated environment. Their other biological tolerances fairly closely resemble humans.
 
 ##*Powers, Abilities and Traits*
+*Power* - Killing a Balith, or rather making them stay dead, is a feat unto itself. Their unique biology allows them to return from death nine times. If the Balith dies of old age, they are reborn as an infant from their own corpse, otherwise they usually just gain a nasty scar once their body regenerates. This ability is a function of their biology, and as such, has its limits. If a limb is severed and not near enough to be healed when their body regenerates, that limb is lost. Likewise, if their body is completely destroyed, they are permanently dead.
+
 Balithis' can run on two or four legs, and their senses of smell and sound are as sensitive as a cat's.
 
 Balithis' particular eyes are able to see Tapestral and Threadbare Particles, as well as a less limited spectrum of time, conferring +1 Defense.
 
 Balithis' claws have a damage value of 1A against organic life only. They also confer a climbing bonus of +1.
 
-*Power* - Killing a Balith, or rather making them stay dead, is a feat unto itself. Their unique biology allows them to return from death nine times. If the Balith dies of old age, they are reborn as an infant from their own corpse, otherwise they usually just gain a nasty scar once their body regenerates. This ability is a function of their biology, and as such, has its limits. If a limb is severed and not near enough to be healed when their body regenerates, that limb is lost. Likewise, if their body is completely destroyed, they are permanently dead.
-
-As a so-called "God-Like Race", Balith are born with +1 Ego.
+Their natural potency, however, has a downside. Balith are born with +1 Ego.
 
 ##*Culture*
 Balithi are inherently selfish and cunning, and have a dislike for other Balithi. They are suave when they want to be, and are known to work with others when the ends align with their own goals. That being said, they usually prefer to work alone.
