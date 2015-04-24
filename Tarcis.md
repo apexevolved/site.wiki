@@ -24,12 +24,7 @@ As temperatures lower, Plasma beings will begin to change state, becoming gaseou
 
 The specific Powers of a Plasma being can vary. They may include:
 
-* Thermo or Pyro Kinetics
-* Radiation Control [Includes Electro-Magnetic Manipulation]
-* Gravity Control [Includes Temporal Warping]
-* Controlled Fusion
-* Invulnerability
-* Cosmetic Shape Changing
+* (Possible Powers)Thermo or Pyro Kinetics, Radiation Control [Includes Electro-Magnetic Manipulation], Gravity Control [Includes Temporal Warping], Controlled Fusion, Invulnerability and Cosmetic Shape Changing
 
 
 * Regardless of their ability to affect external Electro-Magnetics, all Plasma beings are able to create      containment for themselves. 
