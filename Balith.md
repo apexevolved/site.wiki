@@ -10,7 +10,7 @@ As time went by they grew more animus towards their creators, and more curious a
 Balith resemble humanoid domestic cats, and are human-sized. They come in innumerable combinations of colors and patterns. After their original creation by Isis, they were used by almost the entire Helian race. Over time, different Helian modified them to serve their ends. This leaves Balith with a massive level of biodiversity, as well as many strange genetic traits that can surface randomly or dominate an entire genetic line.
 
 ## *Habitat Requirements*
-Balith require a mostly carnivorous diet, and an oxygenated environment. Their other biological tolerances fairly closely resemble humans.
+Balith require a mostly carnivorous diet, and an oxygenated environment. Their other biological tolerances fairly closely resemble humans and Helean .
 
 ## *Powers, Abilities and Traits*
 * (Power) 9 Lives. Killing a Balith, or rather making them stay dead, is a feat unto itself. Their unique biology allows them to return from death nine times. If the Balith dies of old age, they are reborn as an infant from their own corpse, otherwise they usually just gain a nasty scar once their body regenerates. This ability is Magical in nature.
