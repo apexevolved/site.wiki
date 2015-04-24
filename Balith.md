@@ -23,6 +23,8 @@ Balithi require a mostly carnivorous diet, and an oxygenated environment. Their 
 
 * Their natural potency, however, has a downside. Balith are born with +1 Ego.
 
+### _Habits_
+
 ## *Culture*
 Balithi are inherently selfish and cunning, and have a dislike for other Balithi. They are suave when they want to be, and are known to work with others when the ends align with their own goals. That being said, they usually prefer to work alone.
 
