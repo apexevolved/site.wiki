@@ -19,7 +19,7 @@
 ## Archetypes
 
 * [Alpha](./Alpha)
-* [**Omega**](./**Omega**)
+* [Omega](./Omega)
 * [Desmos](./Desmos) 
 
 ## Origins  
