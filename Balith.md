@@ -11,7 +11,7 @@ Balith resemble humanoid domestic cats, and are human-sized. They come in innume
 ##*Habitat*
 Balithi require a mostly carnivorous diet, and an oxygenated environment. Their other biological tolerances fairly closely resemble humans.
 
-##*Powers and Traits*
+##*Powers, Abilities and Traits*
 Balithis' can run on two or four legs, and their senses of smell and sound are as sensitive as a cat's.
 
 Balithis' particular eyes are able to see Tapestral and Threadbare Particles, as well as a less limited spectrum of time, conferring +1 Defense.
