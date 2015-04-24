@@ -10,25 +10,25 @@ As time went by they grew more animus towards their creators, and more curious a
 Balith resemble humanoid domestic cats, and are human-sized. They come in innumerable combinations of colors and patterns. After their original creation by Isis, they were used by almost the entire Helian race. Over time, different Helian modified them to serve their ends. This leaves Balith with a massive level of biodiversity, as well as many strange genetic traits that can surface randomly or dominate an entire genetic line.
 
 ## *Habitat Requirements*
-Balithi require a mostly carnivorous diet, and an oxygenated environment. Their other biological tolerances fairly closely resemble humans.
+Balith require a mostly carnivorous diet, and an oxygenated environment. Their other biological tolerances fairly closely resemble humans.
 
 ## *Powers, Abilities and Traits*
 * (Power) 9 Lives. Killing a Balith, or rather making them stay dead, is a feat unto itself. Their unique biology allows them to return from death nine times. If the Balith dies of old age, they are reborn as an infant from their own corpse, otherwise they usually just gain a nasty scar once their body regenerates. This ability is Magical in nature.
 
-* Balithis' can run on two or four legs; when sprinting on all fours their acceleration counts as x3/x5. 
+* Balith' can run on two or four legs; when sprinting on all fours their acceleration counts as x3/x5. 
 
 * Their senses of smell and sound are as sensitive as a cat's.This gives them a +1 bonus to perception roles and negates penalties for darkness as long as there is a tiny bit of light to ampliphy.   
 
-* Balithis' particular eyes are able to see all Fifth Dimensional Phenomena, as well as a less limited spectrum of time, conferring +1 Defense.
+* Balith' particular eyes are able to see all Fifth Dimensional Phenomena, as well as a less limited spectrum of time, conferring +1 Defense.
 
-* Balithis' claws have a weapon value of 1 Lethal that is counted into their roll similarly to brass knuckles, but against organic life this damage counts as Aggravated. They also confer a climbing bonus of +1.
+* Balith' claws have a weapon value of 1 Lethal that is counted into their roll similarly to brass knuckles, but against organic life this damage counts as Aggravated. They also confer a climbing bonus of +1.
 
-* Their natural potency, however, has a downside. Balith are born with +1 Ego.
+* Balith are vain and greedy by nature. Because of that and their natural potency, Balith are born with one point of Ego. This stacks with the natural ego they receive from their power (9 Lives).
 
 ### _Habits_
 
 ## *Culture*
-Balithi are inherently selfish and cunning, and have a dislike for other Balithi. They are suave when they want to be, and are known to work with others when the ends align with their own goals. That being said, they usually prefer to work alone.
+Balith are inherently selfish and cunning, and have a dislike for other Balith. They are suave when they want to be, and are known to work with others when the ends align with their own goals. That being said, they usually prefer to work alone.
 
 ## *Enemies*
-All Balithi harbour hatred towards the Helian and vice versa. If a Helain sees a Balith they will most likely kill them on the spot.
+Most Balith harbour hatred towards the Helian and vice versa. If a Helain sees a Balith they will most likely kill them on the spot.
