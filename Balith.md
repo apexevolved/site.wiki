@@ -5,11 +5,11 @@ These beings were created as slaves by the Helian, and as such are egotistical a
 
 As time went by they grew more animous towards their creators, and more curious about the Universe, eventually dispersing through space. The Helian took this as an insult and attempted to exterminate those that stayed by either typical means or to warp them into lower life forms. 
 
-*Physical Description*
+##*Physical Description*
 Balith resemble humanoid domestic cats, and are human-sized. They come in innumerable combinations of colors and patterns.
 
 
-*Traits*
+##*Traits*
 Balithis' can run on two or four legs, and their senses of smell and sound are as sensitive as a cat's.
 
 Balithis' particular eyes are able to see Tapestral and Threadbare Particles, as well as a less limited spectrum of time, conferring +1 Defense.
@@ -20,8 +20,8 @@ Killing a Balith, or rather making them stay dead, is a feat unto itself. Their 
 
 As a so-called "God-Like Race", Balith are born with +1 Ego.
 
-*Culture*
+##*Culture*
 Balithi are inherently selfish and cunning, and have a dislike for other Balithi. They are suave when they want to be, and are known to work with others when the ends align with their own goals. That being said, they usually prefer to work alone.
 
-*Enemies*
+##*Enemies*
 All Balithi harbour hatred towards the Helian and vice versa. If a Helain sees a Balith they will most likely kill them on the spot.
