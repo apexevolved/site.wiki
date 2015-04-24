@@ -1,5 +1,5 @@
 # Balith(God-Like People)#
-pron.(ba-leeth)
+pron.(bal-eeth)
 
 These beings were created as slaves by the Helian, and as such are egotistical and formidable.
 
