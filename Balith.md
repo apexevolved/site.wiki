@@ -1,9 +1,10 @@
 # Balith(God-Like People)#
 pron.(ba-leeth)
+
 These beings were created as slaves by the Helian, and as such are egotistical and formidable.
 
 
-As time went by they grew more animous towards their creators, and more curious about the Universe, eventually dispersing through space. The Helian took this as an insult and attempted to exterminate those that stayed by either typical means or to warp them into lower life forms. 
+As time went by they grew more animus towards their creators, and more curious about the Universe, eventually dispersing through space. The Helian took this as an insult and attempted to exterminate those that stayed by either typical means or to warp them into lower life forms. 
 
 ##*Physical Description*
 Balith resemble humanoid domestic cats, and are human-sized. They come in innumerable combinations of colors and patterns. After their original creation by Isis, they were used by almost the entire Helian race. Over time, different Helian modified them to serve their ends. This leaves Balith with a massive level of biodiversity, as well as many strange genetic traits that can surface randomly or dominate an entire genetic line.
