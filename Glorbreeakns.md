@@ -4,7 +4,7 @@ In between the layers of reality, there is a space known as [The Threads](./Thre
 
 ## Physical Description 
 
-The Glorbreeakns look like giant spiders with fingers on each leg and large, venom carrying fangs. The have 8 eyes, 2 of which are very large, and centered on the face, giving them a creepy resemblance to human face. While they are in the material plane, they are fuzzy and black, with thick chitin. However, when they are not inside of a universe, they appear to be made of beams of dark purple light. Their legs are essentially hollow tubes which contain gases that flow through various chambers causing them to move. Due to this, all of their joints are capable of twisting in any direction,  making them very dextrous and capable of twisting in many strange directions.
+The Glorbreeakns look like giant spiders with fingers on each leg and large, venom carrying fangs. The have 8 eyes, 2 of which are very large, and centered on the face, giving them a creepy resemblance to human face. While they are in the material plane, they are fuzzy and black, with thick chitin. However, when they are not on the material plane, they appear to be made of beams of dark purple and white light. Their legs are essentially hollow tubes which contain fluids that flow through various chambers causing them to move. Due to this and special joints, all of their joints are capable of twisting in any direction,  making them capable of twisting in many strange directions.
 
 ## Habitat Requirements
 
@@ -27,6 +27,7 @@ What the Glorbreeakns lack in culture and likeability, they more than make up fo
 
 ### _Habits_
 
+  Glorbreeakns are opportunistic hunters and like any other they tend to be very prone to giving into their impulses. Compared to other so called advanced races the Glorbreeakns are generaly far more primitive and animalistic in nature and because of this they tend not to think twice before before going after viable prey. Sometimes this prey and preferably so quite advanced as life is concerned.  
 
 
 ## Philosophy and Goals
@@ -35,8 +36,8 @@ OM NOM NOM
  
 ## Enemies 
 
-Being that they are giant spiders, almost everything in the universe is terrified at the sight of the Glorbreeakns.
+  Though the Cosmic Spiders are treated as a threat almost any time the are encountered they only have one true enemy The Kytkykt. These squid like beings are denizens of the Ether. Upon Glzrek the firsts Glorbreeakn to have an encounter with the Swarm(The ruling body of the The Kytkykt) he expressed a chance for cooperation as well as pointed out there similarities. The Kytkykt took this as both a sign of weakness and an insult. The swarm consumed Glzrek and swore to do the same to any Glorbreeakn they encountered.
 
 ## Allies   
 
-Being that they are giant spiders, almost everything in the universe is terrified at the sight of the Glorbreeakns.
+Being that they look like giant spiders, almost everything in the universe is terrified at the sight of the Glorbreeakns.
