@@ -12,7 +12,7 @@
 * **Size** = 5 for adult human-sized Beings
 * **Defense** = Lowest of Dexterity or Wits
 * **Initiative Mod** = Dexterity + Composure
-* **Speed** = Strength + Dexterity +5
+* **Speed** = Strength + Dexterity + Size
 * **Starting Morality** = 7 (unless race stipulates otherwise)
 * **Starting GP/MP** = d10 roll
 
