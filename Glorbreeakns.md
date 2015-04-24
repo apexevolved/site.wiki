@@ -1,4 +1,4 @@
-# **The Glorbreeakns (A.K.A The Cosmic Spiders)**
+# **The Glorbreeakns (A.K.A The Cosmic Spiders)(God Like People)**
 
 In between the layers of reality, there is a space known as [The Threads](./Threads,The). It is a strange shadowy place, where you can peer into the other layers of reality and faintly see what is going on there. Within this fractal nightscape lies one of the most fearsome predators in all of existence. 
 
