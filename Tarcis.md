@@ -34,11 +34,9 @@ The specific Powers of a Plasma being can vary. They may include:
 Regardless of their ability to affect external Electro-Magnetics, all Plasma beings are able to create containment for themselves. Most can sense and see EM, and would consider any Tarcis who couldn't to be blind. 
 The Tarcis are invulnerable to most Physical damage, but may be susceptible to Magic and/or Energy damage. Plasma weapons can harm or heal, depending on how compatible the plasma is with their own physiology.
 
-### _Conductivity/Habits_
+### _Habits_
 
-Under increased pressure, a plasma being becomes superconductive. This causes magnetic fields to lock relative to them; their movement through fields will meet with greater resistance, but they are able to hold themselves in perfect tandem with powerful fields. Flight, hovering, and atmospheric drops become possible.
 
-They will begin to store electromagnetic energy, absorbing and/or warping anything in their area. Should they lose superconductivity before syncing this excess energy, it will be abruptly released.
 
 ## Philosophy and Goals
 
