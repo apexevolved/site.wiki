@@ -17,7 +17,7 @@ Balithi require a mostly carnivorous diet, and an oxygenated environment. Their 
 
 * Balithis' can run on two or four legs; when sprinting on all fours their acceleration counts as x3/x5. Their senses of smell and sound are as sensitive as a cat's.
 
-* Balithis' particular eyes are able to see Tapestral and Threadbare Particles, as well as a less limited spectrum of time, conferring +1 Defense.
+* Balithis' particular eyes are able to see all Fifth Dimensional Phenomena, as well as a less limited spectrum of time, conferring +1 Defense.
 
 * Balithis' claws have a weapon value of 1 Lethal that is counted into their roll similarly to brass knuckles, but against organic life this damage counts as Aggravated. They also confer a climbing bonus of +1.
 
