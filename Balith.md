@@ -13,7 +13,7 @@ Balith resemble humanoid domestic cats, and are human-sized. They come in innume
 Balithi require a mostly carnivorous diet, and an oxygenated environment. Their other biological tolerances fairly closely resemble humans.
 
 ## *Powers, Abilities and Traits*
-* (Power) 9 Lives. Killing a Balith, or rather making them stay dead, is a feat unto itself. Their unique biology allows them to return from death nine times. If the Balith dies of old age, they are reborn as an infant from their own corpse, otherwise they usually just gain a nasty scar once their body regenerates. This ability is a function of their biology, and as such, has its limits. If a limb is severed and not near enough to be healed when their body regenerates, that limb is lost. Likewise, if their body is completely destroyed, they are permanently dead.
+* (Power) 9 Lives. Killing a Balith, or rather making them stay dead, is a feat unto itself. Their unique biology allows them to return from death nine times. If the Balith dies of old age, they are reborn as an infant from their own corpse, otherwise they usually just gain a nasty scar once their body regenerates. This ability is Magical in nature.
 
 * Balithis' can run on two or four legs; when sprinting on all fours their acceleration counts as x3/x5. Their senses of smell and sound are as sensitive as a cat's.
 
