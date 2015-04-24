@@ -26,6 +26,7 @@ Translation note: spapre do not capitalize written names as we do in English.  C
 			* **Luminosity:** 0.075 Sol
 			* **Mean Surface Temp.:** 3,850K
 
+## Physical Description
 * Spapre (plant-type-of-people) do not have a voice box and vocal chords like Dalpre (animal-type-of-people), instead there is a broad membrane which vibrates.  Several factors will vary by jutsi (species[tree structure]), notably the number of these, specific placement along the respiratory tract, or presence of a resonance chamber.
 	* Willow doesn't have a nose.  Instead, she has a resonance chamber and two membranes.
 	* Without a resonance chamber, an individual may sound hollow-voiced, but a voice can be much louder without risking damage.
