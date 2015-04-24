@@ -20,15 +20,15 @@ Beyond this, they have no need to breathe, no reasonable limitations on survivab
 
 As temperatures lower, Plasma beings will begin to change state, becoming gaseous, and ultimately loose their containment.
 
-## Abilities
+## Powers and Abilities
 
-The specific abilities of a Plasma being can vary. They may include:
+The specific Powers of a Plasma being can vary. They may include:
 
 * Thermo or Pyro Kinetics
 * Radiation Control [Includes Electro-Magnetic Manipulation]
 * Gravity Control [Includes Temporal Warping]
 * Controlled Fusion
-* Invulnerabilities
+* Invulnerability
 * Cosmetic Shape Changing
 
 Regardless of their ability to affect external Electro-Magnetics, all Plasma beings are able to create containment for themselves. Most can sense and see EM, and would consider any Tarcis who couldn't to be blind. 
