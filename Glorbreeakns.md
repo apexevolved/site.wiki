@@ -5,7 +5,10 @@ In between the layers of reality, there is a space known as [The Threads](./Thre
 ## Physical Description 
 
 The Glorbreeakns look like giant spiders with fingers on each leg and large, venom carrying fangs. The have 8 eyes, 2 of which are very large, and centered on the face, giving them a creepy resemblance to human face. 
+
 ## Habitat Requirements
+
+The Glorbreeakns
 
 ## Powers and Abilities
 
