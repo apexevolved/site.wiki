@@ -12,7 +12,7 @@ The Glorbreeakns, being from the threads, breath Tapestral vapors that are natur
 
 The Glorbreeakns' thick chitinous exterior allows them to survive in almost any atmosphere, and in most environmental conditions. Only the most extreme heat, cold, pressure, or acidity can harm a glorbreeakn, and they can basically travel to any planet that can support organic/non-crystalline life
 
-## Powers and Abilities
+## Powers, Abilities and Traits
 
 What the Glorbreeakns lack in culture and likeability, they more than make up for in sheer brutality and effectiveness. There are many mechanical advantages simply to being a giant spider, and then they have a few extra on top of that.
 
