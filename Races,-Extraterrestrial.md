@@ -1,3 +1,4 @@
+*[Balith](./Balith)
 * [People of the Thinking Plant](./People-of-the-Thinking-Plant)
 * [The Gruome](./The Gruome)
 * [Sulane](./Sulane)
