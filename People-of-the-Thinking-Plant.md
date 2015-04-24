@@ -55,8 +55,8 @@ An entire caste of their people is dedicated to the preservation of knowledge an
 
 
 ## Avatars of the Mother
-Willow
-Hungar and Chip
+*Willow
+*Hungar and Chip
 
 ## Enemies
 
