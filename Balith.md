@@ -15,7 +15,9 @@ Balithi require a mostly carnivorous diet, and an oxygenated environment. Their 
 ## *Powers, Abilities and Traits*
 * (Power) 9 Lives. Killing a Balith, or rather making them stay dead, is a feat unto itself. Their unique biology allows them to return from death nine times. If the Balith dies of old age, they are reborn as an infant from their own corpse, otherwise they usually just gain a nasty scar once their body regenerates. This ability is Magical in nature.
 
-* Balithis' can run on two or four legs; when sprinting on all fours their acceleration counts as x3/x5. Their senses of smell and sound are as sensitive as a cat's.
+* Balithis' can run on two or four legs; when sprinting on all fours their acceleration counts as x3/x5. 
+
+* Their senses of smell and sound are as sensitive as a cat's.This gives them a +1 bonus to perception roles and negates penalties for darkness as long as there is a tiny bit of light to ampliphy.   
 
 * Balithis' particular eyes are able to see all Fifth Dimensional Phenomena, as well as a less limited spectrum of time, conferring +1 Defense.
 
