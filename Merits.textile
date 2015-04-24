@@ -15,10 +15,7 @@ h2. Physical
 | No guts no glory | (••••)Pre* Feel no pain  | Take Bashing rather than Lethal when Pushing your limits |
 | God-Like People* | (•)Pre* Alien Anatomy •••••, | You can create or play a race that starts with a Power |
 | Adavant Strength* | (••••)Pre* max Intelligence and Wits • | gain 9-again on strength based roles |
-| 7 | 7 | 25 |
-| 8 | 8 | 35 |
-| 9 | 9 | 55 |
-| 10 | 10 | 125 |
+
 
 h2. Social
 
