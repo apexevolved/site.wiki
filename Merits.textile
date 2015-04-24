@@ -5,11 +5,7 @@ h2. Mental
 | Emotionless | (•••) (Pre* Alien Anatomy •+ or Morality •••• or less | You exist without emotion |
 | DHC | (•••)(Pre* Immortal or Alien Anatomy •••+ | Ignore morality but get no 10 agains on social roles |
 | Savant* | (••••)Pre* Max Either Intelligence/Wits • | Select a Mental or Social skill and gain 9-again on roles involving that skill |
-| 6 | 6 | 19 |
-| 7 | 7 | 25 |
-| 8 | 8 | 35 |
-| 9 | 9 | 55 |
-| 10 | 10 | 125 |
+
 
 h2. Physical
 
@@ -33,22 +29,13 @@ h2. Social
 | Zoological prejudice | (• to •••) | Bonus on Social roles with chosen race and minus towards all others |
 | Worshiped |(• to •••••)Pre* Gamma/Mana 6+ | Gain to the dots power followers |
 | Feared | (•••)Pre* Relevant Infamy or Fame •• | Bonus equal to your Mana/Gamma on Intimidation |
-| 8 | 8 | 35 |
-| 9 | 9 | 55 |
-| 10 | 10 | 125 |
+
 
 h2. Mortals Only
 
 | Energy Vampire | (•••) | You drain 1 Mana or Gamma per hour spent with Supernatural being |
 | Fanatic | (••) | Chance you might know something about knowing supernaturals |
 | Irresistible Fragility | (••••)Pre*No second sight merits | Powerful beings are drawn to you.  |
-| 4 | 5 | 17 |
-| 5 | 5 | 18 |
-| 6 | 6 | 19 |
-| 7 | 7 | 25 |
-| 8 | 8 | 35 |
-| 9 | 9 | 55 |
-| 10 | 10 | 125 |
 
 h2. Locations
 
@@ -88,8 +75,3 @@ h2. Combat Styles
 | Multilimbed Grapple | (••••)Pre* Dexterity ••• Alien Anatomy •••+ | Grants a bonus equal to size on opposed grapple checks |
 | Hurl to the Horizon | (•••)Pre* Strength ••••••+,Alpha or Super Strength | x2 range for thrown items |
 | Deft Hands | (•••)Pre* Quickdraw, Dex or Wits ••••••+ | Auto succeed when catching item moving slower than sound while your hands are free |
-| 6 | 6 | 19 |
-| 7 | 7 | 25 |
-| 8 | 8 | 35 |
-| 9 | 9 | 55 |
-| 10 | 10 | 125 |
