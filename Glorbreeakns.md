@@ -25,7 +25,7 @@ What the Glorbreeakns lack in culture and likeability, they more than make up fo
   * Their final asset is their large set of fangs. They have a weapon value of 3 and do 1 additional point of aggravated damage to non material beings. 
 
 
-### _Habits_
+## _Habits_
 
   Glorbreeakns are opportunistic hunters and like any other they tend to be very prone to giving into their impulses. Compared to other so called advanced races the Glorbreeakns are generaly far more primitive and animalistic in nature and because of this they tend not to think twice before before going after viable prey. Sometimes this prey and preferably so quite advanced as life is concerned.  
 
