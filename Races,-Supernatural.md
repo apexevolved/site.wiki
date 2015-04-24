@@ -1,1 +1,1 @@
-* [Glorbreeakns, The Spiders from Beyond](./Spiders)
+* [Glorbreeakns, The Spiders from Beyond](./Glorbreeakns)
