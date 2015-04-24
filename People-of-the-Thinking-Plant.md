@@ -55,8 +55,12 @@ An entire caste of their people is dedicated to the preservation of knowledge an
 
 
 ## Avatars of the Mother
+Willow
+Hungar and Chip
 
 ## Enemies
+
+The Prizmati: This is the greatest enemy to the People. While most of the Prizmati are content on showing general disgust for organic life forms about 14% of the population follows an ancient belief that organic life is imperfect and they  they are deadset on the destruction of all organic life. For obvious reasons the People of made it there mission to stop them and have been doing so for 800 years.
 
 
 # Footnotes
