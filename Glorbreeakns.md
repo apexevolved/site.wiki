@@ -4,7 +4,7 @@ In between the layers of reality, there is a space known as [The Threads](./Thre
 
 ## Physical Description 
 
-The Glorbreeakns look like giant spiders with fingers on each leg and large, venom carrying fangs. The have 8 eyes, 2 of which are very large, and centered on the face, giving them a creepy resemblance to human face. While they are in the material plane, they are fuzzy and black, with thick chitin. However, when they are not inside of a universe, they appear to be made of beams of dark purple light.
+The Glorbreeakns look like giant spiders with fingers on each leg and large, venom carrying fangs. The have 8 eyes, 2 of which are very large, and centered on the face, giving them a creepy resemblance to human face. While they are in the material plane, they are fuzzy and black, with thick chitin. However, when they are not inside of a universe, they appear to be made of beams of dark purple light. Their legs are essentially hollow tubes which contain gases that flow through various chambers causing them to move. Due to this, all of their joints are capable of twisting in any direction,  making them very dextrous and capable of twisting in many strange directions.
 
 ## Habitat Requirements
 
@@ -14,6 +14,11 @@ The Glorbreeakns' thick chitinous exterior allows them to survive in almost any 
 
 ## Powers and Abilities
 
+What the Glorbreeakns lack in culture and likeability, they more than make up for in sheer brutality and effectiveness. There are many mechanical advantages simply to being a giant spider, and then they have a few extra on top of that.
+
+the Glorbreeakns's chitinous exterior gives them an x/x base armor rating
+
+Glorbreeakns are considered to be a size 6 creature in most situations, however due to way they can contort and curl themselves, they can reduce themselves to a size 4 when attempting to squeeze through a small space, hide behind something, or when determining weight.
 
 ### _Habits_
 
