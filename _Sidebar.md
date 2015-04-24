@@ -36,7 +36,6 @@
 
 ## Races
 
-* [Human](./Races,-Human)
 * [Metahuman](./Races,-Metahuman)
 * [Supernatural](./Races,-Supernatural)
 * [Extraterrestrial](./Races,-Extraterrestrial)
