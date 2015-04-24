@@ -4,6 +4,23 @@
 
 Translation note: spapre do not capitalize written names as we do in English.  Capitalization determines the penultimate stress of the word and is only used in foreign names and borrowed words.  In the written language of spapre this is indicated as a horizontal bar above the syllables to be stressed, otherwise the stress is always at the end of the word.
 
+
+
+## Physical Description
+* Spapre (plant-type-of-people) do not have a voice box and vocal chords like Dalpre (animal-type-of-people), instead there is a broad membrane which vibrates.  Several factors will vary by jutsi (species[tree structure]), notably the number of these, specific placement along the respiratory tract, or presence of a resonance chamber.
+	* Willow doesn't have a nose.  Instead, she has a resonance chamber and two membranes.
+	* Without a resonance chamber, an individual may sound hollow-voiced, but a voice can be much louder without risking damage.
+	* More than one membrane?  With practice or training an individual could produce different sounds at the same time, like practicing to wink or wiggle one eyebrow at a time.
+	* Complex speech is still accomplished through lip and tongue interaction in most jutsi, though some do produce complex waveforms, or can mimmic others voices with the membrane alone.  This appears to be an aide to hunting in those jutsi with a natural affinity for mimicry.
+
+* Willow can blush/flush with excitement or exertion because her pores, called stomata, open to both evaporate water for cooling and to exhale oxygen and inhale carbon dioxide as part of photosynthesis.
+	* While the majority of her body’s energy comes from typical vascular cavity respiration (breathing) and digestion, surface structures would feel the effect of increased circulation, leading to flushing.
+	* Shock, prolonged stress, dehydration, or fear will make her pale.
+	* Of course, she blushes various different colours.
+	* And yes, she does most of her sweating from her leaves; specifically the undersides of them, though they are also present along her epidermis and “bark” armour.
+		* Gross fact: people of the thinking plant do not excrete waste in discrete units like most animals, wastes are instead literally evaporated off in their sweat and exchanged with the ground through their feet (roots).
+
+##Habitat
 * **Colony World:** ![kratedlunras](http://cl.ly/image/3j0X101g3Z1r/Screen%20Shot%202014-10-10%20at%209.03.33%20PM.png)
 	* **Translation:** Kratedlunras; origin-type-of-homeworld-type-of-moon, noun.
 	* **Local Date:** Approx. the 70th day of the 5th month, year 3180 after colonization.
@@ -25,21 +42,8 @@ Translation note: spapre do not capitalize written names as we do in English.  C
 			* **Radius:** 0.60 Sol
 			* **Luminosity:** 0.075 Sol
 			* **Mean Surface Temp.:** 3,850K
-
-## Physical Description
-* Spapre (plant-type-of-people) do not have a voice box and vocal chords like Dalpre (animal-type-of-people), instead there is a broad membrane which vibrates.  Several factors will vary by jutsi (species[tree structure]), notably the number of these, specific placement along the respiratory tract, or presence of a resonance chamber.
-	* Willow doesn't have a nose.  Instead, she has a resonance chamber and two membranes.
-	* Without a resonance chamber, an individual may sound hollow-voiced, but a voice can be much louder without risking damage.
-	* More than one membrane?  With practice or training an individual could produce different sounds at the same time, like practicing to wink or wiggle one eyebrow at a time.
-	* Complex speech is still accomplished through lip and tongue interaction in most jutsi, though some do produce complex waveforms, or can mimmic others voices with the membrane alone.  This appears to be an aide to hunting in those jutsi with a natural affinity for mimicry.
-
-* Willow can blush/flush with excitement or exertion because her pores, called stomata, open to both evaporate water for cooling and to exhale oxygen and inhale carbon dioxide as part of photosynthesis.
-	* While the majority of her body’s energy comes from typical vascular cavity respiration (breathing) and digestion, surface structures would feel the effect of increased circulation, leading to flushing.
-	* Shock, prolonged stress, dehydration, or fear will make her pale.
-	* Of course, she blushes various different colours.
-	* And yes, she does most of her sweating from her leaves; specifically the undersides of them, though they are also present along her epidermis and “bark” armour.
-		* Gross fact: people of the thinking plant do not excrete waste in discrete units like most animals, wastes are instead literally evaporated off in their sweat and exchanged with the ground through their feet (roots).
-
+ 
+## Powers and Abilities 
 
 ## Religion
 
@@ -51,6 +55,8 @@ An entire caste of their people is dedicated to the preservation of knowledge an
 
 
 ## Avatars of the Mother
+
+## Enemies
 
 
 # Footnotes
