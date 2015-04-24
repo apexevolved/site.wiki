@@ -8,6 +8,8 @@ As time went by they grew more animous towards their creators, and more curious 
 ##*Physical Description*
 Balith resemble humanoid domestic cats, and are human-sized. They come in innumerable combinations of colors and patterns.
 
+##*Habitat*
+Balithi require a mostly carnivorous diet, and an oxygenated environment. Their other biological tolerances fairly closely resemble humans.
 
 ##*Traits*
 Balithis' can run on two or four legs, and their senses of smell and sound are as sensitive as a cat's.
