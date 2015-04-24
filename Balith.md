@@ -21,7 +21,7 @@ Balith require a mostly carnivorous diet, and an oxygenated environment. Their o
 
 * Balith' particular eyes are able to see all Fifth Dimensional Phenomena, as well as a less limited spectrum of time, conferring +1 Defense.
 
-* Balith' claws have a weapon value of 1 Lethal that is counted into their Brawl roll rather than Weaponry, similarly to brass knuckles, but against organic life this damage counts as Aggravated. They also confer a climbing bonus of +1.
+* Balith' claws and teeth have a weapon value of 1 Lethal that is counted into their Brawl roll rather than Weaponry, similarly to brass knuckles, but against organic life, the claw damage counts as Aggravated. They also confer a climbing bonus of +1.
 
 * Balith are vain and greedy by nature. Because of that and their natural potency, Balith are born with one point of Ego. This stacks with the natural ego they receive from their power (9 Lives) giving them minimum starting Ego 2.
 
