@@ -9,7 +9,7 @@ As time went by they grew more animus towards their creators, and more curious a
 ## *Physical Description*
 Balith resemble humanoid domestic cats, and are human-sized. They come in innumerable combinations of colors and patterns. After their original creation by Isis, they were used by almost the entire Helian race. Over time, different Helian modified them to serve their ends. This leaves Balith with a massive level of biodiversity, as well as many strange genetic traits that can surface randomly or dominate an entire genetic line.
 
-## *Habitat Requirements *
+## *Habitat Requirements*
 Balithi require a mostly carnivorous diet, and an oxygenated environment. Their other biological tolerances fairly closely resemble humans.
 
 ## *Powers, Abilities and Traits*
