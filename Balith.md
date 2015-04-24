@@ -25,7 +25,8 @@ Balith require a mostly carnivorous diet, and an oxygenated environment. Their o
 
 * Balith are vain and greedy by nature. Because of that and their natural potency, Balith are born with one point of Ego. This stacks with the natural ego they receive from their power (9 Lives) giving them minimum starting Ego 2.
 
-## *Habits* The original felines are much akin to their modern cousins. The tend to be food obsessed, greedy and vain. These feature can pop up in a number of ways and at any moment.   
+## *Habits* 
+The original felines are much akin to their modern cousins. The tend to be food obsessed, greedy and vain. These feature can pop up in a number of ways and at any moment.   
 
 ## *Culture*
 Balith are inherently selfish and cunning, and have a dislike for other Balith. They are suave when they want to be, and are known to work with others when the ends align with their own goals. That being said, they usually prefer to work alone.
