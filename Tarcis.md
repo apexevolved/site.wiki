@@ -20,7 +20,7 @@ Beyond this, they have no need to breathe, no reasonable limitations on survivab
 
 As temperatures lower, Plasma beings will begin to change state, becoming gaseous, and ultimately loose their containment.
 
-## Powers and Abilities
+## Powers, Abilities and Traits
 
 The specific Powers of a Plasma being can vary. They may include:
 
