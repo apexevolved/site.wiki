@@ -8,7 +8,7 @@ The Glorbreeakns look like giant spiders with fingers on each leg and large, ven
 
 ## Habitat Requirements
 
-The Glorbreeakns
+The Glorbreeakns, being from the threads, breath tapestrial vapors that are highly noxious to 
 
 ## Powers and Abilities
 
