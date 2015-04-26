@@ -17,6 +17,7 @@ The brain is a maze of electrical synapses and you have to navigate to survive. 
 * life is short for a lord of the lost on average only about 30 years.
 * their claws though small are extremely tough. Able to pierce even the toughest hide or shell. and they have an armor piercing quality of 5. This is because there has to be a wound large enough for them to enter a body.
 * Physical Telepathic Link. A Lady Stealer forges a telepathic link with its host. this allows for communication with the host and knowledge of the language of the host. This also leads to a tendancy of telepathy.
+* I cant feel that. Only half the penalty due to damage.
 
 ## Philosophy and Goals
 
