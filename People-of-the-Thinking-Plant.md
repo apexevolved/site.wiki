@@ -43,7 +43,7 @@ Translation note: spapre do not capitalize written names as we do in English.  C
 			* **Luminosity:** 0.075 Sol
 			* **Mean Surface Temp.:** 3,850K
  
-## Powers and Abilities 
+## Powers, Abilities and Traits 
  * The Peirspapres being that they are plants can detect hormones, pheromones and volatiles. This allows them in effect to read emotions, track very well and to have a basic dialogue with other plants. Because of this the receive the 9 agins quality on empathy rolls. They also receive the same bonus when tracking hormones, pheromones and volatiles producing lifeforms. 
  * Their ability to speak to plants gives them a strange bonus. They are able to affect the growth of a plant in unnatural ways by repeatedly visiting it and coaxing it with a persuasive role. A Peirspapre could for instance could over time make some vines decide to grow into a doors structure effectively rendering it immovable.
  * The Peirspapres have have a innate sense of direction and time as long as they are on a astral body orbiting a star. Effectively granting them the Direction Sense merit as well as a similar effect to determine time.
