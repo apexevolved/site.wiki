@@ -10,7 +10,7 @@ The brain is a maze of electrical synapses and you have to navigate to survive. 
 
 ## Powers, Traits, & Abilities
 
-* (Power) Body piloting is the inherent ability to take over a body leaving is a painful process for the host leaving them unable to use their own limbs. This is an inherently Gamma power granting a ego of 1
+* (Power) Body piloting is the inherent ability to take over a body leaving is a painful process for the host leaving them unable to use their own limbs. This is an inherently Gamma power granting a ego of 1 at character creation like any other power.
 * Physical traits are all determined by the meat sack being controlled
 * size is 0
 * being asexual reproduction is a choice not a necessity. though they make excellent parents teaching their larvae for a full two years before helping them to find a host. the birth is a live generally dropping only one or two larvi.
