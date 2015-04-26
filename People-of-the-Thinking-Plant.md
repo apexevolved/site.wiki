@@ -49,8 +49,7 @@ Translation note: spapre do not capitalize written names as we do in English.  C
  * The Peirspapres have have a innate sense of direction and time as long as they are on a astral body orbiting a star. Effectively granting them the Direction Sense merit as well as a similar effect to determine time.
  * Peirspapres like any other plant have the ability to stand perfectly still. This gives them a + 2 bonus on stealth roles while not moving and receive an additional point of bonus from the first turn when aiming.
  * The People of the Thinking Plant are plants and because of this they are not affected in the same way by poisons and receive a + 2 bonus of Stamina roles to resist poison and disease.
- * 
-
+ 
 
 ## Religion
 
