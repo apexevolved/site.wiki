@@ -4,3 +4,4 @@
 * [Sulane](./Sulane)
 * [Tarcis](./Tarcis)
 * [Turuxian](./Turuxian)
+* [Slukteevis](./Slukteevis)
