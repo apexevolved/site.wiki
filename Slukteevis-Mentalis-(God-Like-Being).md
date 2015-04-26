@@ -16,6 +16,7 @@ The brain is a maze of electrical synapses and you have to navigate to survive. 
 * being asexual reproduction is a choice not a necessity. though they make excellent parents teaching their larvae for a full two years before helping them to find a host. the birth is a live generally dropping only one or two larvi.
 * life is short for a lord of the lost on average only about 30 years.
 * their claws though small are extremely tough. Able to pierce even the toughest hide or shell. and they have an armor piercing quality of 5. This is because there has to be a wound large enough for them to enter a body.
+* Physical Telepathic Link. A Lady Stealer forges a telepathic link with its host. this allows for communication with the host and knowledge of the language of the host. This also leads to a tendancy of telepathy.
 
 ## Philosophy and Goals
 
