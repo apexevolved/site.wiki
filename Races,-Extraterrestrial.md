@@ -4,4 +4,4 @@
 * [Sulane](./Sulane)
 * [Tarcis](./Tarcis)
 * [Turuxian](./Turuxian)
-* [Slukteevis](./Slukteevis)
+* [Slukteevis Mentalis (God Like Being)](Slukteevis Mentalis (God Like Being))
