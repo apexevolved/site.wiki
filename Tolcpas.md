@@ -1,7 +1,5 @@
 ![tolcpas](http://s.webcore.io/image/3q0f082A3l2H/Screen%20Shot%202015-04-26%20at%202.50.51%20PM.png)
 
-* Real Name: 
-
 * **Real Name:** tolcpas cnita ractsani
 * **Aliases:** Leaves; [in sense something which one brought] "below a fragile sky".
 * **Identity:** Doesn't officially exist; occupational ghost.
