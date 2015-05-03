@@ -10,7 +10,7 @@ The Glorbreeakns males look like giant spiders with fingers on each leg and larg
 
 The Glorbreeakns, being from the threads, breath Tapestral vapors that are naturally hazardous to most creatures as they cause particles to resist each other across 5 dimensions. This rare fifth dimensional gas only exists in the Tapestry and the must take in a sac of this gas to breathe once every 24 hours or rapidly suffocate. Most of their body is composed of a large sac that holds enough vapor to last the glorbreeakn at least 10 hours before having to return to the Threads and breath again.
 
-The Glorbreeakns' thick chitinous exterior allows them to survive in almost any atmosphere, and in most environmental conditions. Only the most extreme heat, cold, pressure, or acidity can harm a glorbreeakn, and they can basically travel to any planet that can support organic/non-crystalline life
+The Glorbreeakns' thick chitinous exterior allows them to survive in almost any atmosphere, and in most environmental conditions. Only the most extreme heat, cold, pressure, or acidity can harm a glorbreeakn, and they can basically travel to any planet that can support organic/non-crystalline life. Glorbreeakns are also capable of surviving in the vacuum of space.
 
 ## Powers, Abilities and Traits
 
@@ -22,6 +22,7 @@ What the Glorbreeakns lack in culture and likeability, they more than make up fo
   * Glorbreeakns are considered to be a size 6 creature in most situations, however due to way they can contort and curl themselves, they can reduce themselves to a size 4 when attempting to squeeze through a small space, hide behind something, or when determining weight.
   * A cosmic spiders horrific material appearance acts as both a bonus and a drawback. When there stare their enemies in the eye it gives them a dreadful fright. This gives them the 9 gain quality on intimidation roles. This is a weakness because they often creep out there allies and almost every humanoid they encounter as well. Because of this they can not receive 10s again on social roles when dealing with humanoids unless they have a particular proclivity for spiders or through direct mental coercion.
   * A Glorbreeakns eyes are possibly there greatest stregth. They provide them with 360 degree vision as well as allowing them to see heat, all spectrums of light, electromagnetism and Tapestral Particles.
+  * Just like their terrestrial counterparts, glorbreeakns have the ability to climb on walls and ceilings, and therefore have a climb speed. they achieve this by creating a slightly charged electromagnetic field between microscopic hairs on their bodies which stick to whatever surface they are near.
   * Their final asset is their large set of fangs. They have a weapon value of 3 and do 1 additional point of aggravated damage to non material beings. 
 
 
