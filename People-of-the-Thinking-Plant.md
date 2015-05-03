@@ -2,7 +2,7 @@
 
 *Peirspapres.*  Literal translation: thinking-type-of-plant-type-of-person, noun.  From *pensi*: thinks / ponders / considers / cogitates / reasons / reflects upon; *spati*: plant / herb / greenery; and *prenu*: person / people.  Short-hand: *spapre*; plant-type-of-person.
 
-Translation note: spapre do not capitalize written names as we do in English.  Capitalization determines the penultimate stress of the word and is only used in foreign names and borrowed words.  In the written language of spapre this is indicated as a horizontal bar above the syllables to be stressed, otherwise the stress is always at the end of the word.
+Translation note: spapre do not capitalize written names as we do in English.  Capitalization determines the stress of the word and is only used in foreign names and borrowed words.  In the written language of spapre this is indicated as a horizontal bar above the syllables to be stressed, otherwise the stress is always at the second-to-last syllable.
 
 
 
