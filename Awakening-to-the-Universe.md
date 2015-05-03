@@ -1,6 +1,6 @@
 _By Ku'urtaksus (Yew), first Avatar of the Mother._
 
-Throughout the course of our lives, the spirit of youth slowly fades into systematic complexity. A vivacious and wandering spirit once full of colour and life becomes a dull monotonous tone. Long forgotten are the days where moments had the weight of the universe. Far gone are the romantic melodies of the curious mind. And most of all; the beautify of the simple is lost in the blaring static.
+Throughout the course of our lives, the spirit of youth slowly fades into systematic complexity. A vivacious and wandering spirit once full of colour and life becomes a dull monotonous tone. Long forgotten are the days where moments had the weight of the universe. Far gone are the romantic melodies of the curious mind. And most of all; the beauty of the simple is lost in the blaring static.
 
 The voices that flood our lives and govern our thoughts now drown out our own imaginations. There is but one voice that rings out against the clutter, one song that rises against the faded grey. The cure for a fading world, a call for enterprise and excitement, the experience.
 
