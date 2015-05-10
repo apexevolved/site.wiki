@@ -8,11 +8,10 @@
 
 ## [Places of Interest](./Places of Interest)
 
+## [Relics](./Relics)
+
 
 # [Heros](./Heros)
-
-
-## [Fallen Heroes](./Fallen Heroes)
 
 
 # [Villains](villains)
