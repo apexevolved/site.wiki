@@ -18,4 +18,4 @@
 # [The Tyrant](./The Tyrant)
 # [Visage of Yhagni](./Visage of Yhagni)
 # [Wand of Glorb](./Wand of Glorb)
-# [Zues's Lightnight](./Zues's Lightnight)
+# [Zues' Lightnight](./Zues' Lightnight)
