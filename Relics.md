@@ -1,4 +1,4 @@
-# [Aemons Cape](./Aemons Cape)
+# [Aemos' Cape](./Aemos' Cape)
 # [Boots of an ancient god](./Boots of an ancient god)
 # [Brute Tick](./Brute Tick)
 # [Cthaat(The Dark Water)](./Cthaat The Dark Water)
