@@ -5,7 +5,7 @@ This Extremely soft Green blanket is adorned with gold and spider silk filigre a
 
 ## Location:
 
-Zeraquia. Specifically It lays somewhere in the waste once known as the Plains of Aemon. It could be found anywhere in this region due to the constant sand storms tossing it around like a plastic bag. 
+It is located on Zeraquia. Specifically It lays somewhere in the waste once known as the Plains of Aemon. It could be found anywhere in this region due to the constant sand storms tossing it around like a plastic bag. 
 
 ## Abilities: 
 
