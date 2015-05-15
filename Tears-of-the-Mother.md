@@ -6,7 +6,7 @@ Small and almost fully clear, with a low index of refraction, these objects are 
 
 ## Location
 
-Tears are exceedingly rare consumable items that can be found on _spapre_ inhabited worlds linked to the Network via a World Tree, as _mammu'es_ visits these worlds, and are occasionally brought to other worlds by the super-rich or super-lucky as prized collectors items.  Some Avatars carry a tear with them in remembrance of a fallen comrade.
+Tears are exceedingly rare consumable items that can be found on _spapre_ inhabited worlds linked to the Network via a World Tree, as _mammu'es_ visits these worlds, and are occasionally brought to other worlds by the super-rich or super-lucky as prized collectors items.  Not all who possess one are fully aware of the power, significance, or value of what they hold.  Some Avatars carry a tear with them in remembrance of a fallen comrade.
 
 Being exceedingly difficult to visually perceive would indicate that certain sites—notably sites of large scale catastrophes, wars, etc. where multiple Avatars lost their lives—have a higher chance of previously undiscovered tears simply lying around, waiting to be found.
 
