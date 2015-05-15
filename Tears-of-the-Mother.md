@@ -22,7 +22,7 @@ Consumption of a tear is an act that is noticed by _mammu'es_ as they are extens
 
 ## Drawbacks
 
-Tears, being a result of the extreme emotional duress of a goddess, are unfortunate objects to possess.  Their interactions can be complex, and the impact can vary wildly from person to person and species to species.  Certain "cursed items" of jewelry may simply have a tear unwittingly incorporated as a gemstone.
+Tears, being a result of the extreme emotional duress of a goddess, are unfortunate objects to possess.  Their interactions can be complex, and the impact can vary wildly from person to person and species to species.  Some "cursed items" of jewelry may simply have a tear unwittingly incorporated as a gemstone.
 
 Certain effects are common.  If the possessor is an emotional being, the longer they are in physical contact with the tear the more melancholy and withdrawn they will become.  This process can result in the suicide of the owner, though it can take years—sometimes a large portion of the lifespan of the owner—to reach that level.  If the possessor is lacking in emotions the tear will simply make them listless and uncomfortable, eventually impacting ordinary sleep cycles and ability to function normally.
 
