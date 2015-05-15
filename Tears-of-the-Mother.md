@@ -16,7 +16,9 @@ These objects don't want to be seen.
 
 ## Abilities
 
-Upon consuming a tear and visualizing a single desired outcome, reality will adapt to make it so.  This effectively grants a single use wish, though as with any wish-granting mechanism being specific is of paramount importance.  The universe isn't very good at interpretation or understanding intent.  Consumption of a tear is an act that is noticed by _mammu'es_ as they are extensions of her own abilities. Depending on the wish or scope of the alteration to reality, one might just end up getting a visit.
+Upon consuming a tear and visualizing a single desired outcome, reality will adapt to make it so.  This effectively grants a single use wish, though as with any wish-granting mechanism being specific is of paramount importance.  The universe isn't very good at interpretation or understanding intent.
+
+Consumption of a tear is an act that is noticed by _mammu'es_ as they are extensions of her own abilities. Depending on the wish or scope of the alteration to reality, one might just end up getting a visit.  Additionally, due to the way the tear is incorporated into the user's soul when consumed, this creates a sympathetic connection between the user and _mammu'es_.
 
 ## Drawbacks
 
