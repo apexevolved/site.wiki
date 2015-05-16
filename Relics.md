@@ -11,6 +11,7 @@
 # [Paradox](./Paradox)
 # [Prototype Enhancer Suit](./Prototype Enhancer Suit)
 # [Remains of Bugg-Shash](./Remains of Bugg-Shash)
+# [Tears of the Mother](./Tears of the Mother)
 # [The Crown of Sygnakk](./The Crown of Sygnakk)
 # [The Darklight Prism](./The Darklight Prism)
 # [The mask of Pain](./The mask of Pain)
