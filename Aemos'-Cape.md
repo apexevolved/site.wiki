@@ -12,4 +12,4 @@ The legends about aemos' glorious cape have much truth in them. It does indeed c
 
 ## Drawbacks
 
-Aemos had a dark and prejudice soul. When a human adorns his cape they cannot gain the 8,9 or 10 agains qualities when dealing with non human like beings. When a non human wheres it Aemos actively seeks to cause their death. It gains the ability to move and will try to catch up or even strangle the where when the moment strikes. It may even choose to grant its benefits to the where only to take them away at just the moment that it will get them killed.
+Aemos had a dark and prejudice soul. When a human adorns his cape they cannot gain the 8,9 or 10 agains qualities when dealing with non human like beings. When a non human wheres it Aemos actively seeks to cause their death. It gains the ability to move and will try to catch up or even strangle the wearer when the moment strikes. It may even choose to grant its benefits to the wearer only to take them away at just the moment that it will get them killed.
