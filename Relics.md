@@ -2,7 +2,7 @@
 # [Boots of an ancient god](./Boots of an ancient god)
 # [Brute Tick](./Brute Tick)
 # [Cthaat(The Dark Water)](./Cthaat The Dark Water)
-# [Eye Dugull](./Eye Dugull)
+# [Eye of Dugull](./Eye of Dugull)
 # [Gaun-Dool](./Gaun-Dool)
 # [Head of Myokis](./Head of Myokis)
 # [Life Wierd](./Life Wierd)
