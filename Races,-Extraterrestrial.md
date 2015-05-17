@@ -1,7 +1,9 @@
 * [Balith](./Balith)
 * [People of the Thinking Plant](./People-of-the-Thinking-Plant)
-* [The Gruome](./The Gruome)
+* [Slukteevis Mentalis (God Like Being)](Slukteevis Mentalis (God Like Being)
 * [Sulane](./Sulane)
 * [Tarcis](./Tarcis)
+* [The Greys}(./The Greys)
+* [The Gruome](./The Gruome)
 * [Turuxian](./Turuxian)
-* [Slukteevis Mentalis (God Like Being)](Slukteevis Mentalis (God Like Being))
+
