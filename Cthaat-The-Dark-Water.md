@@ -1,6 +1,6 @@
 ## Description 
 
-This perfect sphere of iridescent black ooze with wispy tentacles seems to move its arms with purpose. Cthaat is nothing more the physical material manifestation of the shadow. It is itself a being that has no control or understanding as to what it is. Cthaat simply wishes to become and needs only to touch solid matter or even better a being to do so.
+This perfect sphere of iridescent black ooze with wispy tentacles seems to move its arms with purpose. Cthaat is nothing more than the physical material manifestation of the shadow. It is itself a being that has no control or understanding as to what it is. Cthaat simply wishes to become and needs only to touch solid matter or even better a being to do so.
  
 
 ## Location 
