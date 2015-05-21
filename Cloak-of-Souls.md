@@ -10,7 +10,7 @@ This Relic is currently in the possession of Raiph the Reaper.
 * Health 7
 * Regeneration 5
 * The cloak's base size is 4 and can increase up to size 15 or decrease to size 0, and can alter its durability, texture, shape, rigidity and density. 
-     *Abilities granted to bearer
+     * Abilities granted to bearer
 * If the bearer's Humanity is 7 or higher, the cloak grants the bearer the ability to command the cloak to form tendrils that can use the cloak's basic abilities, as well as perform tasks such as brawl and weaponry attacks, grappling, lock picking, and so on. 
 * If the bearer's Humanity is 8 or higher, the cloak grants the bearer a flight speed equal to double their base land speed.
 
