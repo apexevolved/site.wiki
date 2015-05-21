@@ -8,6 +8,7 @@
 * [Combat](./Combat)
 * [Effects of Gamma, Mana or Source](./Effects-of-Gamma,-Mana-or-Source,-The)
 * [Ego](./Ego)
+* [Firearms](./Firearms)
 * [Merits](./Merits)
 * [Morality](./Morality)
 * [XP Cost](./XP-Cost)
