@@ -8,7 +8,7 @@ When not in use, it is a black liquid contained in a bowl or phial. When touched
 * Super Strength •••••
 * +5 to all Persuasion, Intimidation and Subterfuge rolls
 * Touch of the Ages: Whatever the bearer touches ages at the rate of 10 years per second.
-* The bearer of the Mark always has the ability to control when they use the abilities granted by the Mark, with the exception of the toxic touch.
+* The bearer of the Mark always has the ability to control when they use the abilities granted by the Mark, with the exception of the Touch of the Ages.
 
 
 ## Drawbacks
