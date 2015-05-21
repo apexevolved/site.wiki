@@ -3,7 +3,7 @@ The temple is named not only for the powers it grants, but for the fate of those
 ## Location
 
 ## Abilities granted
-* Regeneration •••••
+* Regeneration ••••• •••••
 * Visage of Despair: By maintaining eye contact with another being for one round, the bearer may force their target to experience untold agony and pain.
 * The bearer gains the ability to absorb the pain and agony of others; this forces them to fully experience any detrimental effects their target has.
 
