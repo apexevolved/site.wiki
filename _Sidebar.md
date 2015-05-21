@@ -5,6 +5,7 @@
 
 * [Character Sheet](./Character-Sheet)
 * [Character Creation](./Character-Creation)
+* [Combat](./Combat)
 * [Effects of Gamma, Mana or Source](./Effects-of-Gamma,-Mana-or-Source,-The)
 * [Ego](./Ego)
 * [Merits](./Merits)
