@@ -134,3 +134,11 @@ Only one Willpower point can be spent per turn no matter how it's used.
 Willpower can be spent on only one roll at a time in an extended action. If your character goes for broke at each stage (for each roll), you have to spend a Willpower point at each stage.
 
 If for some reason your character's Resolve and/or Composure temporarily increases during play, perhaps as a result of a mystical spell, he gains one Willpower point per dot increase. Essentially, he has access to one or more free Willpower points for the duration of the effect. When his Attribute returns to normal dots, your character loses any extra Willpower points. If they were never spent, he no longer has access to them.
+
+## Teamwork
+
+Characters can aid one another to achieve the same goal. They might work together to assemble an engine, break down a door or break a crook's will. Choose which character is the primary actor. A normal dice pool is assembled for him based on the action. Say, Dexterity + Medicine to administer first aid. The same roll is made for each secondary actor. Any successes collected from assistants are added to the primary actor's dice pool as bonus dice. So, contributors' rolls are made before that of the primary actor.
+
+A dramatic failure on a secondary's roll levies a -4 penalty to the primary actor's roll -- it hinders rather than helps his chances. The primary cannot decide to abandon his action if a contributor's roll contributes few successes or a penalty. He must proceed.
+
+The Storyteller decides how many secondary actors can participate in teamwork, and can limit the actors however he desires. Three people might find space around a patient in order to provide first aid, for example, while five people might be able to work together to build a house.
