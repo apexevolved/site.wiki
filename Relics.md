@@ -12,6 +12,7 @@
 # [Paradox](./Paradox)
 # [Prototype Enhancer Suit](./Prototype Enhancer Suit)
 # [Remains of Bugg-Shash](./Remains of Bugg-Shash)
+# [Ring Of Cowardice](./Ring Of Cowardice)
 # [Ring Of Nothingness](./Ring Of Nothingness)
 # [Tears of the Mother](./Tears of the Mother)
 # [The Crown of Sygnakk](./The Crown of Sygnakk)
