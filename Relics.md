@@ -16,6 +16,7 @@
 # [Ring Of Cowardice](./Ring Of Cowardice)
 # [Ring Of Nothingness](./Ring Of Nothingness)
 # [Tears of the Mother](./Tears of the Mother)
+# [Temple of the Unending](./Temple of the Unending)
 # [The Crown of Sygnakk](./The Crown of Sygnakk)
 # [The Darklight Prism](./The Darklight Prism)
 # [The mask of Pain](./The mask of Pain)
