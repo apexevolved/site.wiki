@@ -1,6 +1,6 @@
 ## Description
 
-This small silver orb seems benign upon first glance. To obtain its power, the potential bearer must gouge out  their eyes or render yourself blind and replace them with the orb by way of a technological or biological medium. They eye can and will change its shape to make itself fir into any desired whole.
+This small silver orb seems benign upon first glance. To obtain its power, the potential bearer must gouge out  their eyes or render yourself blind and replace them with the orb by way of a technological or biological medium. They eye can and will change its shape to make itself fit into any desired hole.
 
 ## Location
 
