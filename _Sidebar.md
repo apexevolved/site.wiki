@@ -12,6 +12,7 @@
 * [Firearms](./Firearms)
 * [Merits](./Merits)
 * [Morality](./Morality)
+* [Resistance](./Resistance) 
 * [XP Cost](./XP-Cost) 
 
 ## Powers
