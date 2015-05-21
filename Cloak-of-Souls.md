@@ -1,0 +1,1 @@
+Forged by an Old One in times long past, this item contains the souls of 10,000 innocent beings, stolen from many worlds.
