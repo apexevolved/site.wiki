@@ -5,7 +5,7 @@ Brute Ticks are about the size of a human thumbnail. They are purple, they have 
 
 ## Location 
 
-Brute ticks originated on the Gruome home world Orua where they are referred to as Ugrk grtkr (Back Fleas) and are treated as nothing more than pests on that planet as they have no effect on the Gruome. The ticks have been found on other worlds, however, and like the Gruome can survive the vacuum of space. In some cases Brute Ticks have piggybacked onto the worlds they intend to conquer, and other times Gruome intentionally infect other vertebrates to either make them better slaves or to create a worthy opponent. In any case they are only found where Gruome have been. 
+Brute Ticks originated on the Gruome home world Orua where they are referred to as Ugrk grtkr (Back Fleas) and are treated as nothing more than pests on that planet as they have no effect on the Gruome. The ticks have been found on other worlds, however, and like the Gruome can survive the vacuum of space. In some cases Brute Ticks have piggybacked onto the worlds they intend to conquer, and other times Gruome intentionally infect other vertebrates to either make them better slaves or to create a worthy opponent. In any case they are only found where Gruome have been. 
 
 
 ## Abilities 
