@@ -8,7 +8,7 @@ It is currently in the possession of the Helian her calls herself Truesight. She
 
 ## Abilities
 
-Grants bearer all-around vision that can pierce any material. Their vision can also detect all spectrums of light and peers into the tapestry revealing the true of even magical illusions. The eye also forces it owner to view their action from the point of view of anyone they interact with.
+Grants bearer all-around vision that can pierce any material. Their vision can also detect all spectrums of light and peers into the tapestry revealing the true nature of even magical illusions. The eye also forces it owner to view their action from the point of view of anyone they interact with.
 
 ## Drawbacks
 
