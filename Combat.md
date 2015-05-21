@@ -27,7 +27,7 @@ if there’s more than one
 * Autofire Medium Burst: 10 or so bullets at one to three targets, with a +2 bonus to each
 attack roll; -1 per roll for each target if there’s more than one
 * Autofire Short Burst: Three bullets at a single target with a +1 bonus to the roll
-* Concealment: Barely -1; partially -2; substantially -3; fully, see “Cover”
+* Concealment: Barely -1; partially -2; substantially -3; fully, see “Firearms”
 * Dodge: Double target’s Defense
 * Drawing a Weapon: Requires one action (one turn) without a Merit, and could negate
 Defense
