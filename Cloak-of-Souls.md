@@ -8,7 +8,7 @@ This Relic is currently in the possession of Raiph the Reaper. Raiph currently r
 
 ## Cloaks Statistics and Abilities.
 
-*  This being derives it power from its host as because of this its Source is equal to bearer's G,M,S Stat
+*  This being derives it power from its host; due to this its Source is equal to bearer's G,M,S Stat
 * Attributes are as follows: Int 2, Wits 3, Res 3, Str 2, Dex 3, Sta 2, Pre 1, Man 1, Com 3
 * Powers: Regeneration 5 and Shape Changing 5 
 * The cloak's base size is 4 and can increase up to size 15 or decrease to size 0, and can alter its durability, texture, shape, rigidity and density.
