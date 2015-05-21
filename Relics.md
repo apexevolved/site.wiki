@@ -4,7 +4,6 @@
 # [Brute Tick](./Brute Tick)
 # [Cloak of Souls](./Cloak of Souls)
 # [Cthaat(The Dark Water)](./Cthaat The Dark Water)
-# [Eye of Dugull](./Eye of Dugull)
 # [Gaun-Dool](./Gaun-Dool)
 # [Head of Myokis](./Head of Myokis)
 # [Life Wierd](./Life Wierd)
