@@ -15,6 +15,7 @@
 # [Remains of Bugg-Shash](./Remains of Bugg-Shash)
 # [Ring Of Cowardice](./Ring Of Cowardice)
 # [Ring Of Nothingness](./Ring Of Nothingness)
+# [Smoke Of True Horror](./Smoke Of True Horror)
 # [Tears of the Mother](./Tears of the Mother)
 # [Temple of the Unending](./Temple of the Unending)
 # [The Crown of Sygnakk](./The Crown of Sygnakk)
