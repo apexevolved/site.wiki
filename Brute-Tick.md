@@ -1,6 +1,6 @@
 ## Description 
 
-Brute Ticks are about the size of a human thumbnail. They are purple, they have 8 legs and eyes, a hinged armor shell, two antennae that stretch the length of their body, four razor sharp fangs which it uses to gain access to the spinal fluid of its victims and a stinger that it uses to replace the spinal fluid with its venom. They only feed on vertebrates that are susceptible to poison. The Brute Tick has 5 health, 5 armor, 3 defense, 5 points of physical invulnerability and Super Strength.   
+Brute Ticks are about the size of a human thumbnail. They are purple, they have 8 legs and eyes, a hinged armor shell, two antennae that stretch the length of their body, four razor sharp fangs which it uses to gain access to the spinal fluid of its victims and a stinger that it uses to replace the spinal fluid with its venom. They only feed on vertebrates that are susceptible to poison. The Brute Tick has 5 health, 5 armor, 3 defense, 5 points of Physical Invulnerability and Super Strength.   
  
 
 ## Location 
