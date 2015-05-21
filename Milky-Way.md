@@ -10,10 +10,7 @@
 
 ## [Places of Interest](./Places of Interest)
 
-
 ## [Heros](./Heros)
-
 
 ## [Villains](villains)
 
-* [Penumbra](./Penumbra)
