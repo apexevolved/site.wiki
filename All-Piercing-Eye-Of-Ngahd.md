@@ -12,4 +12,4 @@ Grants bearer all-around vision that can pierce any material. Their vision can a
 
 ## Drawbacks
 
-Bearer cannot sleep, nor look away from anything in their sight range. Because of this they suffer from a constant state of exhaustion that increases by one for every day until the remove the eye. They also grant the 9 again quality to anyone using a gaze attack on them. They also suffer a penalty of -2 to all Humanity and derangement rolls that happen as a result of evil actions, as the bearer cannot help but see all consequences of their actions.
+Bearer cannot sleep, nor look away from anything in their sight range. Because of this they suffer from a constant state of exhaustion that increases by one for every day until they remove the eye. They also grant the 9 again quality to anyone using a gaze attack on them. They also suffer a penalty of -2 to all Humanity and derangement rolls that happen as a result of their evil actions, as the bearer cannot help but see all consequences of their actions.
