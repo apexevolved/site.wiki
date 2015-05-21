@@ -4,8 +4,8 @@
 | Skill Specialty | 3 |
 | First dot in a Power | 75 |
 | Specimen  | 75 |
-| Power cost after first dot same archetype | New dots x 5 |
-| Power cost after first dot other archetype | New dots x 7 |
+| Favored Powers cost after first dot | New dots x 5 |
+| Other Powers cost after first dot  | New dots x 7 |
 | Artifacts/Supertech | New dots x 2 |
 | Merit | New dots x 2 |
 | Gamma/Mana/Source | New dots x 8 |
