@@ -7,7 +7,6 @@ When not in use, it is a black liquid contained in a bowl or phial. When touched
 * Physical Invulnerability •••••
 * +5 to all Persuasion, Intimidation and Subterfuge rolls
 * Touch of the Ages: Whatever the bearer touches ages at the rate of 10 years per second, and each round they are in physical contact suffer 1 point of aggravated damage. The bearer cannot wear clothes and leaves a very obvious trail.
-* 
 
 
 ## Drawbacks
