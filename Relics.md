@@ -1,4 +1,5 @@
 # [Aemos' Cape](./Aemos' Cape)
+# [All Piercing Eye Of Ngahd](./All Piercing Eye Of Ngahd)
 # [Boots of an ancient god](./Boots of an ancient god)
 # [Brute Tick](./Brute Tick)
 # [Cloak of Souls](./Cloak of Souls)
