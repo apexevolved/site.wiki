@@ -3,7 +3,7 @@
 
 # Rules
 
-* [Ations and Extended Actions](./Ations and Extended Actions)
+* [Actions](./Actions)
 * [Character Sheet](./Character-Sheet)
 * [Character Creation](./Character-Creation)
 * [Combat](./Combat)
@@ -12,7 +12,7 @@
 * [Firearms](./Firearms)
 * [Merits](./Merits)
 * [Morality](./Morality)
-* [XP Cost](./XP-Cost)
+* [XP Cost](./XP-Cost) 
 
 ## Powers
 * [Use of Powers](./Use-of-Powers)
