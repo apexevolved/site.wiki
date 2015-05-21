@@ -4,11 +4,10 @@ When not in use, it is a black liquid contained in a bowl or phial. When touched
 ## Location
 
 ## Abilities granted to bearer
-* Teleportation
-* Super Strength •••••
+* Physical Invulnerability •••••
 * +5 to all Persuasion, Intimidation and Subterfuge rolls
-* Touch of the Ages: Whatever the bearer touches ages at the rate of 10 years per second. The bearer cannot wear clothes and leaves a very obvious trail.
-* The bearer of the Mark always has the ability to control when they use the abilities granted by the Mark, with the exception of the Touch of the Ages.
+* Touch of the Ages: Whatever the bearer touches ages at the rate of 10 years per second, and each round suffer 1 point of aggravated damage. The bearer cannot wear clothes and leaves a very obvious trail.
+* The bearer must sacrifice a dot of Willpower every time they activate the mark.
 
 
 ## Drawbacks
