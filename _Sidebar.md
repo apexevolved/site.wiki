@@ -3,6 +3,7 @@
 
 # Rules
 
+* [Ations and Extended Actions](./Ations and Extended Actions)
 * [Character Sheet](./Character-Sheet)
 * [Character Creation](./Character-Creation)
 * [Combat](./Combat)
