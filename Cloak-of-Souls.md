@@ -7,7 +7,7 @@ This Relic is currently in the possession of Raiph the Reaper.
 
 ## Abilities
 * Source equal to bearer's Power Stat
-* Health 7
+* Stamina 3
 * Regeneration 5
 * The cloak's base size is 4 and can increase up to size 15 or decrease to size 0, and can alter its durability, texture, shape, rigidity and density. 
 
