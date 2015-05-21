@@ -9,6 +9,7 @@
 * [Effects of Gamma, Mana or Source](./Effects-of-Gamma,-Mana-or-Source,-The)
 * [Ego](./Ego)
 * [Merits](./Merits)
+* [Morality](./Morality)
 * [XP Cost](./XP-Cost)
 
 ## Powers
