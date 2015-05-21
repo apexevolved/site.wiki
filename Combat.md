@@ -16,7 +16,7 @@ Add bonus dice based on weapon used or effect performed, and then subtract penal
 for circumstance conditions. Roll your remaining pool. Each success equates to a Health point
 of damage inflicted, the type of which is determined by the nature of the attack.
 The Storyteller describes the attack and wound in narrative terms.
-Possible Modifiers
+Possible Modifiers are...
 
 * Aiming: +1 per turn to a +3 maximum
 * All-Out Attack: +2 with Brawl or Weaponry attack; lose Defense
