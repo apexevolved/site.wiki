@@ -39,7 +39,7 @@
 * [Space](./Space)
 
 
-## Races
+## Other Races
 
 * [Supernatural](./Races,-Supernatural)
 * [Extraterrestrial](./Races,-Extraterrestrial)
