@@ -19,6 +19,7 @@ The temple can be summoned to any world with potential hosts. This is done(accor
 * The transformed being no longer requires any of the life requirement she's had in life. For example a human would needs no water, food, air or rest.
 * Ne Sad are the source of vampirism in the multiverse. A such they can permanently spend a point of their Source to turn a near dead victim(or someone they drained for this purpose) into a vampire.
 *  The Ne Sad are like the hive parents of vampires(or Vak as they are known on zeriquia and some other places.)and as such they can see through they eyes of any vampire created from his line. She can also detect if her kin are in a frenzied state.
+* Ne Sad gain fangs and a bite attack with a weapon value of 2.
 
 ## Drawbacks
 
