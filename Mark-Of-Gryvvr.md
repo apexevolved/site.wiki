@@ -8,11 +8,11 @@ The mark is on the unconscious undecayed body of its last bearer. She is in a cr
 
 ## Abilities granted to bearer
 
-upon permanently burning a point a of willpower the marked being gains the following benefits for a scene.
+Upon permanently sacrificing a dot of Willpower the marked being gains the following benefits for a scene:
 * Physical Invulnerability ••••• with the hitch can be harmed by someone he trust.
 * Specimen at a value of ••••• with same hitch
 * +5 to all Persuasion, Intimidation and Subterfuge rolls
-* Touch of the Ages: Whatever the bearer touches ages at the rate of 10 years per second, and each round they are in physical contact suffer 1 point of aggravated damage. The bearer cannot wear clothes and leaves a very obvious trail.
+* Touch of the Ages: Whatever the bearer touches ages at the rate of 10 years per second, and each round they are in physical contact suffer 1 point of aggravated damage. The bearer cannot wear clothes, nor wield weapons and leaves a very obvious trail.
 
 
 ## Drawbacks
