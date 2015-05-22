@@ -1,10 +1,10 @@
 ## Description
 
-The temple itself is a portal of sorts into the demi plane of Nesadah. The temple is named not only for the powers it grants, but for the fate of those who wield its power; a fate most can never escape. To gain its power, one must complete an ancient ritual that binds a piece of the dark god Ne Sad and its powers to the bearer. These powers are fueled by the blood and lifeforce in which they have consumed.
+The temple itself is a portal of sorts into the demi plane of Nesadah. The temple is named not only for the powers it grants, but for the fate of those who wield its power; a fate most can never escape. To gain its power, one must complete an ancient ritual that binds a piece of the dark god Ne Sad and its powers to the bearer. These powers are fueled by the blood and lifeforce in which they have consumed. 
 
 ## Location
 
-The temple can be summoned to any world with potential hosts. This is done(according to legend) by using all of the blood of 100 beings to write the words "Nesadah Become" with it. It must contain the blood of all 100 sentient beings. If done correctly the temple itself forms around the summoner and transforms them. The temple staying in this location and cannot be reactivated through the sacrifice of A sentient being's blood to the Altar that forms its center. The temple is currently located on the planet Zeriquia in the countrey of Kilva Druc. 
+The temple can be summoned to any world with potential hosts. This is done(according to legend) by using  the blood of 100 beings to write the words "Nesadah Become" with it in one connected image. It must contain the blood of all 100 sentient beings. If done correctly the temple itself forms around the summoner and transforms them. The temple staying in this location and cannot be reactivated through the sacrifice of A sentient being's blood to the Altar that forms its center. The temple is currently located on the planet Zeriquia in the countrey of Kilva Druc. 
 
 ## Abilities granted
 
