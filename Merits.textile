@@ -5,9 +5,9 @@ h2. Mental
 | Emotionless | (•••) (Pre* Alien Anatomy •+ or Morality •••• or less | You exist without emotion |
 | DHC | (•••)(Pre* Immortal or Alien Anatomy •••+ | Ignore morality but get no 10 agains on social roles |
 | Savant* | (••••)Pre* Max Either Intelligence/Wits • | Select a Mental or Social skill and gain 9-again on roles involving that skill |
-| Sence Power | (••••)Pre* Resolve and Composure •••+ | Gain the ability to decerne the G,M,S or Power level and Location of supernatural beings. |
+| Seance Power | (••••)Pre* Resolve and Composure •••+ | Gain the ability to decerne the G,M,S or Power level and Location of supernatural beings. |
 
-h2. Physical
+h2. Physical   
 
 | Alien Anatomy* | (• to •••••)(Must Be Taken at Character Creation) | have features that aren't quite human.  |
 | Feel no pain | (••••)Pre* Alien Anatomy •••+ or Composure •••+ | Ignore damage penalties equal to your size |
