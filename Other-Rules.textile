@@ -38,3 +38,16 @@ Drug/Toxicity
 | Prescription Drug (Generic) | 3 - 5 |
 | Tramadol | 5 |
 | Tylenol 3 | 3 |
+
+h2. Durability
+
+Material/Durability Rating
+
+| Wood, hard plastic, thick glass | 1 |
+| Stone, aluminum | 2 |
+| Steel, iron | 3 |
+| per reinforced layer | +1 |
+
+h2. Electrocution 
+
+| _Source_ | _Example_ | _Damage_ |
