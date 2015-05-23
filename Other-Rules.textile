@@ -1,7 +1,7 @@
 
 h2. Confined Spaces Combat
 
-| *Confined Space* | *Minimum Total* | *Size* |
+| *Confined Space* | *Minimum Total Size* |
 | 55-Gallon Drum | 3 |
 | Car Trunk | 3 |
 | Subcompact Car | 3 |
