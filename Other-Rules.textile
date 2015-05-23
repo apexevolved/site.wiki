@@ -52,6 +52,5 @@ h2. Electrocution
 | Minor | Wall Socket | 4 Bashing |
 | Major | Protective Fence | 6 Bashing | 
 | Severe | Junction Box | 8 Bashing | 
-| Fatal | 10 Bashing | * |
+| Fatal | 10 Bashing | Death Check |
 
-h2. monkey
