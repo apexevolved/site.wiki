@@ -37,6 +37,16 @@ h2. Drug Overdose Toxicity
 | Tramadol | 5 |
 | Tylenol 3 | 3 |
 
+h2. Poison Toxicity
+
+| *Poison/Toxin* | Toxicity |
+| Ammonia [Inhalation] | 3 |
+| Bleach [Ingestion] | 4 |
+| Cyanide [Ingestion or Inhalation] | 7 |
+| Drug/Alcohol Abuse (Ingestion, Inhalation, Injection) | 3 - 7 |
+| Salmonella [Ingestion] | 2 |
+| Venom [Injection or Ingestion] | 3 - 8 | 
+
 h2. Durability
 
 Material/Durability Rating
@@ -78,3 +88,24 @@ h2. Grappling Summary
 * Possible maneuvers include: Attack with a drawn weapon, Damage an opponent, Disarm an opponent, Draw a weapon, Immobilize an opponent, Render an opponent prone, Turn a drawn weapon, and Use an opponent as protection from ranged attacks.
 
 * Attempting to break free is always an option instead of performing an overpowering maneuver.
+
+h2. Holding Breath Chart
+
+| *Stamina* | *Time* |
+| 1 | 30 seconds |
+| 2 | 1 minute |
+| 3 | 2 minutes |
+| 4 | 4 minutes |
+| 5 | 8 minutes |
+| 6 | 15 minutes |
+| 7 | 30 minutes |
+* If your character is in combat, she can hold her breath for one turn per Stamina dot.
+
+h2. Measurement Conversions
+| 1 mile per hour | 1.61 kilometers per hour |
+| 1 kilometer per hour | 0.621 miles per hour |
+| 1 foot per second | 1 yard per turn |
+| 1 mile per hour | 1.47 yards per turn |
+| 1 yard per turn | 0.682 miles per hour |
+| 1 kilometer per hour | 0.621 yards per turn |
+| 1 yard per turn | 1.10 kilometers per hour |
