@@ -2,10 +2,10 @@ People with the Firearms Skill have spent time learning to use and understand gu
 
 
 
-## Archaic Firearms
+h2. Archaic Firearms
 
-Type	Damage	Ranges	Clip	Strength	Size	Special
-Flintlock Musket	2	30/60/120	1	3	4	8-Again Rule
+| *Type* | *Damage* | *Ranges* | *Clip* | *Strength* | *Size* | *Special* |
+| Flintlock Musket | 2 | 30/60/120 | 1 | 3 | 4 | 8-Again Rule |
 Flintlock Musket (Double)	2	30/60/120	2	3	4	8-Again Rule
 Flintlock Pistol (Single)	1	15/30/60	1	2	2	-
 Flintlock Pistol (Double)	1	15/30/60	2	2	2	-
