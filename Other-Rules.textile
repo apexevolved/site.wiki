@@ -51,9 +51,12 @@ h2. Electrocution
 | *Source* | *Example* | *Damage* |
 | Minor | Wall Socket | 4 Bashing |
 | Major | Protective Fence | 6 Bashing | 
-| Severe | Junction Box | 8 Bashing | 
+| Severe | Junction Box | 8 Bashing |
 | Fatal | 10 Bashing | Death Check |
 
-H2. Fire
+h2. Fire
 
 | *Size of Fire* | *Damage* |
+| Torch | 1 |
+| Bonfire | 2 |
+| Inferno | 3 |
