@@ -60,3 +60,21 @@ h2. Fire
 | Torch | 1 |
 | Bonfire | 2 |
 | Inferno | 3 |
+
+| *Heat of Fire* | *Damage Modifier* |
+| Candle (First-Degree Burns) | - |
+| Torch (Second-Degree Burns) | + 1 |
+| Bunsen Burner (Third-Degree Burns) | + 2 |
+| Chemical Fire / Molten Metal | + 3 |
+
+h2. Grappling Summary
+
+* Roll Strength + Brawl - opponent's Defense for the attacker to get a grip on the target.
+
+* The target's next action can be dedicated to breaking free. Roll Strength + Brawl - the attacker's Strength. Any successes indicate breaking free. Or, the target can attempt to apply an overpowering maneuver to the attacker, participating in the grapple rather than trying to break free. Roll Strength + Brawl - the attacker's Strength. Any successes allow for a maneuver.
+
+* If the attacker's grip on the target persists, and he is free to do so, the attacker can try to apply an overpowering maneuver to the victim. Roll the attacker's Strength + Brawl - the target's Strength. Any successes allow for a maneuver.
+
+* Possible maneuvers include: Attack with a drawn weapon, Damage an opponent, Disarm an opponent, Draw a weapon, Immobilize an opponent, Render an opponent prone, Turn a drawn weapon, and Use an opponent as protection from ranged attacks.
+
+* Attempting to break free is always an option instead of performing an overpowering maneuver.
