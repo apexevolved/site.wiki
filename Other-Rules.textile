@@ -53,3 +53,5 @@ h2. Electrocution
 | Major | Protective Fence | 6 Bashing | 
 | Severe | Junction Box | 8 Bashing | 
 | Fatal | 10 Bashing | * |
+
+h2. monkey
