@@ -50,4 +50,4 @@ Material/Durability Rating
 
 h2. Electrocution 
 
-| _Source_ | _Example_ | _Damage_ |
+| *Source* | *Example* | *Damage* |
