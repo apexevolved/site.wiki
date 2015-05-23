@@ -12,6 +12,7 @@
 * [Firearms](./Firearms)
 * [Merits](./Merits)
 * [Morality](./Morality)
+* [Other Rules](./Other Rules)
 * [Resistance](./Resistance) 
 * [XP Cost](./XP-Cost) 
 
