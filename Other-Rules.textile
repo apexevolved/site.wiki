@@ -2,20 +2,20 @@
 h2. Confined Spaces Combat
 
 Confined Space/Minimum Total Size
-* 55-Gallon Drum 3
-* Car Trunk 3
-* Subcompact Car 3
-* Coffin 4
-* Compact Or Sports Car 4
-* Phone Booth 4
-* Bathroom 5
-* Light Airplane 5
-* Mid-Size Car 5
-* Cluttered Bedroom 6
-* Full-Size Car 6
-* SUV	6
-* Airliner 7
-* Shark Cage 7
+| 55-Gallon Drum | 3 |
+| Car Trunk | 3 |
+| Subcompact Car | 3 |
+| Coffin | 4 |
+| Compact Or Sports Car | 4 |
+| Phone Booth | 4 |
+| Bathroom | 5 |
+| Light Airplane | 5 |
+| Mid-Size Car | 5 |
+| Cluttered Bedroom | 6 |
+| Full-Size Car | 6 |
+| SUV | 6 |
+| Airliner | 7 |
+| Shark Cage | 7 |
 
 Example: a Size 7 werewolf swinging a Size 3 axe at a fellow passenger of a mid-size car suffers a -5 penalty.
 
@@ -28,12 +28,12 @@ Drug/Toxicity
 | Aleve | 4 |
 | Bayer | 3 |
 | Codeine | 4 |
-Demerol	5
-Hospital Drug (Generic) 4 - 7
-Morphine 6
-OTC Drug (Generic) 2 - 4
-OxyContin 4
-Percocet 4
-Prescription Drug (Generic) 3 - 5
-Tramadol 5
-Tylenol 3 3
+| Demerol | 5 |
+| Hospital Drug (Generic) | 4 - 7 |
+| Morphine | 6 |
+| OTC Drug (Generic) | 2 - 4 |
+| OxyContin | 4 |
+| Percocet | 4 |
+| Prescription Drug (Generic) | 3 - 5 |
+| Tramadol | 5 |
+| Tylenol 3 | 3 |
