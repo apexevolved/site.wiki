@@ -1,21 +1,21 @@
 
-# Confined Spaces Comabt
+# Confined Spaces Combat
 
 Confined Space	Minimum Total Size
-55-Gallon Drum	3
-Car Trunk	3
-Subcompact Car	3
-Coffin	4
-Compact Or Sports Car	4
-Phone Booth	4
-Bathroom	5
-Light Airplane	5
-Mid-Size Car	5
-Cluttered Bedroom	6
-Full-Size Car	6
-SUV	6
-Airliner	7
-Shark Cage	7
+* 55-Gallon Drum 3
+* Car Trunk 3
+* Subcompact Car 3
+* Coffin 4
+* Compact Or Sports Car 4
+* Phone Booth 4
+* Bathroom 5
+* Light Airplane 5
+* Mid-Size Car 5
+* Cluttered Bedroom 6
+* Full-Size Car 6
+* SUV	6
+* Airliner 7
+* Shark Cage 7
 
 Example: a Size 7 werewolf swinging a Size 3 axe at a fellow passenger of a mid-size car suffers a -5 penalty.
 
