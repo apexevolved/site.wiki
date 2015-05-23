@@ -1,5 +1,5 @@
 
-# Confined Spaces Combat
+h2. Confined Spaces Combat
 
 Confined Space/Minimum Total Size
 * 55-Gallon Drum 3
@@ -21,13 +21,13 @@ Example: a Size 7 werewolf swinging a Size 3 axe at a fellow passenger of a mid-
 
 A character of Size 5 or smaller never suffers these penalties to attempts to operate a vehicle. Pilot's seats are not built for giants, though, so characters of Size 6 and up suffer full penalties to these Dexterity-based rolls.
 
-# Drug Overdose Toxicity 
+h2. Drug Overdose Toxicity 
 
 Drug/Toxicity
 
 | Aleve | 4 |
 | Bayer | 3 |
-Codeine	4
+| Codeine | 4 |
 Demerol	5
 Hospital Drug (Generic) 4 - 7
 Morphine 6
