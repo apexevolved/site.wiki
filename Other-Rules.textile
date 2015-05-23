@@ -102,6 +102,7 @@ h2. Holding Breath Chart
 * If your character is in combat, she can hold her breath for one turn per Stamina dot.
 
 h2. Measurement Conversions
+
 | 1 mile per hour | 1.61 kilometers per hour |
 | 1 kilometer per hour | 0.621 miles per hour |
 | 1 foot per second | 1 yard per turn |
