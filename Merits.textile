@@ -16,7 +16,7 @@ h2. Physical
 | God-Like People* | (•)Pre* Alien Anatomy •••••, | You can create or play a race that starts with a Power |
 | Adavant Strength* | (••••)Pre* max Intelligence and Wits • | gain 9-again on strength based roles |
 | G-Tolerance | (••)Pre* Composure •••, Pilot ••• or Alien Anatomy | Ignore penalties from disorientation due to gravitational or centrifugal forces. |
-| Free Diver | (• to •••••)Pre* Composure ••• | Multiply the length of time that you can hold your breath in non threatening situations equal to your dots in this merit.
+| Free Diver | (• to •••••)Pre* Composure ••• | Multiply the length of time that you can hold your breath in non threatening situations equal to your dots in this merit. |
 
 h2. Social
 
