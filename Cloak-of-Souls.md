@@ -1,6 +1,6 @@
 ## Description
 
-Forged by an Old One in times long past, this item contains the souls of 10,000 innocent beings, taken from  denizens of many worlds. It is living being, and can communicate with its bearer by way of empathic impressions - Raiph describes this interaction through colors, textures and waves of emotion. It also retains full control over its actions,but it can be moved or controlled if it is willing with some input from the bearer. It has the color of burnt blood, and to the touch, feels liquid in its relaxed state. It constantly moves of its own accord and seems to be moving in a breeze that isn't present. The Cloak can establish an empathetic connection with any being it touches, because of this it has the tendency of touching newly met individuals.
+Forged by an Old One in times long past, this item contains the souls of 10,000 innocent beings, taken from  denizens of many worlds. It is living being, and can communicate with its bearer by way of empathic impressions - Raiph describes this interaction through colors, textures and waves of emotion. It also retains full control over its actions, but it can be moved or controlled if it is willing with some input from the bearer. It has the color of burnt blood, and to the touch, feels liquid in its relaxed state. It constantly moves of its own accord and seems to be moving in a breeze that isn't present. The Cloak can establish an empathic connection with any being it touches, thusly it has the tendency of touching newly met individuals.
 
 ## Location
 
@@ -12,7 +12,7 @@ This Relic is currently in the possession of Raiph the Reaper. Raiph currently r
 * Attributes are as follows: Int 2, Wits 3, Res 3, Str 2, Dex 3, Sta 2, Pre 1, Man 1, Com 3
 * Powers: Regeneration 5 and Shape Changing 5 
 * The cloak's base size is 4 and can increase up to size 15 or decrease to size 0, and can alter its durability, texture, shape, rigidity and density.
-*  The Cloak can for an empathic bond with any being it touches. Through this it gains only their current surface thought and an emotional impression of the being that it touches. No memories or other knowledge can be obtained this way.
+*  The Cloak can for an empathic bond with any being it touches. Through this it gains only their current surface thoughts and an emotional impression of the being that it touches. No memories or other knowledge can be obtained this way.
 
 ## Abilities granted to bearer
 
