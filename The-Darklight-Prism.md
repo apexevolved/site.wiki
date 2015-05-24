@@ -4,7 +4,7 @@ The prism appears to be a clear crystal pyramid that has two iridescent pyramids
 
 ## Location
 
-Somewhere on Verrux.
+In the possession of the Glorb Braxtin. He is in the company of a few other powerful beings and is constantly traveling the stars
 
 ## Abilities
 
