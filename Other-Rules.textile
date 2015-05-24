@@ -89,7 +89,7 @@ h2. Grappling Summary
 
 * Attempting to break free is always an option instead of performing an overpowering maneuver.
 
-h2. Holding Breath Chart
+h2. Holding your Breath 
 
 | *Stamina* | *Time* |
 | 1 | 30 seconds |
