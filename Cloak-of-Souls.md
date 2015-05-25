@@ -18,7 +18,7 @@ This Relic is currently in the possession of Raiph the Reaper. Raiph currently r
 
 * If the bearer's Humanity is 7 or higher, the cloak grants the bearer the ability to command the cloak to form tendrils that can use the cloak's basic abilities, as well as perform tasks such as brawl and weaponry attacks, grappling, lock picking, and so on. 
 * If the bearer's Humanity is 8 or higher, the cloak grants the bearer a flight speed equal to double their base land speed.
-* A being who is truly at peace with all things, that is a being with a 10 mortality is given the option to merge with the cloak and in doing so gain all of its powers and abilities as listed. Any attributes that the cloak had that were higher than the hosts replace them.
+* A being who is truly at peace with all things, that is, a being with a Humanity 10, is given the option to merge with the cloak and in doing so gain all of its powers and abilities as listed. Any attributes that the cloak had that were higher than the hosts replace them.
 
 ## Drawbacks
 The cloak cannot be used by any being whose humanity is lower than 5, and actively attempts to stop its wearer from committing purely evil acts. This includes the murder of innocents, for example, but not killing someone to save the life of an innocent. If a character with Humanity 5 or lower dons the cloak, it immediately entangles said character and attempts to kill them any way it can. This also applies if a character wearing the cloak has their Humanity fall below 5. The Cloak is also inherently suspicious of these beings and will urge its wearer to leave their company.  
