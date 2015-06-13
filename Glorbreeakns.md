@@ -17,12 +17,19 @@ The Glorbreeakns' thick chitinous exterior allows them to survive in almost any 
 What the Glorbreeakns lack in culture and likeability, they more than make up for in sheer brutality and effectiveness. There are many mechanical advantages simply to being a giant spider, and then they have a few extra on top of that.
 
   * (Power)Telepathy: The Cosmic Spiders are inherently telepathic. It allows them to manipulate and understand their prey as well as the environment that prey may live in.
-  * The webs they lay are far more than that. They weave them into bridges across 5 dimensions. This allows them to make bridgeways or portals(Known by them as a cosmic funnel) with an extended craft roll. Making a successful web requires 10 successes at 1 hour per role.  
+
+  * The webs they lay are far more than that. They weave them into bridges across 5 dimensions. This allows them to make bridgeways or portals(Known by them as a cosmic funnel) with an extended craft roll. Making a successful web requires 10 successes at 1 hour per role.
+  
   * The Glorbreeakns chitinous exterior gives them an 2/2 base armor rating
+
   * Glorbreeakns are considered to be a size 6 creature in most situations, however due to way they can contort and curl themselves, they can reduce themselves to a size 4 when attempting to squeeze through a small space, hide behind something, or when determining weight.
+
   * A cosmic spiders horrific material appearance acts as both a bonus and a drawback. When there stare their enemies in the eye it gives them a dreadful fright. This gives them the 9 gain quality on intimidation roles. This is a weakness because they often creep out there allies and almost every humanoid they encounter as well. Because of this they can not receive 10s again on social roles when dealing with humanoids unless they have a particular proclivity for spiders or through direct mental coercion.
+
   * A Glorbreeakns eyes are possibly there greatest stregth. They provide them with 360 degree vision as well as allowing them to see heat, all spectrums of light, electromagnetism and Tapestral Particles.
+
   * Just like their terrestrial counterparts, glorbreeakns have the ability to climb on walls and ceilings, and therefore have a climb speed. they achieve this by creating a slightly charged electromagnetic field between microscopic hairs on their bodies which stick to whatever surface they are near.
+
   * Their final asset is their large set of fangs. They have a weapon value of 3 and do 1 additional point of aggravated damage to non material beings. 
 
 ## Cost
