@@ -6,6 +6,7 @@
 * [Slukteevis Mentalis (God Like Being)](Slukteevis Mentalis (God Like Being))
 * [Sulane](./Sulane)
 * [Tarcis](./Tarcis)
+* [Theat](./Theat)
 * [The Gruome](./The Gruome)
 * [Turuxian](./Turuxian)
 * [Vedas](./Vedas)
