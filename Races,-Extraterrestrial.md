@@ -3,7 +3,7 @@
 * [Helian](./Helian)
 * [Nefilim](./Nefilim)
 * [People of the Thinking Plant](./People-of-the-Thinking-Plant)
-* [Slukteevis Mentalis (God Like Being)](Slukteevis Mentalis (God Like Being))
+* [Slukteevis Mentalis ](Slukteevis Mentalis )
 * [Sulane](./Sulane)
 * [Tarcis](./Tarcis)
 * [Theat](./Theat)
