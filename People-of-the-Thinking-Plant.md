@@ -1,6 +1,6 @@
 ![peirspapres](http://cl.ly/image/3N3g1X2P0u0g/Screen%20Shot%202014-10-10%20at%208.58.35%20PM.png)
 
-*Peirspapres.*  Literal translation: thinking-type-of-plant-type-of-person, noun.  From *pensi*: thinks / ponders / considers / cogitates / reasons / reflects upon; *spati*: plant / herb / greenery; and *prenu*: person / people.  Short-hand: *spapre*; plant-type-of-person.
+*Peirspapres.*  Literal translation: thinking-type-of-plant-type-of-person, noun.  From *pensi*: thinks / ponders / considers / cogitates / reasons / reflects upon; *spati*: plant / herb / greenery; and *prenu*: person / people.  Shorthand: *spapre*; plant-type-of-person.
 
 Translation note: spapre do not capitalize written names as we do in English.  Capitalization determines the stress of the word and is only used in foreign names and borrowed words.  In the written language of spapre this is indicated as a horizontal bar above the syllables to be stressed, otherwise the stress is always at the second-to-last syllable.
 
@@ -12,7 +12,7 @@ Translation note: spapre do not capitalize written names as we do in English.  C
 	* Willow doesn't have a nose.  Instead, she has a resonance chamber and two membranes.
 	* Without a resonance chamber, an individual may sound hollow-voiced, but a voice can be much louder without risking damage.
 	* More than one membrane?  With practice or training an individual could produce different sounds at the same time, like practicing to wink or wiggle one eyebrow at a time.
-	* Complex speech is still accomplished through lip and tongue interaction in most jutsi, though some do produce complex waveforms, or can mimmic others voices with the membrane alone.  This appears to be an aide to hunting in those jutsi with a natural affinity for mimicry.
+	* Complex speech is still accomplished through lip and tongue interaction in most jutsi, though some do produce complex waveforms, or can mimic others voices with the membrane alone.  This appears to be an aide to hunting in those jutsi with a natural affinity for mimicry.
 
 * Willow can blush/flush with excitement or exertion because her pores, called stomata, open to both evaporate water for cooling and to exhale oxygen and inhale carbon dioxide as part of photosynthesis.
 	* While the majority of her body’s energy comes from typical vascular cavity respiration (breathing) and digestion, surface structures would feel the effect of increased circulation, leading to flushing.
@@ -48,11 +48,20 @@ Translation note: spapre do not capitalize written names as we do in English.  C
 ## Powers, Abilities and Traits 
 
 * The Peirspapres being that they are plants can detect hormones, pheromones and volatiles. This allows them in effect to read emotions, track very well and to have a basic dialogue with other plants. Because of this the receive the 9 agins quality on empathy rolls. They also receive the same bonus when tracking hormones, pheromones and volatiles producing lifeforms. 
+
 * Their ability to speak to plants gives them a strange bonus. They are able to affect the growth of a plant in unnatural ways by repeatedly visiting it and coaxing it with a persuasive role. A Peirspapre could for instance could over time make some vines decide to grow into a doors structure effectively rendering it immovable.
+
 * The Peirspapres have have a innate sense of direction and time as long as they are on a astral body orbiting a star. Effectively granting them the Direction Sense merit as well as a similar effect to determine time.
+
 * Peirspapres like any other plant have the ability to stand perfectly still. This gives them a + 2 bonus on stealth roles while not moving and receive an additional point of bonus from the first turn when aiming.
+
 * The People of the Thinking Plant are plants and because of this they are not affected in the same way by poisons and receive a + 2 bonus of Stamina roles to resist poison and disease.
+
 * The vast majority of plant people have natural weapons by way of claws and bark-beak or teeth.  (This will vary by species and diet; i.e. insect eaters have more needle-like front teeth, fish eaters have more razor-like teeth, plant eaters have no teeth, but razor-edged crushing jaws.)
+
+## Cost
+
+Alien Anatomy •••
  
 
 ## Religion
@@ -71,7 +80,7 @@ An entire caste of their people is dedicated to the preservation of knowledge an
 
 ## Enemies
 
-The Prizmati: This is the greatest enemy to the People. While most of the Prizmati are content on showing general disgust for organic life forms about 14% of the population follows an ancient belief that organic life is imperfect and they  they are deadset on the destruction of all organic life. For obvious reasons the People of made it there mission to stop them and have been doing so for 800 years.
+The Prizmati: This is the greatest enemy to the People. While most of the Prizmati are content on showing general disgust for organic life forms about 14% of the population follows an ancient belief that organic life is imperfect and they  they are dead set on the destruction of all organic life. For obvious reasons the People of made it there mission to stop them and have been doing so for 800 years.
 
 
 # Footnotes
