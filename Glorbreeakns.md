@@ -4,7 +4,7 @@ In between the layers of reality, there is a space known as [The Threads](./Thre
 
 ## Physical Description 
 
-The Glorbreeakns males look like giant spiders with fingers on each leg and large, venom carrying fangs. The have 8 eyes, 2 of which are very large, and centered on the face, giving them a creepy resemblance to human face. This octet of creepy eyes are capable of seeing in the visible spectrum, the infra-red and ultraviolet spectrums, the electro-magnetic spectrum, and some tapestrial shit. While they are in the material plane, they are fuzzy and black, with thick chitin. However, when they are not on the material plane, they appear to be made of beams of dark purple and white light. Their legs are essentially hollow tubes which contain fluids that flow through various chambers causing them to move. Due to this and special joints, all of their joints are capable of twisting in any direction,  making them capable of Strange maneuvers. The females are tremendous blood thirsty mad women. They only lose this blood lust for 3 years after they lay there eggs in which she raises her young. After this time the return to their natural bloodthirsty state and will even kill her own young. 
+The Glorbreeakns males look like giant spiders with fingers on each leg and large, venom carrying fangs. The have 8 eyes, 2 of which are very large, and centered on the face, giving them a creepy resemblance to human face. This octet of creepy eyes are capable of seeing in the visible spectrum, the infrared and ultraviolet spectrums, the electromagnetic spectrum, and some tapestrial shit. While they are in the material plane, they are fuzzy and black, with thick chitin. However, when they are not on the material plane, they appear to be made of beams of dark purple and white light. Their legs are essentially hollow tubes which contain fluids that flow through various chambers causing them to move. Due to this and special joints, all of their joints are capable of twisting in any direction,  making them capable of Strange maneuvers. The females are tremendous bloodthirsty mad women. They only lose this blood lust for 3 years after they lay there eggs in which she raises her young. After this time the return to their natural bloodthirsty state and will even kill her own young. 
 
 ## Habitat Requirements
 
@@ -25,10 +25,14 @@ What the Glorbreeakns lack in culture and likeability, they more than make up fo
   * Just like their terrestrial counterparts, glorbreeakns have the ability to climb on walls and ceilings, and therefore have a climb speed. they achieve this by creating a slightly charged electromagnetic field between microscopic hairs on their bodies which stick to whatever surface they are near.
   * Their final asset is their large set of fangs. They have a weapon value of 3 and do 1 additional point of aggravated damage to non material beings. 
 
+## Cost
+
+Alien Anatomy •••••, God-Like People •
+
 
 ## _Habits_
 
-  Glorbreeakns are opportunistic hunters and like any other they tend to be very prone to giving into their impulses. Compared to other so called advanced races the Glorbreeakns are generaly far more primitive and animalistic in nature and because of this they tend not to think twice before before going after viable prey. When a glorbreeakn eats, they are feeding on both the electromagnetic/psychic energies within the brain, and they feed on the carrion. Much like most spiders, they inject their victims with a venom that paralyses and liquifies the internal organs. they usually suck the brains out as soon as the kill is made, and then wrap up the corpse to save for later. whenever a glorbreeakn feeds on a being with high brain activity, they take on some of the personality traits of the victim for around 24 hours. they also absorb all of the victims knowledge and memories, sometimes gaining temporary dots in skills. 
+  Glorbreeakns are opportunistic hunters and like any other they tend to be very prone to giving into their impulses. Compared to other so called advanced races the Glorbreeakns are generaly far more primitive and animalistic in nature and because of this they tend not to think twice before before going after viable prey. When a glorbreeakn eats, they are feeding on both the electromagnetic/psychic energies within the brain, and they feed on the carrion. Much like most spiders, they inject their victims with a venom that paralyses and liquefies the internal organs. they usually suck the brains out as soon as the kill is made, and then wrap up the corpse to save for later. whenever a glorbreeakn feeds on a being with high brain activity, they take on some of the personality traits of the victim for around 24 hours. they also absorb all of the victim's knowledge and memories, sometimes gaining temporary dots in skills. 
 
 
 ## Philosophy and Goals
