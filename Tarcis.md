@@ -32,6 +32,11 @@ The specific Powers of a Plasma being can vary. They may include:
 * The Tarcis are a multi core surrounded by burning gas. Due to this any being who makes a melee attack on them take a point one aggravated damage and five points when they are grappled. 
 * Plasma weapons can harm or heal, depending on how compatible the plasma is with their own physiology.
 
+## Cost
+
+Alien Anatomy •••••, God-Like People •
+
+
 ### _Habits_
 
 
