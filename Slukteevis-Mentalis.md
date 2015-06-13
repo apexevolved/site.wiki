@@ -13,11 +13,15 @@ The brain is a maze of electrical synapses and you have to navigate to survive. 
 * (Power) Body piloting is the inherent ability to take over a body leaving is a painful process for the host leaving them unable to use their own limbs. This is an inherently Gamma power granting a ego of 1 at character creation like any other power.
 * Physical traits are all determined by the meat sack being controlled
 * size is 0
-* being asexual reproduction is a choice not a necessity. though they make excellent parents teaching their larvae for a full two years before helping them to find a host. the birth is a live generally dropping only one or two larvi.
+* being asexual reproduction is a choice not a necessity. though they make excellent parents teaching their larvae for a full two years before helping them to find a host. the birth is a live generally dropping only one or two larvae.
 * life is short for a lord of the lost on average only about 30 years.
 * their claws though small are extremely tough. Able to pierce even the toughest hide or shell. and they have an armor piercing quality of 5. This is because there has to be a wound large enough for them to enter a body.
-* Physical Telepathic Link. A Lady Stealer forges a telepathic link with its host. this allows for communication with the host and knowledge of the language of the host. This also leads to a tendancy of telepathy.
-* I cant feel that. Only half the penalty due to damage.
+* Physical Telepathic Link. A Lady Stealer forges a telepathic link with its host. this allows for communication with the host and knowledge of the language of the host. This also leads to a tendency of telepathy.
+* Sulkies don't feel the pain that there hosts are subjected to. Because of this they are subject only half the penalty from damage.
+
+## Cost
+
+Alien Anatomy •••••, God-Like People •
 
 ## Philosophy and Goals
 
