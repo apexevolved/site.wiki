@@ -6,7 +6,11 @@ outside a body they look like a crab with Pincers on each leg. Inside each pince
 
 ## Habitat
 
-The brain is a maze of electrical synapses and you have to navigate to survive. there are pathways that will take you to the bases of reality and others that remember the birth of the Cosmos though they can survive outside a body physically they will starve in of 48 hrs.
+It is not known where the origin of the Sulkteevis was even they themselves do not know and they treat the brain and its maze of electrical synapses that they navigate to survive as their home. They can survive outside a host but they will starve after of 48 hrs. They can also suppress their aging as long as they have a host.
+
+## Population and Rarity 
+
+Sulkies are dealt with in most cases with distrust and poison. Because of this they are not very common. You might find a single host within a colony of one million people. This makes them quite rare.
 
 ## Powers, Traits, & Abilities
 
