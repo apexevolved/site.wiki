@@ -44,6 +44,10 @@ Translation note: spapre do not capitalize written names as we do in English.  C
 			* **Radius:** 0.60 Sol
 			* **Luminosity:** 0.075 Sol
 			* **Mean Surface Temp.:** 3,850K
+
+## Population and Rarity
+
+There are roughly 12,000,000,000 members of the Periscope people spread across the colonies they control but are not often found off of them. Because of this they are considered to be fairly common on worlds in wich they have a world tree but nearly unseen on other worlds.
  
 ## Powers, Abilities and Traits 
 
