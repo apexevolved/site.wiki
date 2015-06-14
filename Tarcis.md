@@ -8,17 +8,21 @@ A Star-soul divorced from their stellar form is a being of Plasma, loosely given
 
 ## Physical Description 
 
-Tarcis are initially born as a ball of Plasma in Space, but this isn't an effective form to communicate with other beings. The shape of their containment will instinctually mimic traits of the first beings they come across, though their appearance will remain unique to them. If this is a gendered race, they will default to the gender that births life. Most find it difficult to change out of this initial imprinted identity, but some have succeeded. Corona, for example, met a mixed group of mostly humanoids first; as a former white dwarf star, she appears as a short and solidly built female humanoid. If she had met a sentient syngnathidae, 'she' would have been 'he', and appeared more like a seahorse.
+Tarcis are initially born as a ball of Plasma in Space, but this isn't an effective form to communicate with other beings. The shape of their containment will instinctively mimic traits of the first beings they come across, though their appearance will remain unique to them. If this is a gendered race, they will default to the gender that births life. Most find it difficult to change out of this initial imprinted identity, but some have succeeded. Corona, for example, met a mixed group of mostly humanoids first; as a former white dwarf star, she appears as a short and solidly built female humanoid. If she had met a sentient syngnathidae, 'she' would have been 'he', and appeared more like a seahorse.
 
 As Celestial beings, Tarcis are invariably of Striking Appearance, and many have a reasonably high Presence.
 
 ## Habitat Requirements
 
-Plasma beings devour very nearly everything they encounter, absorbing matter and energy rather than simply displacing it. In space, they can subsist on interstellar medium. Interacting with objects without devouring them requires them to use their electro-magnetic containment as a barrier.
+Plasma beings devour very nearly everything they encounter, absorbing matter and energy rather than simply displacing it. In space, they can subsist on interstellar medium. Interacting with objects without devouring them requires them to use their electromagnetic containment as a barrier.
 
 Beyond this, they have no need to breathe, no reasonable limitations on survivable pressure (though at higher pressures they tip over into being superconductive) and are able to survive enormous temperature ranges. This allows them to exist in space or within various atmospheres on planetary surfaces.
 
 As temperatures lower, Plasma beings will begin to change state, becoming gaseous, and ultimately loose their containment.
+
+## Population and Rarity 
+
+A tarcis can only form either in rare cases a collapsing star or by way of the Sun Eater. As such there only a few of them and this makes them extremely rare.
 
 ## Powers, Abilities and Traits
 
