@@ -1,13 +1,11 @@
 
 
-
-
+Helian where the first of the races created by The Ancients to help them police and control the galaxy. However they where also the first to turn against their masters. The helian though were told simply to help look after lower life decided that they themselves were like gods and deserved to have subjects of their own. Thusly they convinced the other races created by Ancients, the Anunnaki and the Vedas, to help them create a slave race that they would all share. These beings where the Humans. They placed humans on two worlds. Earth and Zeriquia. Due to the breach in galactic law this started a galactic war that ended with the destruction of the home worlds of all three races.
 
 ## Physical Description
 
 * Helian looks in all ways like humans. Their features are much like that of middle eastern people from earth and are the progenitors of those features in the human race. The tend to have lightly tanned skin, black hair and dark brown eyes.
 	
-
 ## Habitat
 
 * **Last Colony World:**  The Moon Adrina
