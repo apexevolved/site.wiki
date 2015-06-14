@@ -12,6 +12,10 @@ The Glorbreeakns, being from the threads, breath Tapestral vapors that are natur
 
 The Glorbreeakns' thick chitinous exterior allows them to survive in almost any atmosphere, and in most environmental conditions. Only the most extreme heat, cold, pressure, or acidity can harm a glorbreeakn, and they can basically travel to any planet that can support organic/non-crystalline life. Glorbreeakns are also capable of surviving in the vacuum of space.
 
+## Population and Rarity 
+
+Though the Glorb have numbers in the trillions they are spread out far and wide across the multiverse and time. Due to this they are very rare and only known to be more than a myth to beings and races that traverse the tapestry. 
+
 ## Powers, Abilities and Traits
 
 What the Glorbreeakns lack in culture and likeability, they more than make up for in sheer brutality and effectiveness. There are many mechanical advantages simply to being a giant spider, and then they have a few extra on top of that.
