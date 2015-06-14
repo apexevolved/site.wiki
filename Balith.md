@@ -14,6 +14,9 @@ Balith resemble humanoid domestic cats, and are human-sized. They come in innume
 
 Balith require a mostly carnivorous diet, and an oxygenated environment. Their other biological tolerances fairly closely resemble humans and Helean .
 
+## Population and Rarity 
+After a purge was set upon them by their creators The Helian, for revolting against them, there are exactly 163 Balith left. This makes them very rare and due to their natural aversion for one another the races numbers are in constant decline.
+
 ## *Powers, Abilities and Traits*
 
 * (Power) 9 Lives. Killing a Balith, or rather making them stay dead, is a feat unto itself. Their unique biology allows them to return from death nine times. If the Balith dies of old age, they are reborn as an infant from their own corpse, otherwise they usually just gain a nasty scar once their body regenerates. This ability is Magical in nature.
