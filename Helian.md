@@ -8,6 +8,8 @@ Helian where the first of the races created by The Ancients to help them police 
 	
 ## Habitat
 
+Helians have the same requirements to live as humans do. Oxygenated atmosphere and the like.
+
 * **Last Colony World:**  The Moon Adrina
 
         * **Local Date:** ??
