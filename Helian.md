@@ -12,7 +12,7 @@ Helians have the same requirements to live as humans do. Oxygenated atmosphere a
 
 * **Last Colony World:**  The Moon Adrina
 
-        * **Local Date:** ??
+        * **Local Date:** ?
 	* **Gravity:** 1 x Earths
 	* **Radius:** 0.79 Earths
 	* **Mass:** 1.18 Earths<sup>1</sup>
