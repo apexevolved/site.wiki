@@ -23,6 +23,10 @@ Helians have the same requirements to live as humans do. Oxygenated atmosphere a
 		* **Class:** K; Pre-stellar gas giant.
 		* **Radius:** 8.5 Earths
 		* **Orbit:** 47 AU from the primary star and 97 AU from secondary star.
+
+## Population and Rarity 
+
+There are approximately 200 or so Helian left and as such they are considered to be fairly rare.  
 		
 ## Powers, Traits and Abilities
 
