@@ -7,7 +7,7 @@ h2. Mental
 | Savant* | (••••)Pre* Max Either Intelligence/Wits • | Select a Mental or Social skill and gain 9-again on roles involving that skill |
 | Sense Power | (••••)Pre* Resolve and Composure •••+ | Gain the ability to discern the G,M,S or Power level and Location of supernatural beings. |
 | Vale Power | (•••)Pre* Resolve and Composure •••+ | Attempts to sense your power suffer a -2 penalty. |
-| Hide Power | (••••)Pre* Resolve and Composure •••+ Vale Power | All attempts to sense your power fail. |
+| Hide Power | (••••)Pre* Resolve and Composure •••+ Veil Power | All attempts to sense your power fail. |
 
 h2. Physical    
 
