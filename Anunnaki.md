@@ -28,7 +28,7 @@ Alien Anatomy •••••, God-Like People •
 
 ## *Habits*
  
-The original felines are much akin to their modern cousins. The tend to be food obsessed, greedy and vain. These feature can pop up in a number of ways and at any moment.   
+   
 
 ## *Culture*
 
