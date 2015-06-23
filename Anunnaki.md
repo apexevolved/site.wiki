@@ -17,7 +17,7 @@ The Anunnaki are very rare. Only around 20 of them are known to exist and most o
 
 ## *Powers, Abilities and Traits*
 
-* (Power) Specimen. Which the gain at a value of •••••
+* (Power) Specimen. Which they gain at a value of •••••
  
 * Anunnaki were designed to be the harbingers of technological change as well as the perfect storage devices for that information. Because of this the gain the 9 again quality on mental skill roles and also gain the Eidetic memory Merit for free. 
 
