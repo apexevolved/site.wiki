@@ -6,7 +6,7 @@ h2. Mental
 | DHC | (•••)(Pre* Immortal or Alien Anatomy •••+ | Ignore morality but get no 10 agains on social roles |
 | Savant* | (••••)Pre* Max Either Intelligence/Wits • | Select a Mental or Social skill and gain 9-again on roles involving that skill |
 | Sense Power | (••••)Pre* Resolve and Composure •••+ | Gain the ability to discern the G,M,S or Power level and Location of supernatural beings. |
-| Veil Power | (•••)Pre* Resolve and Composure •••+ | Attempts to sense your power or discern details about your aura suffer a -2 penalty. |
+| Veil Power | (•••)Pre* Resolve and Composure •••+ | Attempts to sense your power or discern details about your aura suffer a -2 penalty and sencer can't get 8's,9's or 10's again. |
 | Hide Power | (••••)Pre* Resolve and Composure •••+ Veil Power | All attempts to sense your power fail. |
 
 h2. Physical    
