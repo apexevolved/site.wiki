@@ -1,9 +1,9 @@
 ![tolcpas](http://s.webcore.io/image/3q0f082A3l2H/Screen%20Shot%202015-04-26%20at%202.50.51%20PM.png)
 
 * **Real Name:** tolcpas cnita ractsani
-** **Translation:** Leaves; [in sense something which one brought] "below a fragile sky".
+ * **Translation:** Leaves; [in sense something which one brought] "below a fragile sky".
 * **Aliases:** {la mivmroka’i} ({le mutmaika’i be lo si’o lance fa lo ka jmive kei ce lo ka morsi})
-** **Translation:** The physical embodiment of the abstract concept of the balance between aliveness and deadness.
+ * **Translation:** The physical embodiment of the abstract concept of the balance between aliveness and deadness.
 * **Identity:** Doesn't officially exist; occupational ghost.
 * **Citizenship:** [Peirspapres](./People-of-the-Thinking-Plant)
 * **Species:** [Peirspapres](./People-of-the-Thinking-Plant) (Fish Eater)
