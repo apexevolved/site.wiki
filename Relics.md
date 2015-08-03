@@ -2,6 +2,7 @@
 * [All Piercing Eye of Ngahd](./All Piercing Eye Of Ngahd)
 * [Boots of an ancient god](./Boots of an ancient god)
 * [Brute Tick](./Brute Tick)
+* [Black Mirror](./Black Mirror)
 * [Cloak of Souls](./Cloak of Souls)
 * [Cthaat(The Dark Water)](./Cthaat The Dark Water)
 * [Gaun-Dool](./Gaun-Dool)
