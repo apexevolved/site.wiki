@@ -1,4 +1,4 @@
-h2. Physical Endowments
+h2. Endowments
 
 | "Specimen":./Specimen | 
 | Monstrous Appearance | 
