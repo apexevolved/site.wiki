@@ -26,14 +26,16 @@ h2. Endowments
 | Naturally Skilled | *25 xp | You gain the 9 again quality on role regarding a chosen skill |
 | Digital | 75 xp | Your mind exists as digital code and isn't subject to normal mind affecting effects but is subject to cyber attacks. |
 | Extraordinary Ability | 25 xp | Link a special ability to a skill  |
-| Budding Reproduction | 50 xp |  |
-| Animal Aphinity | 25 xp |  |
-| Monstrous Form | 50 xp |  |
-| Hive Mind | 75 xp |  |
-| Relic Ownership | 75 xp |  |
-| No Need for Sleep | 50 xp |  |
-| Built-In Weapon | 25 xp or 50 xp | Same as Natural Weapons |
-| Burrower | 25 xp |  |
-| Flight | 25 xp |  |
+| Budding Reproduction | 75 xp | You can clone yourself with Stamina + Composure rolls at 1 hour per roll until you reach 100 successes |
+| Animal Aphinity | 25 xp | Gain a bonus on rolls equal to your ES when dealing with a selected animal genus. |
+| Alternate Form | 50 xp | as described in the Alternate Form section |
+| Hive Mind | 75 xp | All the members of your race share a mind. Attempts to affect your mind suffer a penalty equal to your ES. |
+| Relic Ownership | 75 xp | This grants you ownership of a Relic item. |
+| No Need for Sleep | 50 xp | You have no need for sleep. |
+| Built-In Weapon | 25 xp or 50 xp | Same as Natural Weapons. |
+| Burrower | 25 xp | Gain a burrow move speed at half your normal speed and you can hold your breath twice as long. |
+| Flight | 25 xp/ 50 xp | Gain bird flight at your speed or you can either upgrade your maneuverability to hover or your flight speed x 1.5   |
+| Swarm Self | 75 xp, Hive Mind and Monstrous Appearance | You are a swarm of creatures rather than just one. You can only be dealt 1 point of lethal at a time from piercing weapons and other abilities. |
 |  |  |  |
-
+|  |  |  |
+|  |  |  |
