@@ -7,33 +7,33 @@ h2. Endowments
 | Special Senses | 10 xp | you can select a special sensory perception such as infrared, sonar, electromagnetic, tremor sense, etc... |
 | Special Metabolism | 10 xp | You require a special or odd substance to sustain you such as dirt, solar radiation, etc... |
 | Striking Appearance | 25 xp | Grants a bonus equal to your ES to social roles. (Stacks with Striking Looks) |
-| Multi Limbed | *25 xp | Allows you to have extra limbs which you can describe. |
+| Multi Limbed | 25 xp | Allows you to have extra limbs which you can describe. |
 | Inorganic | 75 xp | You are life life form made of silicon or rock or light, etc... |
 | Armored Hide | 10 xp, 25 xp, 50 xp, 75 xp, 100 xp | Gain a 1 to 5 bonus to armor with a wi a penalty to speed equal to that bonus minus your ES |
 | Natural Weapons | 25 xp or 50 xp | Gain natural weapons and can gain one that does aggravated damage. |
-| Parasite | 75 xp |  |
-| ESP | 25 xp |  |
-| Aquatic | 25 xp |  |
-| Scale | 50 xp |  |
-| Poisonous | 25 xp |
-| Extradimensional| 25 xp |  |
-| Dead Inside | 25 xp |  |
-| Environmental Tolerance | 25 xp |  |
-| Vacuum Tolerance | 25 xp |  |
-| Tail | 10 xp |  |
-| Zero G Adaptation | 10 xp |  |
-| Super Skilled | 25 xp |  |
-| Digital | 75 xp |  |
-| Extraordinary Ability | 25 xp |  |
+| Parasite/Symbiote | 75 xp | You exist as a parasite or Symbiont within a host. |
+| ESP | 25 xp | Gain 5 dots in second sight merits. |
+| Aquatic | 25 xp | Gain normal mobility in aquatic environments. |
+| Scale | 50 xp | Change your base size up to 5 points with a minimum of 0. |
+| Poisonous | 25 xp and Natural Weapons or Built in Weapons | Gain poison on one of your natural weapons with toxicity equal to your ES  |
+| Extradimensional| 50 xp | You are not from this dimension. You gain threadbare sight and are immune to negatives from extradimensional disorientation |
+| Dead Inside | 25 xp | You feel no emotion and are immune to effects of emotion |
+| Environmental Tolerance | 10 xp | You can survive in an additional environment type |
+| Extremophile | 125 xp | Can survive in any environment and reduce all aggravated damage to lethal  |
+| Vacuum Tolerance | 10 xp | You can survive the vacuum of space. |
+| Tail | 5 xp, 10 xp | Gain a vestigial of prehensile tail |
+| Zero G Adaptation | 10 xp | You Ignore the penalties of operating in low and zero G environments |
+| Naturally Skilled | *25 xp | You gain the 9 again quality on role regarding a chosen skill |
+| Digital | 75 xp | Your mind exists as digital code and isn't subject to normal mind affecting effects but is subject to cyber attacks. |
+| Extraordinary Ability | 25 xp | Link a special ability to a skill  |
 | Budding Reproduction | 50 xp |  |
 | Animal Aphinity | 25 xp |  |
 | Monstrous Form | 50 xp |  |
 | Hive Mind | 75 xp |  |
 | Relic Ownership | 75 xp |  |
 | No Need for Sleep | 50 xp |  |
-| Built-In Weapon | 25 xp |  |
+| Built-In Weapon | 25 xp or 50 xp | Same as Natural Weapons |
+| Burrower | 25 xp |  |
+| Flight | 25 xp |  |
 |  |  |  |
-|  |  |  |
-|  |  |  |
-
 
