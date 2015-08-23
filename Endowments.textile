@@ -1,28 +1,28 @@
 h2. Endowments
 
-| "Specimen":./Specimen |  |
-| Monstrous Appearance |  |
-| Robotic limb |  |
-| Special Senses |  |
-| Special Metabolism |  |
-| Striking Appearance |  |
-| Multilimbed |  |
-| Inorganic |  |
-| Armored Hide |  |
-| Natural Weapons |  |
-| Parasite |  |
-| ESP |  |
-| Aquatic |  |
-| Scale |  |
+| "Specimen":./Specimen |  |  |
+| Monstrous Appearance |  |  |
+| Robotic limb |  |  |
+| Special Senses |  |  |
+| Special Metabolism |  |  |
+| Striking Appearance |  |  |
+| Multilimbed |  |  |
+| Inorganic |  |  |
+| Armored Hide |  |  |
+| Natural Weapons |  |  |
+| Parasite |  |  |
+| ESP |  |  |
+| Aquatic |  |  |
+| Scale |  |  |
 | Poisonous |  |
-| Extradimensional  |
-| Dead Inside |  |
-| Environmental Tolerance |  |
-| Vacuum Tolerance |  |
-| Tail |  |
-| Zero G Adaptation |  |
-| Super Skilled |  |
-|  |  |
-|  |  |
-|  |  |
+| Extradimensional|  |  |
+| Dead Inside |  |  |
+| Environmental Tolerance |  |  |
+| Vacuum Tolerance |  |  |
+| Tail |  |  |
+| Zero G Adaptation |  |  |
+| Super Skilled |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
 
