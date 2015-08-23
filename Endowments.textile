@@ -30,7 +30,7 @@ Endowments are Abilities or features bestowed upon you by your unique birth, cre
 | Digital | 75 xp | Your mind exists as digital code and isn't subject to normal mind affecting effects but is subject to cyber attacks. |
 | Extraordinary Ability | 25 xp | Link a special ability to a skill  |
 | Budding Reproduction | 75 xp | You can clone yourself with Stamina + Composure rolls at 1 hour per roll until you reach 100 successes |
-| Animal Aphinity | 25 xp | Gain a bonus on rolls equal to your ES when dealing with a selected animal genus. |
+| Animal Affinity | 25 xp | Gain a bonus on rolls equal to your ES when dealing with a selected animal genus. |
 | Alternate Form | 50 xp | as described in the Alternate Form section |
 | Hive Mind | 75 xp | All the members of your race share a mind. Attempts to affect your mind suffer a penalty equal to your ES. |
 | Relic Ownership | 75 xp | This grants you ownership of a Relic item. |
