@@ -17,10 +17,11 @@
 * [Resistance](./Resistance) 
 * [XP Cost](./XP-Cost) 
 
+
 ## Powers
 * [Use of Powers](./Use-of-Powers)
 * [Passive and Active Powers](./Passive and Active Powers)
-* [Specimen](./Specimen)
+* [Endowments](./Endowments)
 
 
 ## Archetypes
