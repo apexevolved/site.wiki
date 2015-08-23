@@ -24,7 +24,7 @@ Endowments are Abilities or features bestowed upon you by your unique birth, cre
 | Environmental Tolerance | 10 xp | You can survive in an additional environment type |
 | Extremophile | 125 xp | Can survive in any environment and reduce all aggravated damage to lethal  |
 | Vacuum Tolerance | 10 xp | You can survive the vacuum of space. |
-| Tail | 5 xp, 10 xp | Gain a vestigial of prehensile tail |
+| Tail | 5 xp, 10 xp | Gain a vestigial or prehensile tail |
 | Zero G Adaptation | 10 xp | You Ignore the penalties of operating in low and zero G environments |
 | Naturally Skilled | *25 xp | You gain the 9 again quality on role regarding a chosen skill |
 | Digital | 75 xp | Your mind exists as digital code and isn't subject to normal mind affecting effects but is subject to cyber attacks. |
