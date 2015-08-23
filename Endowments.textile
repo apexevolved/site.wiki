@@ -2,29 +2,39 @@ h2. Endowments
 
 | *Endowment* | *Cost* | *Description* |
 
-| "Specimen":./Specimen | 75xp | Burn a point of Gp/MP to gain a bonus equal to your AS for the scene  |
-| Monstrous Appearance |  |  |
-| Robotic limb |  |  |
-| Special Senses |  |  |
-| Special Metabolism |  |  |
-| Striking Appearance |  |  |
-| Multilimbed |  |  |
-| Inorganic |  |  |
-| Armored Hide |  |  |
-| Natural Weapons |  |  |
-| Parasite |  |  |
-| ESP |  |  |
-| Aquatic |  |  |
-| Scale |  |  |
-| Poisonous |  |
-| Extradimensional|  |  |
-| Dead Inside |  |  |
-| Environmental Tolerance |  |  |
-| Vacuum Tolerance |  |  |
-| Tail |  |  |
-| Zero G Adaptation |  |  |
-| Super Skilled |  |  |
+| "Specimen":./Specimen | 75 xp | Burn a point of Gp/MP to gain a bonus equal to your AS for the scene  |
+| Monstrous Appearance | 25 xp |  |
+| Robotic limb | 25 xp |  |
+| Special Senses | 10 xp |  |
+| Special Metabolism | 10 xp |  |
+| Striking Appearance | 25 xp |  |
+| Multilimbed | 25 xp |  |
+| Inorganic | 50 xp |  |
+| Armored Hide | 50 xp |  |
+| Natural Weapons | 25 xp |  |
+| Parasite | 75 xp |  |
+| ESP | 25 xp |  |
+| Aquatic | 25 xp |  |
+| Scale | 50 xp |  |
+| Poisonous | 25 xp |
+| Extradimensional| 25 xp |  |
+| Dead Inside | 25 xp |  |
+| Environmental Tolerance | 25 xp |  |
+| Vacuum Tolerance | 25 xp |  |
+| Tail | 10 xp |  |
+| Zero G Adaptation | 10 xp |  |
+| Super Skilled | 25 xp |  |
+| Digital | 75 xp |  |
+| Extraordinary Ability | 25 xp |  |
+| Budding Reproduction | 50 xp |  |
+| Animal Aphinity | 25 xp |  |
+| Monstrous Form | 50 xp |  |
+| Hive Mind | 75 xp |  |
+| Relic Ownership | 75 xp |  |
+| No Need for Sleep | 50 xp |  |
+| Built-In Weapon | 25 xp |  |
 |  |  |  |
 |  |  |  |
 |  |  |  |
+
 
