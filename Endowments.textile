@@ -1,6 +1,6 @@
 h2. Physical Endowments
 
-| [Specimen](./Specimen) | |
+| "Specimen":./Specimen | |
 | Interstellar Explorer | |
 | Interstellar Explorer | |
 | Interstellar Explorer | |
