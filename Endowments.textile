@@ -1,6 +1,8 @@
 h2. Endowments
 
-| "Specimen":./Specimen |  |  |
+| *Endowment* | *Cost* | *Description* |
+
+| "Specimen":./Specimen | 75xp | Burn a point of Gp/MP to gain a bonus equal to your AS for the scene  |
 | Monstrous Appearance |  |  |
 | Robotic limb |  |  |
 | Special Senses |  |  |
