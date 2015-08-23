@@ -1,6 +1,6 @@
 h2. Endowments
 
-| "Specimen":./Specimen |  | 
+| "Specimen":./Specimen |  |
 | Monstrous Appearance |  |
 | Robotic limb |  |
 | Special Senses |  |
