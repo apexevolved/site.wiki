@@ -8,6 +8,7 @@ h2. Mental
 | Sense Power | (••••)Pre* Resolve and Composure •••+ | Gain the ability to discern the G,M,S or Power level and Location of supernatural beings. |
 | Veil Power | (•••)Pre* Resolve and Composure •••+ | Attempts to sense your power or discern details about your aura suffer a -2 penalty and sencer can't get 8's,9's or 10's again. |
 | Hide Power | (••••)Pre* Resolve and Composure •••+ Veil Power | All attempts to sense your power fail. |
+| Omnidextrous | (•••)Pre* Multilimbed| Like Ambidextrous but applies to all limbs. | 
 
 h2. Physical    
 
