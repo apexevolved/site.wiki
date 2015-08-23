@@ -44,4 +44,5 @@ Endowments are Abilities or features bestowed upon you by your unique birth, cre
 |  |  |  |
 
 h2. ES/Endowment Score
+
 A player's ES or Endowment Score is the source of a being's natural power. It is determined by taking a player's G/M/S and halving it rounding down with a minimum of 1.
