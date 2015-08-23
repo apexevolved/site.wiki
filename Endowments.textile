@@ -10,7 +10,7 @@ h2. Endowments
 | Multi Limbed | *25 xp | Allows you to have extra limbs which you can describe. |
 | Inorganic | 75 xp | You are life life form made of silicon or rock or light, etc... |
 | Armored Hide | 10 xp, 25 xp, 50 xp, 75 xp, 100 xp | Gain a 1 to 5 bonus to armor with a wi a penalty to speed equal to that bonus minus your ES |
-| Natural Weapons | 25 xp/ 50 xp | Gain natural weapons and can gain one that does aggravated damage. |
+| Natural Weapons | 25 xp or 50 xp | Gain natural weapons and can gain one that does aggravated damage. |
 | Parasite | 75 xp |  |
 | ESP | 25 xp |  |
 | Aquatic | 25 xp |  |
