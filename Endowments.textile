@@ -1,16 +1,16 @@
 h2. Endowments
 
 | *Endowment* | *Cost* | *Description* |
-| "Specimen":./Specimen | 75 xp | Burn a point of Gp/MP to gain a bonus equal to your AS for the scene  |
-| Monstrous Appearance | 25 xp |  |
-| Robotic limb | 25 xp |  |
-| Special Senses | 10 xp |  |
-| Special Metabolism | 10 xp |  |
-| Striking Appearance | 25 xp |  |
-| Multilimbed | 25 xp |  |
-| Inorganic | 50 xp |  |
-| Armored Hide | 50 xp |  |
-| Natural Weapons | 25 xp |  |
+| "Specimen":./Specimen | 75 xp | Burn a point of GP/MP to gain a bonus equal to your ES for the scene and faster healing. |
+| Monstrous Appearance | 25 xp | You can set a bonus of 1 to 5 on Intimidation and persuasion roles in exchange for an equivalent minus on all other social roles. |
+| Robotic Appendage | 25 xp or 50 xp | either a plus 2 or plus 4 bonus on rolls involving relevant appendage |
+| Special Senses | 10 xp | you can select a special sensory perception such as infrared, sonar, electromagnetic, tremor sense, etc... |
+| Special Metabolism | 10 xp | You require a special or odd substance to sustain you such as dirt, solar radiation, etc... |
+| Striking Appearance | 25 xp | Grants a bonus equal to your ES to social roles. (Stacks with Striking Looks) |
+| Multi Limbed | *25 xp | Allows you to have extra limbs which you can describe. |
+| Inorganic | 75 xp | You are life life form made of silicon or rock or light, etc... |
+| Armored Hide | 10 xp, 25 xp, 50 xp, 75 xp, 100 xp | Gain a 1 to 5 bonus to armor with a wi a penalty to speed equal to that bonus minus your ES |
+| Natural Weapons | 25 xp/ 50 xp | Gain natural weapons and can gain one that does aggravated damage. |
 | Parasite | 75 xp |  |
 | ESP | 25 xp |  |
 | Aquatic | 25 xp |  |
