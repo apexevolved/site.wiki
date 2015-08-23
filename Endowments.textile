@@ -1,6 +1,28 @@
+h2. Mental Endowments
+
+|  |
+|  |
+|  |
+|  |
+
 h2. Physical Endowments
 
-| "Specimen":./Specimen | |
-| Interstellar Explorer | |
-| Interstellar Explorer | |
-| Interstellar Explorer | |
+| "Specimen":./Specimen | 
+| Monstrous Appearance | 
+| Robotic limb | 
+| Special Senses | 
+| Special Metabolism |
+| Striking Appearance |
+| Multilimbed |
+| Inorganic |
+| Armored Hide |
+| Natural Weapons |
+| Parasite |
+| ESP |
+| Aquatic |
+| Scale |
+| Poisonous |
+| Extradimensional |
+
+h2. Social Endowments
+
