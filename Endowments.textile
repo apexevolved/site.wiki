@@ -1,5 +1,8 @@
 h2. Endowments
 
+Endowments are Abilities or features bestowed upon you by your unique birth, creation or your race. They can be used to describe an alien race or a cybernetic super soldier and everything in between. There may also come a time in which your alteration warrants the adding of an Endowment. However a  player obtains them they help her describe the character she wants to build.
+
+
 | *Endowment* | *Cost* | *Description* |
 | "Specimen":./Specimen | 75 xp | Burn a point of GP/MP to gain a bonus equal to your ES for the scene and faster healing. |
 | Monstrous Appearance | 25 xp | You can set a bonus of 1 to 5 on Intimidation and persuasion roles in exchange for an equivalent minus on all other social roles. |
