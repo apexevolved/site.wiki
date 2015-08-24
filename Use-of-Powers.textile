@@ -24,7 +24,7 @@ Also remember that alterations to self have no MP/GP cost as a step.
 | Touch | +1 |
 | Sensory | +0 |
 | Out of sight |  -2 |
-| Far Away(100m+) |  –4 |
+| Far Away(100miles+) |  –4 |
 | Off World |  –6 |
 | Another Universe |  –8 |
 | +2 for each level of dimensional separation |  –2 |
