@@ -63,7 +63,7 @@ Using the Power**
 Roll the modified dice pool based on the parameters of the effect. 
 
 
-*Instant Effect(No Negatives or Hostile Targets:* No role is required for the spell to succeed.
+*Instant Effect(No Negatives or Hostile Targets:* No role is required for the effect to succeed.
 
 *Dramatic Failure:(Role a 1 on a chance die)* The effect does not work. The effect should go horribly wrong based on storyteller's discretion. 
 
