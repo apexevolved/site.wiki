@@ -24,7 +24,7 @@ Also remember that alterations to self have no MP/GP cost as a step.
 | Touch | +1 |
 | Sensory | +0 |
 | Out of sight |  -2 |
-| Far Away(100miles+) |  –4 |
+| Far Away(100 miles+) |  –4 |
 | Off World |  –6 |
 | Another Universe |  –8 |
 | +2 for each level of dimensional separation |  –2 |
@@ -85,4 +85,4 @@ Roll the modified dice pool based on the parameters of the effect.
 *Exceptional Success:* Successes are accumulated toward the total needed. Once the target number is met, the effects take place. If, however, five or more successes are gained than are required, the effects takes place in their most ideal form. The Storyteller decides what this means based on the effects and the situation. 
 
 
-*GP/MP Cost:* Spend any GP/MP required for the effect. (Make sure the Beings G,M,S allows her to spend this amount in a single turn without incurring damage and penalties.)  Sympathetic spells: If the spell affects a target sympathetically, reduce the cost of GP/MP expenditure to 1. 
+*GP/MP Cost:* Spend any GP/MP required for the effect. (Make sure the Beings G,M,S allows her to spend this amount in a single turn without incurring damage and penalties.)  Instant Effects: If the effect affects a target that is friendly and familiar, reduce the cost of GP/MP expenditure to 1. 
