@@ -27,7 +27,7 @@ Also remember that alterations to self have no MP/GP cost as a step.
 | Far Away(100m+) |  –4 |
 | Off World |  –6 |
 | Another Universe |  –8 |
-| +2 for each level of dimensional separation |  +–2 |
+| +2 for each level of dimensional separation |  –2 |
 
 |_. Range of Target |_. or Volume |_. Dice Penalty |
 | 1–yard radius | 5 cu. yards | None (Basic Success) |
