@@ -3,7 +3,7 @@
 | Skill | New dots x 3 |
 | Skill Specialty | 3 |
 | First dot in a Power | 75 |
-| Specimen  | 75 |
+| Endowments  | Varies |
 | Favored Powers cost after first dot | New dots x 5 |
 | Other Powers cost after first dot  | New dots x 7 |
 | Artifacts/Supertech | New dots x 2 |
