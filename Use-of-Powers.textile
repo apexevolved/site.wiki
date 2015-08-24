@@ -2,7 +2,7 @@ The difficulty (dice penalty) is the sum of the penalty from each applicable cat
 
 An effect targeting a single person in close proximity for the duration of the scene will have a mana cost of one and a penalty of zero.
 
-Also remember that alterations to self have no MP/GP/SP cost as a step.
+Also remember that alterations to self have no MP/GP cost as a step.
 
 |_. Number of Targets |_. Dice Penalty |
 | One | None (Basic Success) |
@@ -43,5 +43,5 @@ Also remember that alterations to self have no MP/GP/SP cost as a step.
 
 *Effect Potency:* There are times when someone with a similar ability to another may want to dispel or counter and ability the other uses. This is done by making a Power role against the Effect Potency and beating it. Effect Potency is determined by taking the successes and minusing from them the penalties required to generate your desired effect. 
 *Permanent effects:* A bonus giving permanent effect cannot be generated with a bonus greater than that of your Gamma or mana.  A player may choose to make an immediate permanent effect, rolling at at least a -12 penalty, or may choose to make multiple rolls at a minimum -10 penalty to accumulate 10 successes.  Each roll costs one mana.
-*Pushing Your Limits* Sometimes A super really needs to pull off a feat of power either to save their life or the life of another. In these situations a Super can exceed their Max MP/GP/SP Turn,(as described on the _Effects of Gamma or Mana_ table), at the cost of one point of Lethal damage per point of MP/GP/SP spent exceeding her Max MP/GP/SP per Turn relative to her Gamma, Mana, or Source and cannot exceed you Gamma, Mana, or Source.  
+*Pushing Your Limits* Sometimes A super really needs to pull off a feat of power either to save their life or the life of another. In these situations a Super can exceed their Max MP/GP/SP Turn,(as described on the _Effects of Gamma or Mana_ table), at the cost of one point of Lethal damage per point of MP/GP spent exceeding her Max MP/GP per Turn relative to her Gamma, Mana, or Source and cannot exceed you Gamma, Mana, or Source.  
 *Granting a Power:* When a player wishes to use their power to give a power to another player or NPC they grant new dot is that power based on the number of successes on a power role never exceeding the giftees G/M/S. If the receiving party does not yet have a power then the super granting the power must give one of her Gamma or Mana(Source characters cannot grant power.) to the new player and choose whether you are to be the recipients Source(effectively rendering it temporary) or to give them a dot in your Mana or Gamma permanently. Beings with other templates cannot receive powers this way only bonuses.  
