@@ -1,6 +1,6 @@
 The difficulty (dice penalty) is the sum of the penalty from each applicable category.  The mana cost is the sum of the number of steps down each table, with a base cost of one and counting steps down the tables from zero.  The tables used are similar (though not identical) to the _Mage: The Awakening_ instant casting rules using advanced tables where available.  Not all tables will be applicable to a roll.  For example, when targeting a person you need not use the area of effect table unless the target is size 20 or greater.
 
-An effect targeting a single person in close proximity for the duration of the scene will have a mana cost of zero and  penalties appropriate to the effect.
+An effect targeting a single friendly target in close proximity for the instant or duration of the scene will have a mana cost of one and  penalties appropriate to the effect.
 
 Also remember that alterations to self have no MP/GP cost as a step.
 
