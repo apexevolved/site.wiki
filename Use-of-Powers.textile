@@ -58,7 +58,7 @@ Also remember that alterations to self have no MP/GP cost as a step.
 
 *Granting a Power:* When a player wishes to use their power to give a power to another player or NPC they grant new dot is that power based on the number of successes on a power role never exceeding the giftees G/M/S. If the receiving party does not yet have a power then the super granting the power must give one of her Gamma or Mana(Source characters cannot grant power.) to the new player and choose whether you are to be the recipients Source(effectively rendering it temporary) or to give them a dot in your Mana or Gamma permanently. Beings with other templates cannot receive powers this way only bonuses. 
 
-Using the Power**
+*Using the Power*
 
 Roll the modified dice pool based on the parameters of the effect. 
 
