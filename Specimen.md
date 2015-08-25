@@ -3,3 +3,5 @@ A being with Specimen is a being who is for one reason or another just better th
 **Effects:** A being with specimen can spend a point of GP or MP to to add a bonus equal to her AS to all her attributes as temporary dots for the scene and increase the duration by one step for each point spent this way. Points spent to increase duration cannot exceed a player's G,M,S. Even Captain America gets tired. 
 
 Specimen also tend to recover more quickly than their peers. Specimen require half the rest time to recover than their mundane counterparts. She also recovers an additional point of willpower back per dot each day as well.
+
+**Passive Specimen:** Upon attaining the Endowment a player may choose to use the passive version of it. Rather than spending a point of MP/GP to activate it you permanently reduce your GP/MP pool by your AS and it is always active.
