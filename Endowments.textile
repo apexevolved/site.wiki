@@ -8,7 +8,7 @@ Endowments are Abilities or features bestowed upon you by your unique birth, cre
 | Alternate Circadian Rhythm | 5 xp | Have a sleep pattern or condition that differs from a human. |
 | Animal Affinity | 25 xp | Gain a bonus on rolls equal to your ES when dealing with a selected animal genus. |
 | Aquatic | 25 xp | Gain normal mobility in aquatic environments. |
-| Armored Hide | 10 xp, 25 xp, 50 xp, 75 xp, 100 xp | Gain a 1 to 5 bonus to armor with a wi a penalty to speed equal to that bonus minus your ES |
+| Armored Hide | 10 xp can be purchased multiple times | Gain a 1/1 to armor with a penalty to speed equal to that bonus minus your ES |
 | Budding Reproduction | 75 xp | You can clone yourself with Stamina + Composure rolls at 1 hour per roll until you reach 100 successes |
 | Built-In Weapon | 25 xp or 50 xp | Same as Natural Weapons. |
 | Burrower | 25 xp | Gain a burrow move speed at half your normal speed and you can hold your breath twice as long. |
