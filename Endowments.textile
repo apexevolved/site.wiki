@@ -4,7 +4,7 @@ Endowments are Abilities or features bestowed upon you by your unique birth, cre
 
 
 | *Endowment* | *Cost* | *Description* |
-| "Alternate Form":./Alternate_Form | 50 xp | Gain an alternate form or forms as described in the "Alternate Form":./Alternate_Form section |
+| "Alternate Form":./Alternate_Form | 50 xp, 75 xp, 100 xp | Gain an alternate form or forms as described in the "Alternate Form":./Alternate_Form section |
 | Alternate Circadian Rhythm | 5 xp | Have a sleep pattern or condition that differs from a human. |
 | Animal Affinity | 25 xp | Gain a bonus on rolls equal to your ES when dealing with a selected animal genus. |
 | Aquatic | 25 xp | Gain normal mobility in aquatic environments. |
