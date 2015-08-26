@@ -4,7 +4,7 @@ h2. Building a Form.
 
 When a player purchases this Endowment she gains an amount of FXP or From Experience Points based on the xp spent on the Endowment at the time of purchase in which to describe the changes their new form bestows upon them. 25 xp = 250 FXP, 50 xp = 500 FXP, 75 xp = 750 FXP. FXP can be spent on either Endowments or Form Specific Endowments.
 
-** Form Specific Endowments**
+**Form Specific Endowments**
 
 | *Endowment* | *FXP Cost* | *Description* |
 | Strength of From | 25 FXP |  |
