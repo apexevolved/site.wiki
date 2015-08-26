@@ -25,5 +25,7 @@ h2. Building a Form.
 
 
 
-**Taking it with a hitch** Alternate Form and Higher From can be bought with a hitch or associated with a Curse. Each hitch associated this way reduces the cost by 5 xp.
+**Taking it with a hitch** 
+
+Alternate Form and Higher From can be bought with a hitch or associated with a Curse. Each hitch associated this way reduces the cost by 5 xp.
 
