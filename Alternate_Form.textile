@@ -10,13 +10,13 @@ When a player purchases this Endowment she gains an amount of FXP or From Experi
 | Strength of From* | 25 FXP | Gain 3 attribute dots while transformed |
 | Breath Weapon | 25 FXP | Gain a breath weapon while transformed with a weapon value equal to your ES that deals aggravated damage and a range of 5 yards x your ES. You choose its shape as well. Line, Cone or Ball |
 | Form Power* | 75 FXP | Gain access to dots in a power equal to your ES. |
-|  |  |  |
-| "Higher Form":./Higher_Form | 75 FXP | Gain access to another form that is linked to this form. It has Double this forms FXP and various drawbacks. |
-|  |  |  |
-|  |  |  |
+| Pack Alpha | 25 FXP Must have animal form. | Have a pack of animals equal to your ES + 2  |
+| "Higher Form":./Higher_Form | 75 FXP | Gain access to another form that is linked to a previous form. It has Double this forms FXP and various drawbacks. |
+| Uncontrollable Form | 75 FXP, Higher Form | gain full G,M,S in place of your ES on all Endowments in this form in exchange for control of your character. |
+| Form Source | 10 FXP | your Origin becomes Source in this form.  |
 | Speedy Transformation | 10 FXP | Transform as an instant action. |
-|  |  |  |
-|  |  |  |
+| Cryslist | 75 FXP Must be insectoid, crustacean or arachnid | Lay in an unconscious and vulnerable state for your G,M,S weeks and at the end make a transformation permanent. |
+| Hidden Power | 25 FXP | Reduce your G,M,S and attribute dots by your ES while in this form. This form can be maintained semi permanently |
 
 * Can be purchased multiple times per form.
 
@@ -37,4 +37,3 @@ When a player purchases this Endowment she gains an amount of FXP or From Experi
 **Taking it with a hitch** 
 
 Alternate Form and Higher From can be bought with a hitch or associated with a Curse. Each hitch associated this way reduces the cost by 5 xp.
-
