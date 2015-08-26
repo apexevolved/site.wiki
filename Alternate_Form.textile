@@ -9,9 +9,9 @@ When a player purchases this Endowment she gains an amount of FXP or From Experi
 | *Endowment* | *FXP Cost* | *Description* |
 | Strength of From* | 25 FXP | Gain 3 attribute dots while transformed |
 | Breath Weapon | 25 FXP | Gain a breath weapon while transformed with a weapon value equal to your ES that deals aggravated damage and a range of 5 yards x your ES. You choose its shape as well. Line, Cone or Ball |
+| Form Power* | 75 FXP | Gain access to dots in a power equal to your ES. |
 |  |  |  |
-|  |  |  |
-|  |  |  |
+| :Higher Form":./Higher_Form | 75 FXP | Gain access to another form that is linked to this form. It has Double this forms FXP and various drawbacks. |
 |  |  |  |
 |  |  |  |
 | Speedy Transformation | 10 FXP | Transform as an instant action. |
