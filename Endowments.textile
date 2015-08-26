@@ -29,6 +29,7 @@ Endowments are Abilities or features bestowed upon you by your unique birth, cre
 | No Need for Sleep | 50 xp | You have no need for sleep. |
 | Parasite/Symbiote | 75 xp | You exist as a parasite or Symbiote within a host. |
 | Poisonous | 25 xp and Natural Weapons or Built in Weapons | Gain poison on one of your natural weapons with toxicity equal to your ES  |
+| Rapid Healing | 50 xp | Heal one point of lethal damage per point of MP/GP spent. |
 | Relic Ownership | 75 xp | This grants you ownership of a Relic item. |
 | Robotic Appendage | 25 xp or 50 xp | either a plus 2 or plus 4 bonus on rolls involving relevant appendage |
 | Scale | 50 xp | Change your base size up to 5 points with a minimum of 0. |
