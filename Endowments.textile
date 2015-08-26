@@ -6,7 +6,7 @@ Endowments are Abilities or features bestowed upon you by your unique birth, cre
 | *Endowment* | *Cost* | *Description* |
 | "Alternate Form":./Alternate_Form | 50 xp, 75 xp, 100 xp | Gain an alternate form or forms as described in the "Alternate Form":./Alternate_Form section |
 | Alternate Circadian Rhythm | 5 xp | Have a sleep pattern or condition that differs from a human. |
-| Animal Affinity | 25 xp | Gain a bonus on rolls equal to your ES when dealing with a selected animal genus. |
+| Animal Affinity | 10 xp | Gain a bonus on rolls equal to your ES when dealing with a selected animal genus. |
 | Aquatic | 25 xp | Gain normal mobility in aquatic environments. |
 | Armored Hide | 10 xp can be purchased multiple times | Gain a 1/1 to armor with a penalty to speed equal to that bonus minus your ES |
 | Budding Reproduction | 75 xp | You can clone yourself with Stamina + Composure rolls at 1 hour per roll until you reach 100 successes |
@@ -35,7 +35,7 @@ Endowments are Abilities or features bestowed upon you by your unique birth, cre
 | Scale | 50 xp | Change your base size up to 5 points with a minimum of 0. |
 | Special Metabolism | 10 xp | You require a special or odd substance to sustain you such as dirt, solar radiation, etc... |
 | Special Senses | 10 xp | you can select a special sensory perception such as infrared, sonar, electromagnetic, tremor sense, etc... |
-| "Specimen":./Specimen | 75 xp | Burn a point of GP/MP to gain a bonus equal to your ES for the scene and faster healing. |
+| "Specimen":./Specimen | 75 xp | Burn a point of GP/MP or permanently donate 2 to gain a bonus equal to your ES for the scene and faster healing. |
 | Striking Appearance | 25 xp | Grants a bonus equal to your ES to social roles. (Stacks with Striking Looks) |
 | Swarm Self | 75 xp, Hive Mind and Monstrous Appearance | You are a swarm of creatures rather than just one. You can only be dealt 1 point of lethal at a time from piercing weapons and other abilities. |
 | Tail | 5 xp, 10 xp | Gain a vestigial or prehensile tail |
