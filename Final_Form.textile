@@ -13,7 +13,7 @@ Activating Final Form is much like any other transformation except that it takes
 In addition to the normal pool of FXP that a being has to spend on endowments a final form also grants a Final Form Bonus, Which only one may be selected, that is selected by the transformer upon purchasing this Endowment from the list that follows. 
 
 | *Bonus Name* | *Description* |
-| Awe | provide a minus to all roles equal to your ES to any being looking at you in any spectrum while transformed. |
+| Awe | provide a minus to all roles equal to your ES to any being with a lower G,M,S looking at you in any spectrum while transformed. |
 | Fated | Gain the 9 again qualities on all roles while transformed. |
 | Full Power | gain a temporary + 3 bonus to G,M,S while transformed. |
 | Invincibility | Ignore all damage while transformed. |
