@@ -82,4 +82,4 @@ h2. Combat Styles
 h2. Form Specific Merits
 
 | Breaking Chains | (••••) 2 or more linked alternate forms | Skip the chain of forms and transform to an earlier or later one. |
-| Perfect Form Affinity | (••••) | Use your G,M,S rather than your ES when calculating the number of turns your can spend in a Final Form. |
+| Perfect Form Affinity | (••••) Perfect Form | Use your G,M,S rather than your ES when calculating the number of turns your can spend in a Final Form. |
