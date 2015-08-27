@@ -2,7 +2,7 @@ There are many heroes and villains that have alternate forms and those forms ver
 
 h2. Building a Form.
 
-When a player purchases this Endowment she gains an amount of FXP or From Experience Points based on the xp spent on the Endowment at the time of purchase in which to describe the changes their new form bestows upon them. 25 xp = 250 FXP, 50 xp = 500 FXP, 75 xp = 750 FXP. FXP can be spent on either Endowments or Form Specific Endowments.
+When a player purchases this Endowment she gains an amount of FXP or From Experience Points based on the xp spent on the Endowment at the time of purchase in which to describe the changes their new form bestows upon them. 50 xp = 500 FXP, 75 xp = 750 FXP. FXP or 100 xp = 1000 FXP can be spent on either Endowments or Form Specific Endowments.
 
 **Form Specific Endowments**
 
@@ -12,6 +12,7 @@ When a player purchases this Endowment she gains an amount of FXP or From Experi
 | Form Power* | 75 FXP | Gain access to dots in a power equal to your ES. |
 | Pack Alpha | 25 FXP Must have animal form. | Have a pack of animals equal to your ES + 2  |
 | "Higher Form":./Higher_Form | 75 FXP | Gain access to another form that is linked to a previous form. It has Double this forms FXP and various drawbacks. |
+| "Linked Form | 25 FXP | Create a form linked to previous "Alternate Form" with no more links than your AS |
 | Uncontrollable Form | 75 FXP, Higher Form | gain full G,M,S in place of your ES on all Endowments in this form in exchange for control of your character. |
 | Form Source | 10 FXP | your Origin becomes Source in this form.  |
 | Speedy Transformation | 10 FXP | Transform as an instant action. |
@@ -20,7 +21,9 @@ When a player purchases this Endowment she gains an amount of FXP or From Experi
 
 * Can be purchased multiple times per form.
 
+**Linking Forms**
 
+Sometimes A being may decide to hide the level of their true strength. Through Linking forms you can go about this in   
 
 
 
