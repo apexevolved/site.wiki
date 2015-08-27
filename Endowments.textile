@@ -14,7 +14,7 @@ Endowments are Abilities or features bestowed upon you by your unique birth, cre
 | Burrower | 25 xp | Gain a burrow move speed at half your normal speed and you can hold your breath twice as long. |
 | Dead Inside | 25 xp | You feel no emotion and are immune to effects of emotion |
 | Digital | 75 xp | Your mind exists as digital code and isn't subject to normal mind affecting effects but is subject to cyber attacks. |
-| ESP | 25 xp | Gain 5 dots in second sight merits. |
+| ESP | 25 xp(Evolved Beings Only) | Gain 5 dots in second sight merits. |
 | Environmental Tolerance | 10 xp | You can survive in an additional environment type |
 | Extradimensional| 50 xp | You are not from this dimension. You gain threadbare sight and are immune to negatives from extradimensional disorientation |
 | Extraordinary Ability | 25 xp | Link a special ability to a skill  |
