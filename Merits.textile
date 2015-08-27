@@ -78,3 +78,7 @@ h2. Combat Styles
 | Hurl to the Horizon | (•••)Pre* Strength ••••••+,Alpha or Super Strength | x2 range for thrown items |
 | Deft Hands | (•••)Pre* Quickdraw, Dex or Wits ••••••+ | Auto succeed when catching item moving slower than sound while your hands are free |
 | Calculated Combat |  (•••)Pre* Int ••••••+ or skill mathematics ••••• | Upon buying this merit you choose Brawl, Firearms or Weaponry. You may use a mathematics skill in place of the chosen skill on combat roles and as a bonus when making a defencive action. |
+
+h2. Form Specific Merits
+| Breaking Chains | (••••) 2 or more linked alternate forms | Skip the chain of forms and transform to an earlier or later one. |
+| Perfect Form Affinity | (••••) | Use your G,M,S rather than your ES when calculating the number of turns your can spend in a Final Form. |
