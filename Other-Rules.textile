@@ -111,7 +111,6 @@ h2. Measurement Conversions
 | 1 kilometer per hour | 0.621 yards per turn |
 | 1 yard per turn | 1.10 kilometers per hour |
 
-
 H2. Size Reference Chart
 
 | *Size* | *Reference* |  
