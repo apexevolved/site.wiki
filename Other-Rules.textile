@@ -114,7 +114,7 @@ h2. Measurement Conversions
 
 H2. Size Reference Chart
 
-| Size | Reference |  
+| *Size* | *Reference* |  
 | *Size 1* | Fedus, Pistol, Revolver, Small SMG, Sap, Knife, Small ax, Stake, Chain, Grenade, Bat (animal), Ball, Earplugs, Light mount, Speedloader, Suppressor, Binoculars, Bug sweeper, Tracking device, Wi-Fi sniffer, Wiretap, Handcuffs, Caltrops, Claw hammer, Screwdriver, Bottle, Razor blade |
 | *Size 2* | Sword, Baseball bat, Steel bar, Large SMG, Shotgun, Club, Mace, Rapier, Katana, Whip, Cat, Raven, Skateboard, Bipods, Gunsmithing Kit, Sighting tools, Telescopic gun sights, Disguised camera, Survival Kit, Jaw trap, Belt sander, Blow torch, Nail gun, Power drill, Fire extinguisher, Pipe bomb, Molotov, Owl, Snake, Ferret |
 | *Size 3* | Human Child, 2”x4” Board, Manhole cover, Average window, Rifle, Assault rifle, Crossbow, Greatsword, Large ax, Flail, Morning star, Scooter, Cricket Bat, Superior survival kit, Projectile trap, Chainsaw, Shovel, Sledgehammer, Artillery shell |
