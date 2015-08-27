@@ -1,3 +1,5 @@
+| Merit | Cost/Requirements | Effect |
+
 h2. Mental
 
 | Interstellar Explorer | (• to •••••) | Chance you may know something about locations within your galaxy |
