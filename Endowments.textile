@@ -18,7 +18,7 @@ Endowments are Abilities or features bestowed upon you by your unique birth, cre
 | Environmental Tolerance | 10 xp | You can survive in an additional environment type |
 | Extradimensional| 50 xp | You are not from this dimension. You gain threadbare sight and are immune to negatives from extradimensional disorientation |
 | Extraordinary Ability | 25 xp | Link a special ability to a skill  |
-| Extremophile | 125 xp | Can survive in any environment and reduce all aggravated damage to lethal  |
+| Extremophile | 125 xp | Can survive in any environment and reduce all aggravated damage to lethal from selected damage types equal to your ES. |
 | Flight | 25 xp/ 50 xp | Gain bird flight at your speed or you can either upgrade your maneuverability to hover or your flight speed x 1.5   |
 | Hive Mind | 75 xp | All the members of your race share a mind. Attempts to affect your mind suffer a penalty equal to your ES. |
 | Inorganic | 75 xp | You are life life form made of silicon or rock or light, etc... |
