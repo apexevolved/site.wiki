@@ -111,7 +111,7 @@ h2. Measurement Conversions
 | 1 kilometer per hour | 0.621 yards per turn |
 | 1 yard per turn | 1.10 kilometers per hour |
 
-H2. Size Reference Chart
+h2. Size Reference Chart
 
 | *Size* | *Reference* |  
 | *Size 1* | Fedus, Pistol, Revolver, Small SMG, Sap, Knife, Small ax, Stake, Chain, Grenade, Bat (animal), Ball, Ear Plugs, Light mount, Speedloader, Suppressor, Binoculars, Bug sweeper, Tracking device, Wi-Fi sniffer, Wiretap, Handcuffs, Caltrops, Claw hammer, Screwdriver, Bottle, Razor blade |
