@@ -21,9 +21,6 @@ When a player purchases this Endowment she gains an amount of FXP or From Experi
 
 * Can be purchased multiple times per form.
 
-**Linking Forms**
-
-Sometimes A being may decide to hide the level of their true strength. Through Linking forms you can go about this in   
 
 
 
