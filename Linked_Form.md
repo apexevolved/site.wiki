@@ -1,0 +1,3 @@
+**Linking Forms**
+
+An evolved being My choose to Link a One Form to another in order to attain a higher level of ability and sometimes A being may decide to hide the level of their true strength. Through Linking forms you can go about this in numerous ways. You start by taking a Form you are purchasing or have purchased and purchasing Linked Form and another of Alternate Form  with that Forms FXP pool or your own xp. You then carry any unspent FXP from that pool or any xp or power xp you have banked and wish to donate to the FXP pool of the linked form. This is like gokus ssj, ssj2, ssj3 and ssgssj.   
