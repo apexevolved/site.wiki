@@ -89,6 +89,25 @@ h2. Grappling Summary
 
 * Attempting to break free is always an option instead of performing an overpowering maneuver.
 
+h2. Healing
+
+Characters who face danger and who live to tell the tale still need time to recover physically. They need to heal their injuries. Short of being fatally injured or falling unconscious, your character can continue to act while any of his Health boxes remain empty. If any of his last three Health boxes show injuries, he is debilitated with penalties to his dice pools, but he can still be up and around.
+
+Wounds recover at the following rates.
+
+*Bashing* One point is regained in 15 minutes.
+
+*Lethal* One point is regained in two days.
+
+*Aggravated* One point is regained in a week.
+
+Note that some supernatural beings can recover from injuries at abnormally fast rates, even regenerating them automatically or healing them at will. Humans, of course, do not have that luxury.
+
+Your character doesnÕt have to rest or receive special attention to clear Health squares. They are cleared automatically as the prescribed amount of time passes. The exception is if he is ever reduced in Health such that he is dying; this requires intensive medical care.
+
+Lost Health is recovered on your character sheet from right to left in the reverse direction in which wounds are recorded on your sheet. Your characterÕs least severe injury (that in the rightmost box) is recovered first. The damage marked in each box is erased as your character becomes progressively healthier, until his last (left-most) box is empty and he is fully healthy again.
+
+Of course, receiving medical attention increases your ' recovery time. Supernatural treatments such as spells, powers or ointments might restore lost Health at one point per success achieved on an Occult or other roll (according to the StorytellerÕs discretion).
 h2. Holding your Breath 
 
 | *Stamina* | *Time* |
