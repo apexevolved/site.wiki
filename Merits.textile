@@ -7,6 +7,7 @@ h2. Mental
 | Disillusion | (•••)Pre* Resolve •••+ | Ignore penalties due to range when making power rolls. |
 | Emotionless | (•••) (Pre* Alien Anatomy •+ or Morality •••• or less | You exist without emotion |
 | DHC | (•••)(Pre* Immortal or Alien Anatomy •••+ | Ignore morality but get no 10 agains on social roles |
+| Ranger | (• to •••••) | Gain a 1 to 5 bonus on survival rolls in a chosen environment. |
 | Savant* | (••••)Pre* Max Either Intelligence/Wits • | Select a Mental or Social skill and gain 9-again on roles involving that skill |
 | Sense Power | (••••)Pre* Resolve and Composure •••+ | Gain the ability to discern the G,M,S or Power level and Location of supernatural beings. |
 | Veil Power | (•••)Pre* Resolve and Composure •••+ | Attempts to sense your power or discern details about your aura suffer a -2 penalty and sencer can't get 8's,9's or 10's again. |
