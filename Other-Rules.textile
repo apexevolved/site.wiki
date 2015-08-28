@@ -89,6 +89,43 @@ h2. Grappling Summary
 
 * Attempting to break free is always an option instead of performing an overpowering maneuver.
 
+h2. Health
+
+Advantages are aspects of your character that set him apart from his peers, for good or ill. A strong will, an unshakeable moral conviction or a simple talent for ducking are all possible benefits in a rough and uncertain world. As your character develops over time, his advantages can increase to exceptional levels.
+
+Most advantages are derived traits determined by adding two or more Attributes together. Others, such as Morality and Size, have a base value with which all characters begin play. As your character's Attributes increase through the expenditure of experience points, his advantages increase as well. Likewise, as Attributes are temporarily decreased through supernatural curses or other strange events, their linked advantages are similarly reduced.
+
+
+
+Traits: Stamina + Size
+
+A character's Health trait reflects his body's capacity to cope with injury and remain functional. As your character suffers damage, whether accidentally or in combat, each point of damage inflicted lowers his Health by one. When your character's Health points are reduced to three, he suffers a negative modifier to his dice pools. As his Health points continue to decrease, this negative modifier increases as he is slowly overcome by shock and physical trauma. When all of your character's Health points are marked off as aggravated damage, he is dead. Obviously, the larger and more robust a character is, the more damage he can withstand before dying.
+
+Health is marked on your character sheet and has both a permanent and a temporary rating. Your character's permanent rating is filled in on the dots of your character sheet. His temporary points are recorded in the corresponding boxes. Every time your character loses a Health point to damage, mark off the kind of injury inflicted from left to right. When dots and filled boxes are equal, your character is badly hurt or dying.
+
+Your character regains lost Health points at different rates based on the type of damage inflicted. When points are recovered, the Health boxes on your character sheet are emptied from right to left.
+
+As your character's Stamina increases through the use of experience points (or through temporary supernatural enhancements), his Health increases as well. DonÕt forget to adjust your character's Health dots when his Stamina changes.
+
+Your character sheet offers a chart for keeping record of your character's changing state of being. The dots are filed in from left to right, one for each Health that your character has. The squares shown are used to gauge his current condition -- his Health points. If he has no injuries at all -- no squares are checked off -- your character is in perfect condition. Each time he suffers damage, mark a square from left to right across the row. Multiple points on a damage roll inflict extensive harm. For example, if your character's opponent achieves one success on an attack roll and your character is currently in perfect condition, that damage is marked in the left-most box on your sheet. If in a subsequent turn he suffers two more damage, you mark off the second and third boxes.
+
+The more injuries your character suffers, the more impaired his actions are. Penalties are imposed on your dice rolls thereafter. The more damage your character takes, the more difficult it becomes for him to act at full capacity, as follows. Remember that wounds are marked off from left to right on your character's Health chart, so the wounds on the right of your character's chart indicate whether he suffers any penalties from injuries.
+
+| *Health Boxes Marked* | Penalty |
+| Third-To-Last | -1 |
+| Second-To-Last | -2 |
+| Last | -3 |
+
+Subtract the dice penalty listed for your character's current Health from your dice pool for every action he performs (including Initiative rolls, but excluding Stamina rolls to remain conscious until the wounds heal.
+
+So, if your character starts with 7 Health and suffers five points of damage (there's a wound mark in his third-to-last box), his actions suffer a -1 wound penalty until that fifth Health dot is recovered.
+
+Should your character take more damage, he suffers a -2 and then a -3 penalty as the second-to-last and the last of his boxes are checked off.
+
+Wound penalties also affect movement, reducing your character's Speed trait by the amount listed for the right-most box filled on your character's Health chart. Wound penalties do not apply to your character's Defense or other Resistance traits -- Stamina, Resolve, or Composure -- when those traits are subtracted as penalties from opponents' dice pools.
+
+The injuries that your character suffers are recorded on your character sheet by filling in the squares of his Health chart. Bashing wounds are marked with a "/", lethal wounds are marked with an "X" and aggravated wounds are marked with an "*". As injuries of different severity are suffered, lesser wounds shift right. You don't have to erase and re-draw every wound on your Health chart, though. You can transform a bashing mark into a lethal one by drawing an criss-crossing line to create an "X". You can turn a lethal wound into an asterisk by drawing a horizontal and vertical line through the center of the "X". Just be careful not to "lose" any wounds in the translation. When your character heals and recovers from wounds, you do need to erase those marks.
+
 h2. Healing
 
 Characters who face danger and who live to tell the tale still need time to recover physically. They need to heal their injuries. Short of being fatally injured or falling unconscious, your character can continue to act while any of his Health boxes remain empty. If any of his last three Health boxes show injuries, he is debilitated with penalties to his dice pools, but he can still be up and around.
