@@ -118,14 +118,14 @@ h2. Size Reference Chart
 | *Size 2* | Sword, Baseball bat, Steel bar, Large SMG, Shotgun, Club, Mace, Rapier, Katana, Whip, Cat, Raven, Skateboard, Bipods, Gunsmithing Kit, Sighting tools, Telescopic gun sights, Disguised camera, Survival Kit, Jaw trap, Belt sander, Blow torch, Nail gun, Power drill, Fire extinguisher, Pipe bomb, Molotov, Owl, Snake, Ferret |
 | *Size 3* | Human Child, 2”x4” Board, Manhole cover, Average window, Rifle, Assault rifle, Crossbow, Greatsword, Large ax, Flail, Morning star, Scooter, Cricket Bat, Superior survival kit, Projectile trap, Chainsaw, Shovel, Sledgehammer, Artillery shell |
 | *Size 4* | Wolf, Spear, Cabinet, Chair, Crate, Chain-length fence, Great ax, Zweihander, Trident, Dog, Polygraph, Post-hole digger, Scythe, Fire hose, Missile launcher, Flame thrower |
-| *Size 5* | Adult human, Door, Dirt bike, Reloading bench, NBC suit, Deadfall trap, Snare trap |
-| *Size 6* | Giant human, Gorilla, Coffin, Steel fence, Bicycle, Sport bike, Kayak, Jet Ski |
+| *Size 5* | Adult human, Door, Dirt bike, Reloading bench, NBC suit, Deadfall trap, Snare trap, Horse, Komodo Dragon |
+| *Size 6* | Giant human, Gorilla, Coffin, Steel fence, Bicycle, Sport bike, Kayak, Jet Ski, Dolphin, Black Bear |
 | *Size 7* | Grizzly Bear, Motorcycle, Horse, Canoe |
 | *Size 8* | Bank vault door, Steel lamp post, Clydesdale, Subcompact car, Inflatable boat, Daysailer |
 | *Size 9* | Compact car, Hippo, Forklift, Fishing boat |
-| *Size 10* | Sports car, White rhino |
+| *Size 10* | Sports car, White Rhino, Moose |
 | *Size 12* | Midsized sedan, Police Interceptor |
-| *Size 13* | Jeep, bronco 2 |
+| *Size 13* | Jeep, Bronco 2 |
 | *Size 14* | Full-size Car, Police Cruiser, Light pick-up truck, Power boat |
 | *Size 15* | SUV, Pick-up truck, Minivan, Stunt plane, Glider |
 | *Size 16* | Elephant, Full-size van |
