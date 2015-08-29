@@ -10,7 +10,6 @@ Endowments are Abilities or features bestowed upon you by your unique birth, cre
 | Aquatic | 25 xp | Gain normal mobility in aquatic environments. |
 | Armored Hide | 10 xp can be purchased multiple times | Gain a 1/1 to armor with a penalty to speed equal to that bonus minus your ES |
 | Budding Reproduction | 75 xp | You can clone yourself with Stamina + Composure rolls at 1 hour per roll until you reach 100 successes |
-| Built-In Weapon* | 25 xp or 50 xp | Same as Natural Weapons. |
 | Burrower | 25 xp | Gain a burrow move speed at half your normal speed and you can hold your breath twice as long. |
 | Camouflage | 10 xp | Gain a bonus to stealth rolls equal to your ES in most situations. |
 | Dead Inside | 25 xp | You feel no emotion and are immune to effects of emotion |
@@ -24,6 +23,7 @@ Endowments are Abilities or features bestowed upon you by your unique birth, cre
 | Flight* | 25 xp/ 50 xp | Gain bird flight at your speed or you can either upgrade your maneuverability to hover or your flight speed x 1.5   |
 | Hive Mind | 75 xp | All the members of your race share a mind. Attempts to affect your mind suffer a penalty equal to your ES. |
 | Inorganic | 75 xp | You are life life form made of silicon or rock or light, etc... |
+| Integrated Weapon System* | 25 xp or 50 xp | Same as Natural Weapons. |
 | Monstrous Appearance | 25 xp | You can set a bonus of 1 to 5 on Intimidation and persuasion roles in exchange for an equivalent minus on all other social roles. |
 | Multi Limbed | 25 xp | Allows you to have extra limbs which you can describe. |
 | Natural Weapons* | 25 xp or 50 xp | Gain natural weapons and can gain one that does aggravated damage. |
