@@ -145,6 +145,7 @@ Your character doesnÕt have to rest or receive special attention to clear Healt
 Lost Health is recovered on your character sheet from right to left in the reverse direction in which wounds are recorded on your sheet. Your characterÕs least severe injury (that in the rightmost box) is recovered first. The damage marked in each box is erased as your character becomes progressively healthier, until his last (left-most) box is empty and he is fully healthy again.
 
 Of course, receiving medical attention increases your ' recovery time. Supernatural treatments such as spells, powers or ointments might restore lost Health at one point per success achieved on an Occult or other roll (according to the StorytellerÕs discretion).
+
 h2. Holding your Breath 
 
 | *Stamina* | *Time* |
