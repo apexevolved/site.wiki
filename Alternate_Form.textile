@@ -11,7 +11,7 @@ When a player purchases this Endowment she gains an amount of FXP or Form Experi
 | Breath Weapon | 25 FXP | Gain a breath weapon while transformed with a weapon value equal to your ES that deals aggravated damage and a range of 5 yards x your ES. You choose its shape as well. Line, Cone or Ball |
 | Form Power* | 75 FXP | Gain access to dots in a power equal to your ES. |
 | Pack Alpha | 25 FXP Must have animal form. | Have a pack of animals equal to your ES + 2  |
-| "Final Form":./Final_Form | 75 FXP, Linked Form, a previously linked form | Gain access to another form that is linked to a previous form. It has Double this forms FXP and various drawbacks. |
+| "Final Form":./Final_Form | 75 FXP, Linked Form, a previous form | Gain access to another form that is linked to a previous form. It has Double this forms FXP and various drawbacks. |
 | "Linked Form":./Linked_Form | 25 FXP | Create a form linked to previous "Alternate Form" with no more links than your AS |
 | Uncontrollable Form | 75 FXP, Higher Form | gain full G,M,S in place of your ES on all Endowments in this form in exchange for control of your character. |
 | Form Source | 10 FXP | your Origin becomes Source in this form.  |
