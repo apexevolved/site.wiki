@@ -22,7 +22,8 @@
 * [Use of Powers](./Use-of-Powers)
 * [Passive and Active Powers](./Passive and Active Powers)
 * [Endowments](./Endowments)
-
+* [Signature Moves](./Signature Moves)
+* [Superhuman Benefits and Drawbacks](./Superhuman Benefits and Drawbacks)
 
 ## Archetypes
 
