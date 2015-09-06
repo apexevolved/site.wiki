@@ -4,7 +4,7 @@ h2. Superhuman Attributes
 
 | *Intelligence* | *Benefits:* | *Drawbacks:* |
 | *6 to 10* | you are an abstract thinker and as such you reduce any penalty to Mental skill rolls equal to your dots in Intelligence exceeding 5. | None |
-| *11 to 30* | You have a strong mind. Gain a the 9 again quality on Specialized Mental skill roles. | you are very smart and that can make you hard to understand. Gain a penalty social rolls equal to your dots in wits exceeding 10 on being with Intelligence of 2 or lower. |
+| *11 to 30* | You have a strong mind. Gain a the 9 again quality on Specialized Mental skill roles. | you are very smart and that can make you hard to understand. Gain a penalty social rolls equal to your dots in Intelligence exceeding 10 on being with Intelligence of 2 or lower. |
 
 | *Wits* | *Benefits:* | *Drawbacks:* |
 | *6 to 10* | You are a quick thinker. Reduce the time it takes to perform complicated tasks by a step. | None |
