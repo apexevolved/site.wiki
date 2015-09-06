@@ -52,3 +52,7 @@ h2. Superhuman Abilities
 | *Defence* | *Benefits:* | *Drawbacks:* |
 | *6 to 10* | You can dodge bullets. Retain your defence against firearms. | none |
 | *11 to 30* | You are hard to hit. Retain your defence against energy/beam weapons. | none |
+
+| *Willpower* | *Benefits:* | *Drawbacks:* |
+| *11 to 20* | You have an unshakable mind. Being cannot get 8, 9 or 10s again on mind affecting rolls that target you. | none |
+| *21 to 30* | Your mind is indomitable. You may spend a point in willpower to cause a mind affecting effect to fail or cease its effect. | none | 
