@@ -1,0 +1,54 @@
+Sometimes ae being has abilities that are out of the reach of normal human potential and with these abilities come some interesting benefits and drawbacks. An example of this would be as follows. The Avengers need someone to enter the code on the control panel for a nuclear missile control system and only the hulk can reach it. He attempts to do so and smashes the device unintentionally with his boundless strength.
+
+h2. Superhuman Attributes
+
+| *Intelligence* | *Benefits:* | *Drawbacks:* |
+| *6 to 10* | you are an abstract thinker and as such you reduce any penalty to Mental skill rolls equal to your dots in Intelligence exceeding 5. | None |
+| *11 to 30:* | You have a strong mind. Gain a the 9 again quality on Specialized Mental skill roles. | you are very smart and that can make you hard to understand. Gain a penalty social rolls equal to your dots in wits exceeding 10 on being with Intelligence of 2 or lower. |
+
+| *Wits* | *Benefits:* | *Drawbacks:* |
+| *6 to 10* | You are a quick thinker. Reduce the time it takes to perform complicated tasks by a step. | None |
+| *11 to 30:* | You think super fast. Gain the 9 again quality on mental or social skill rolls against beings with 2 or less wits. | You think so fast it is annoying to some people. Gain a penalty social rolls equal to your dots in wits exceeding 10 on being with Wits of 2 or lower. |
+
+| *Resolve* | *Benefits:* | *Drawbacks:* |
+| *6 to 10* | None | None |
+| *11 to 30:* | You have unshakable Resolve. reduce the duration of mind affecting effects that affect you by one step. | Your are very stubborn. Gain a penalty social rolls equal to your dots in wits exceeding 10 when deal with beings with Resolve of 2 or lower. |
+
+| *Strength* | *Benefits:* | *Drawbacks:* |
+| *6 to 10* | None | None |
+| *11 to 30:* | You have dominating strength. Gain the 9 again quality of opposed strength rolls in aginst beings with 5 or less strength | Some things were simply not made for strength like yours. You must make a Dexterity roll in order operate any fine object or perform a fine task without breaking objects with a Durability 2 or less.  |
+
+| *Dexterity* | *Benefits:* | *Drawbacks:* |
+| *6 to 10* | None | None |
+| *11 to 30:* | Feats of dexterity have become dependant only on effort. You can spend a point of willpower to automatically pass on any non combat dexterity roll. | None |
+
+| *Stamina * | *Benefits:* | *Drawbacks:* |
+| *6 to 10* | Reduce the duration of the effects of poison and drugs by one step. | Same as benefit. |
+| *11 to 30:* | You have an adamantine stomach. You are immune to the effects of all drugs, and poison. | Same as benefit |
+
+| *Presence* | *Benefits:* | *Drawbacks:* |
+| *6 to 10* | you are very good looking. Gain the 9 again quality on social roles against beings with 5 or less willpower and are attracted to your sex and race. | You impose some jealousy. You cannot gain 8,9 or 10 agains against beings of same sex and sexual orientation. |
+| *11 to 30:* | You can really press the flesh. You may spend a point of willpower to auto succeed on a social role against a being with 4 or less willpower. | People want you to an unhealthy degree. Beings with 5 or less willpower must make a willpower roll when receiving positive attention from you. If they fail they must roll against the Infatuation derangement. |
+
+| *Manipulation* | *Benefits:* | *Drawbacks:* |
+| *6 to 10* | Your manipulative. Gain the 9 again quality on role to manipulate beings with 2 or less Wits.  | your hard to trust. cannot receive the 8,9,or 10 again quality on social roll against people who know you. |
+| *11 to 30:* | Burn a point of willpower to auto succeed on a roll to manipulate beings with 2 or less Wits. | You are not trustable. Auto fail to directly manipulate being who know you.  |
+
+| *Composure* | *Benefits:* | *Drawbacks:* |
+| *6 to 10* | none | none |
+| *11 to 30:* | You have unshakable composure. You are immune blunt to effects to to sway your emotions. | none |
+
+
+h2. Superhuman Abilities
+
+| *Speed* | *Benefits:* | *Drawbacks:* |
+| *16 to 25* | Blur. Gain + 1 to defence while moving. | none. |
+| *26 to 65:* | You are wicked fast. Beings with 2 or less dexterity are granted a penalty to hit you while you are moving at double or greater speed equal to your speed exceeding 26. | In order to move this fast in a crowded and cluttered area you must make a dex - speed exceeding 26 or crash and take your size in bashing.  |
+
+| *Initiative Mod* | *Benefits:* | *Drawbacks:* |
+| *6 to 10* | You act fast. You may spend a point in willpower to move one step in the initiative order. | none |
+| *11 to 30:* | You act very fast. You may spend a point in willpower to move yourself to the top of initiative order. (stacked with others in order of IB). | none |
+
+| *Defence* | *Benefits:* | *Drawbacks:* |
+| *6 to 10* | You can dodge bullets. Retain your defence against firearms. | none |
+| *11 to 30:* | You are hard to hit. Retain your defence against energy/beam weapons. | none |
