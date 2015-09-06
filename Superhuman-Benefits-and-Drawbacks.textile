@@ -22,7 +22,7 @@ h2. Superhuman Attributes
 | *6 to 10* | None | None |
 | *11 to 30* | Feats of dexterity have become dependant only on effort. You can spend a point of willpower to automatically pass on any non combat dexterity roll. | None |
 
-| *Stamina * | *Benefits:* | *Drawbacks:* |
+| *Stamina* | *Benefits:* | *Drawbacks:* |
 | *6 to 10* | Reduce the duration of the effects of poison and drugs by one step. | Same as benefit. |
 | *11 to 30* | You have an adamantine stomach. You are immune to the effects of all drugs, and poison. | Same as benefit |
 
