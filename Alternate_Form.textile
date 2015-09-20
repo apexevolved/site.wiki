@@ -9,7 +9,7 @@ When a player purchases this Endowment she gains an amount of FXP or Form Experi
 | *Endowment* | *FXP Cost* | *Description* |
 | Strength of Form* | 25 FXP | Gain 3 attribute dots while transformed |
 | Breath Weapon | 25 FXP | Gain a breath weapon while transformed with a weapon value equal to your ES that deals aggravated damage and a range of 5 yards x your ES. You choose its shape as well. Line, Cone or Ball |
-| Form Power* | 75 FXP | Gain access to dots in a power equal to your ES. |
+| Form Power* | 75 FXP | Gain access to dots in a power equal to your ES. Powers granted by a form cannot generate permanent effects. |
 | Pack Alpha | 25 FXP Must have animal form. | Have a pack of animals equal to your ES + 2  |
 | "Final Form":./Final_Form | 75 FXP, Linked Form, a previous form | Gain access to another form that is linked to a previous form. It has Double this forms FXP and various drawbacks. |
 | "Linked Form":./Linked_Form | 25 FXP | Create a form linked to previous "Alternate Form" with no more links than your AS |
@@ -25,7 +25,7 @@ When a player purchases this Endowment she gains an amount of FXP or Form Experi
 
 **Transforming**
 
-When an Being with an Alternate Form wishes to Transform they must spend a point of GP/MP(or substitute) and make a willpower + ES roll. Upon success(1 to 4 successes) the being changes into their new form and the effects of all Endowments associated. Exceptional success(5 or more successes) causes the transformation to be an instant action requiring no GP/MP. This form can be maintained as long as twice the being G,M,S hours per 24 hour period as long as the being is conscious and still wishes to maintain it. 
+When an Being with an Alternate Form wishes to Transform they must spend a point of GP/MP(or substitute) and make a willpower + ES roll. Upon success(1 to 4 successes) the being changes into their new form and the effects of all Endowments associated. Exceptional success(5 or more successes) causes the transformation to be an instant action requiring no GP/MP. This form can be maintained as long as twice the beings G,M,S hours per 24 hour period as long as the being is conscious and still wishes to maintain it. 
 
 
 
