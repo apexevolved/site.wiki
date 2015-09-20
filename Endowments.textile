@@ -16,7 +16,7 @@ Endowments are Abilities or features bestowed upon you by your unique birth, cre
 | Digital | 75 xp | Your mind exists as digital code and isn't subject to normal mind affecting effects but is subject to cyber attacks. |
 | Disguise | 25 xp, 50 xp | Able to imitate like creatures or Able to imitate anything of your size with a Wits/Intelligence + expression or crafts roll.  |
 | ESP | 25 xp(Evolved Beings Only) | Gain 5 dots in second sight merits. |
-| Environmental Tolerance | 10 xp | You can survive in an additional environment type |
+| Environmental Tolerance | 10 xp | You can survive in an additional terrestrial environment type |
 | Extradimensional| 50 xp | You are not from this dimension. You gain threadbare sight and are immune to negatives from extradimensional disorientation |
 | Extraordinary Ability | 25 xp | Add you ES to a special ability or a skill.  |
 | Extremophile | 125 xp | Can survive in any environment and reduce all aggravated damage to lethal from selected damage types equal to your ES. |
