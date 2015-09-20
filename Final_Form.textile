@@ -6,7 +6,7 @@ To purchase this Endowment you must link it to an already previously linked form
 
 **Activating a Final Form**
 
-Activating Final Form is much like any other transformation except that it takes more out of the being transforming. In addition to the standard expenditure of GP/MP the transformer must also spend a point of willpower in order to hold their mind together through the transformation. This form can only be held for a number of turns equal to the beings Composure + ES before they Overload.
+Activating Final Form is much like any other transformation except that it takes more out of the being transforming. In addition to the standard expenditure of GP/MP the transformer must also spend a point of willpower in order to hold their mind together through the transformation. This form can only be held for a number of turns equal to the beings inherent Composure + ES before they Overload.
 
 **Final Form Bonus**
 
