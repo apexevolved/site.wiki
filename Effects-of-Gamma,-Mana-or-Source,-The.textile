@@ -1,4 +1,4 @@
-|_. G/M/S |_. Attribute/Skill Max |_. Max Mana |_. Max MP/GP per Turn |_. Aura [1] |_. Time/Roll [2] |
+|_. G/M/S |_. Attribute/Skill Max |_. Max MP/GP |_. Max MP/GP per Turn |_. Aura [1] |_. Time/Roll [2] |
 | 1 | 5 | 13 | 3 | - | 1 hour |
 | 2 | 5 | 14 | 5 | - | 1 hour |
 | 3 | 5 | 15 | 6 | - | 30 min. |
