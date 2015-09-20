@@ -25,7 +25,7 @@ When a player purchases this Endowment she gains an amount of FXP or Form Experi
 
 **Transforming**
 
-When an Being with an Alternate Form wishes to Transform they must spend a point of GP/MP(or substitute) and make a willpower + ES roll. Upon success(1 to 4 successes) the being changes into their new form and the effects of all Endowments associated. Exceptional success(5 or more successes) causes the transformation to be an instant action requiring no GP/MP. This form can be maintained as long as twice the being G,M,S rounds per 24 hour period as long as the being is conscious and still wishes to maintain it. 
+When an Being with an Alternate Form wishes to Transform they must spend a point of GP/MP(or substitute) and make a willpower + ES roll. Upon success(1 to 4 successes) the being changes into their new form and the effects of all Endowments associated. Exceptional success(5 or more successes) causes the transformation to be an instant action requiring no GP/MP. This form can be maintained as long as twice the being G,M,S hours per 24 hour period as long as the being is conscious and still wishes to maintain it. 
 
 
 
