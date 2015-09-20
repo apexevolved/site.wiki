@@ -27,7 +27,7 @@ Endowments are Abilities or features bestowed upon you by your unique birth, cre
 | Monstrous Appearance | 25 xp | You can set a bonus of 1 to 5 on Intimidation and persuasion roles in exchange for an equivalent minus on all other social roles. |
 | Multi Limbed | 25 xp | Allows you to have extra limbs which you can describe. |
 | Natural Weapons [1] | 25 xp or 50 xp | Gain natural weapons and can gain one that does aggravated damage. |
-| Naturally Skilled [1] | 25 xp | You gain the 9 again quality on role regarding a chosen skill |
+| Naturally Skilled [1] | 25 xp | You gain the 9 again quality on role regarding a chosen skill. This does not stack with like effects. |
 | No Need for Sleep | 50 xp | You have no need for sleep. |
 | Parasite/Symbiote | 75 xp | You exist as a parasite or Symbiont within a host. |
 | Poisonous | 25 xp and Natural Weapons or Built in Weapons | Gain poison on one of your natural weapons with toxicity equal to your ES  |
