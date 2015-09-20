@@ -29,7 +29,7 @@ Endowments are Abilities or features bestowed upon you by your unique birth, cre
 | Natural Weapons [1] | 25 xp or 50 xp | Gain natural weapons and can gain one that does aggravated damage. |
 | Naturally Skilled [1] | 25 xp | You gain the 9 again quality on role regarding a chosen skill |
 | No Need for Sleep | 50 xp | You have no need for sleep. |
-| Parasite/Symbiote | 75 xp | You exist as a parasite or Symbiote within a host. |
+| Parasite/Symbiote | 75 xp | You exist as a parasite or Symbiont within a host. |
 | Poisonous | 25 xp and Natural Weapons or Built in Weapons | Gain poison on one of your natural weapons with toxicity equal to your ES  |
 | Rapid Healing | 50 xp | Heal one point of lethal damage per point of MP/GP spent. |
 | Relic Ownership [1] | 75 xp | This grants you ownership of a Relic item. |
@@ -42,7 +42,6 @@ Endowments are Abilities or features bestowed upon you by your unique birth, cre
 | Swarm Self | 75 xp, Hive Mind and Monstrous Appearance | You are a swarm of creatures rather than just one. You can only be dealt 1 point of lethal at a time from piercing weapons and other abilities. |
 | Tail | 5 xp, 10 xp | Gain a vestigial or prehensile tail |
 | Tough [1] | 25 xp | gain 3 health dots. |
-| Vacuum Tolerance | 10 xp | You can survive the vacuum of space. |
 | Zero G Adaptation | 10 xp | You Ignore the penalties of operating in low and zero G environments |
 
 h2. ES/Endowment Score
