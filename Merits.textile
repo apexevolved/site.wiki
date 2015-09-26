@@ -47,7 +47,7 @@ h2. Mortals Only
 
 h2. Locations
 
-| Fortress | (• to •••••){Size, Amenities, Security, Traps} |
+| Fortress | (• to •••••){Size, Amenities, Security, Traps} | Must have at least one size. |
 | Alter | (• to •••••) | Gain a 1 to 5 bonus of ritual roles that are made at chosen location based on the size of  alter calculated by dots x 10. |
  
 h3. Universal Fixtures
