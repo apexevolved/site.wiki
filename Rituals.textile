@@ -20,7 +20,7 @@ The die pool used to perform or create a ritual is determined by a players dots 
 
 h2. Weave
 
-To Weave a ritual is to take a small part of ones self or another and sacrifice it in order to weave its effects into the Tapestry itself. When a user of rituals wants to make a ritual they have created usable by others she must first weave it. Weaving a Ritual takes and occult + G,M,S + relevant Power if applicable roll and costs the expenditure of a dot of her G,M,S. If the attempt fails the point of her G,M,S is lost. On a critical failure the weave succeeds but with a curse attached to it. The effects of this curse is determined by the storyteller. Only one ritual can be weaved every 24 hours.
+To Weave a ritual is to take a small part of oneself or another and sacrifice it in order to weave its effects into the Tapestry itself. When a user of rituals wants to make a ritual they have created usable by others she must first weave it. Weaving a Ritual takes and occult + G,M,S + relevant Power if applicable roll and costs the expenditure of a dot of her G,M,S or an meaningful or intelligent sacrifice. If the attempt fails the point of her G,M,S is lost. On a critical failure the weave succeeds but with a curse attached to it. The effects of this curse is determined by the storyteller. Only one ritual can be weaved every 24 hours.
 
 h2. Cost
 
