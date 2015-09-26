@@ -17,7 +17,7 @@ Endowments are Abilities or features bestowed upon you by your unique birth, cre
 | Disguise | 25 xp, 50 xp | Able to imitate like creatures or Able to imitate anything of your size with a Wits/Intelligence + expression or crafts roll.  |
 | ESP | 25 xp(Evolved Beings Only) | Gain 5 dots in second sight merits. |
 | Environmental Tolerance | 10 xp | You can survive in an additional terrestrial environment type |
-| Extradimensional| 50 xp | You are not from this dimension. You gain threadbare sight and are immune to negatives from extradimensional disorientation |
+| Extradimensional| 50 xp | You are not from this dimension. You gain threadbare sight and are immune to negatives from extradimensional disorientation. When rendered unconscious return to your native plane. |
 | Extraordinary Ability | 25 xp | Add you ES to a special ability or a skill.  |
 | Extremophile | 125 xp | Can survive in any environment and reduce all aggravated damage to lethal from selected damage types equal to your ES. |
 | Flight [1] | 25 xp/ 50 xp | Gain bird flight at your speed or you can either upgrade your maneuverability to hover or your flight speed x 1.5   |
