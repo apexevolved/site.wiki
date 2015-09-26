@@ -18,7 +18,7 @@ h2. Mental
 
 h2. Physical    
 
-| Alien Anatomy* | (• to •••••)(Must Be Taken at Character Creation) | Gain Endowments equal to your dots in Alien Anatomy Ignoring scale and xp cost.  |
+| Alien Anatomy* | (• to •••••)(Must Be Taken at Character Creation) | Gain Endowments equal to your dots in Alien Anatomy Ignoring scale and xp cost. |
 | Feel no pain | (••••)Pre* Alien Anatomy •••+ or Composure •••+ | Ignore damage penalties equal to your size |
 | Power assist | (•••)Pre* relevant power | Gives bonus equal to dots in relevant power on selected skill roll |
 | No guts no glory | (••••)Pre* Feel no pain  | Take Bashing rather than Lethal when Pushing your limits |
@@ -48,7 +48,7 @@ h2. Mortals Only
 h2. Locations
 
 | Fortress | (• to •••••){Size, Amenities, Security, Traps} |
-| Alter | (• to •••••) | Gain a 1 to 5 bonus of ritual roles that are made at chosen location based on the size of your alter calculated by dots x 10. |
+| Alter | (• to •••••) | Gain a 1 to 5 bonus of ritual roles that are made at chosen location based on the size of  alter calculated by dots x 10. |
  
 h3. Universal Fixtures
 
@@ -71,7 +71,7 @@ h3. Fortress Features
 | Lab | (• to •••••) (mult) | Bonus to roles related science or investigation roles |
 | Guardian Ghost | (•• to •••••) (mult)| bound Ghost |
 | Hallow | (• to •••••) | upwelling of Mana |
-| Fortress Alter | (• to •••••) | Gain a 1 to 5 bonus of ritual roles that are made at chosen location based on the size of your alter calculated by dots x 10. |
+| Fortress Alter | (• to •••••) | Gain a 1 to 5 bonus of ritual roles that are made at chosen location based on the size of alter calculated by dots x 10. |
 | Summoning Circle | (• to •••) | attuned circle to particular realm |
 | Amenities | (• to •••••) | How comfortable the Fortress is is. |
 | Supernatural Defences | (• to •••••) | Ability to hide and fortify Fortress |
