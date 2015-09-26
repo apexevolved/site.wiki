@@ -4,7 +4,7 @@ h2. Creating A Ritual
 
 When designing a ritual the player decides what effects just like when she is using an active power by way of the Use of Powers table except duration cost is ignored unless its effects are permanent when the ritual has to be Weaved as the cost of that effect. Passive Powers can also be used to create similar effects when creating rituals. The have a range of 10 dot/steps that can be used to describe them and a ritual cannot be created with more dots than number the highest of dots a player or players may have in occult. For each dot/step used in its creation it increases the time taken to complete it by one duration step. The cost may be reduced taking conditions with the ritual by one dot for each reduction. cumulative rolls can be made  to create greater effects.
 
-|_. Time to complete ritual | Dots/Steps |
+|_. Time to complete ritual |_. Dots/Steps |
 | Move Equivalent Action | 0 |
 | 1 min/6 rounds | 1 |
 | 1 scene/hour | 2 |
