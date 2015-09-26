@@ -48,13 +48,14 @@ h2. Mortals Only
 h2. Locations
 
 | Fortress | (• to •••••){Size, Amenities, Security, Traps} |
+| Alter | (• to •••••) | Gain a 1 to 5 bonus of ritual roles that are made at chosen location based on the size of your alter calculated by dots x 10. |
  
 h3. Universal Fixtures
 
 | Archive | (• to •••••) | Every dot is single topic, cuts study time. |
-| Fortress Materials | (• to •••••) | increase strength of structure |
+| Fortress Materials | (• to •••••) | increase strength of structure. |
 | Portable | (•) | change location |
-| Geomantic Nexus | (• to •••••) Size and (• to •••) +1 attribute per dot | Feng Shui |
+| Geomantic Nexus | (• to •••••) Size and (• to •••) +1 attribute per dot. | Feng Shui |
 | Guardian Retainer | (• to •••••) (mult) | armed guard |
 | Computer Systems | (• to •••••) | Quality of computer systems from desktop to A.I. |
 | Dedicated Internet | (• to •••) | Access to the internet and bonus to related roles. |
@@ -70,6 +71,7 @@ h3. Fortress Features
 | Lab | (• to •••••) (mult) | Bonus to roles related science or investigation roles |
 | Guardian Ghost | (•• to •••••) (mult)| bound Ghost |
 | Hallow | (• to •••••) | upwelling of Mana |
+| Fortress Alter | (• to •••••) | Gain a 1 to 5 bonus of ritual roles that are made at chosen location based on the size of your alter calculated by dots x 10. |
 | Summoning Circle | (• to •••) | attuned circle to particular realm |
 | Amenities | (• to •••••) | How comfortable the Fortress is is. |
 | Supernatural Defences | (• to •••••) | Ability to hide and fortify Fortress |
