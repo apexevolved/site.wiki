@@ -7,6 +7,7 @@ h2. Mental
 | Disillusion | (•••)Pre* Resolve •••+ | Ignore penalties due to range when making power rolls. |
 | Emotionless | (•••) (Pre* Alien Anatomy •+ or Morality •••• or less | You exist without emotion |
 | DHC | (•••)(Pre* Immortal or Alien Anatomy •••+ | Ignore morality but get no 10 agains on social roles |
+| Practiced Ritual | (•••) Ritualist | Reduce the time it takes to perform a ritual by one step. |
 | Ranger | (• to •••••) | Gain a 1 to 5 bonus on survival rolls in a chosen environment. |
 | Ritualist | (••) | Gain the ability to use and Weave rituals of a chosen discipline |
 | Savant* | (••••)Pre* Max Either Intelligence/Wits • | Select a Mental or Social skill and gain 9-again on roles involving that skill |
