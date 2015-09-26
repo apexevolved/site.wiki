@@ -6,11 +6,11 @@ When designing a ritual the player decides what effects just like when she is us
 
 |_. Time to complete ritual | Dots/Steps |
 | Move Equivalent Action | 0 |
-| One scene/hour | 1 |
-| 24 hours | 2 |
-| 2 days | 3 |
-| 1 week | 4 |
-| 1 month | 5 |
+| 1 min | 1 |
+| 1 scene/hour | 2 |
+| 24 hours | 3 |
+| 2 days | 4 |
+| 1 week | 5 |
 
 Example: Corra the witch is creating a spell that will protect her home from being entered for the next month. She uses her power over temperature to make her ritual create an ice sphere around her home that only lets her in or out during that time. She wants it to make her size 28 home impervious to up to aggravated damage. That takes 3 steps to achieve and with the condition she must be present during the ritual making the cost of the ritual 2 dots and the time to cast it take 24 hours. She may laten then chooses to Weave the ritual so that its effects can be permanent at the cost of 1 pont of her G,M,S.
 
