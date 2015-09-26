@@ -16,7 +16,7 @@ Example: Corra the witch is creating a spell that will protect her home from bei
 
 h2. Performing a Ritual
 
-The die pool used to perform or create a ritual is determined by a players dots in occult + G,M,S + relevant Power if applicable.
+The die pool used to perform or create a ritual is determined by a players dots in occult + G,M,S + relevant Power if applicable. The player must remain in the area where the ritual is being performed. If the ritual user is forced to move they must start the ritual over.
 
 h2. Weave
 
