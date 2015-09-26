@@ -1,0 +1,23 @@
+Rituals come in many forms. It could be anything from flipping a coin to spending two days dancing naked in the moonlight and the effects are just as varied as the action you must make to create them. The the level of complexity and the length of time required depend on the effect you wish to create.
+
+h2. Creating A Ritual
+
+When designing a ritual the player decides what effects just like when she is using an active power by way of the Use of Powers table except duration cost is ignored unless its effects are permanent when the ritual has to be Weaved as the cost of that effect. The have a range of 10 dot/steps that can be used to describe them and a ritual cannot be created with more dots than number the highest of dots a player or players may have in occult. For each dot/step used in its creation it increases the time taken to complete it by one duration step. The cost may be reduced taking conditions with the ritual by one dot for each reduction. 
+
+|_. Time to complete ritual | Dots/Steps |
+| Move Equivalent Action | 0 |
+| One scene/hour | 1 |
+| 24 hours | 2 |
+| 2 days | 3 |
+| 1 week | 4 |
+| 1 month | 5 |
+|
+Example: Corra the witch is creating a spell that will protect her home from being entered for the next month. She uses her power over temperature to make her ritual create an ice sphere around her home that only lets her in or out during that time. She wants it to make her size 28 home impervious to up to aggravated damage. That takes 3 steps to achieve and with the condition she must be present during the ritual making the cost of the ritual 2 dots and the time to cast it take 24 hours. She may laten then chooses to Weave the ritual so that its effects can be permanent at the cost of 1 pont of her G,M,S.
+
+h2. Performing a Ritual
+
+The die pool used to perform or create a ritual is determined by a players dots in occult + G,M,S + relevant Power if applicable.
+
+h2. Weave
+
+When a user of rituals wants to make a ritual they have created usable by others she must first weave it. Weaving a Ritual takes and occult + G,M,S + relevant Power if applicable roll and costs the expenditure of a dot of her G,M,S. If the attempt fails the point of her G,M,S is lost. On a critical failure the weave succeeds but with a curse attached to it. The effects of this curse is determined by the storyteller. Only one ritual can be weaved every 24 hours.
