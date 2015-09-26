@@ -6,7 +6,7 @@ When designing a ritual the player decides what effects just like when she is us
 
 |_. Time to complete ritual | Dots/Steps |
 | Move Equivalent Action | 0 |
-| 1 min | 1 |
+| 1 min/6 rounds | 1 |
 | 1 scene/hour | 2 |
 | 24 hours | 3 |
 | 2 days | 4 |
