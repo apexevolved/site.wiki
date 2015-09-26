@@ -11,7 +11,7 @@ When designing a ritual the player decides what effects just like when she is us
 | 2 days | 3 |
 | 1 week | 4 |
 | 1 month | 5 |
-|
+
 Example: Corra the witch is creating a spell that will protect her home from being entered for the next month. She uses her power over temperature to make her ritual create an ice sphere around her home that only lets her in or out during that time. She wants it to make her size 28 home impervious to up to aggravated damage. That takes 3 steps to achieve and with the condition she must be present during the ritual making the cost of the ritual 2 dots and the time to cast it take 24 hours. She may laten then chooses to Weave the ritual so that its effects can be permanent at the cost of 1 pont of her G,M,S.
 
 h2. Performing a Ritual
