@@ -12,17 +12,23 @@ The first thing a player must choose when designing a Discipline is choosing two
 
 *Example Purviews:*
 
+| Animal/Life Form | This Ritual requires than a certain animal or liform be involved. |
+| Astrological | This ritual requires the universe be in a particular alignment. |
 | Circle magic | Magic cast in a circle preferably in a group of people. |
-| Sacrifice | To give up someone pet/human/other or anything you care about in the ritual. |
+| Sacrifice | To give up someone Animal/human/other or anything you care about in the ritual. |
 | Community | This ritual must be performed by a group of people no less than 3. |
 | Symbols | The ritual requires drawing details symbols or shapes. |
+| Effigy | This ritual requires effigies of the targets involved. |
 | Technology | The ritual involves building complicated technology. |
 | Seals | A complicated seal must be drawn or depicted as part of the ritual. |
 | Oral | Words must be spoken in order to complete this ritual. |
+| Seasons | These Rituals require it to be a certain season on a certain planet. |
 | Tactile | Bodily movements or dance moves are required for this ritual. |
 | Material | Requires certain objects or materials to complete this Ritual. |
 | Meditation | One must meditate to complete this ritual. |
 | War | Combat must be had to complete this ritual. |
+| Location | This Rituals requires that it be done in a specific location. |
+| Weather | This Ritual requires a certain weather condition. |
 
 *Weaving a Discipline*
 
