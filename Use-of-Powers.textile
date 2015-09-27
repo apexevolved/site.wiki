@@ -21,7 +21,7 @@ Also remember that alterations to self have no MP/GP cost as a step.
 | Each +10 | –2 |
 
 |_. Range of Target |_. Dice Penalty/Bonus |
-| Touch/Self | +1 |
+| Touch or Self | +1 |
 | Sensory | +0 |
 | Out of sight |  -2 |
 | Far Away(100 miles+) |  –4 |
