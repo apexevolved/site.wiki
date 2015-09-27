@@ -12,6 +12,7 @@ The first thing a player must choose when designing a Discipline is choosing two
 
 *Example Purviews:*
 
+| Altered State | One must be in in an altered state of mind. |
 | Animal/Life Form | This Ritual requires than a certain animal or liform be involved. |
 | Astrological | This ritual requires the universe be in a particular alignment or that it be a particular day or time. |
 | Circle magic | Magic cast in a circle preferably in a group of people. |
