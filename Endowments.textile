@@ -17,7 +17,7 @@ Endowments are Abilities or features bestowed upon you by your unique birth, cre
 | Disguise | 25 xp, 50 xp | Able to imitate like creatures or Able to imitate anything of your size with a Wits/Intelligence + expression or crafts roll.  |
 | ESP | 25 xp(Evolved Beings Only) | Gain 5 dots in second sight merits. |
 | Environmental Tolerance | 10 xp | You can survive in an additional terrestrial environment type |
-| Extradimensional| 50 xp | You are not from this dimension. You gain threadbare sight and are immune to negatives from extradimensional disorientation. When rendered unconscious return to your native plane. |
+| Extradimensional| 50 xp | You are not from this dimension. You gain Particle sight and are immune to negatives from extradimensional disorientation. When rendered unconscious return to your native plane. |
 | Extraordinary Ability | 25 xp | Add you ES to a special ability or a skill.  |
 | Extremophile | 125 xp | Can survive in any environment and reduce all aggravated damage to lethal from selected damage types equal to your ES. |
 | Flight [1] | 25 xp/ 50 xp | Gain bird flight at your speed or you can either upgrade your maneuverability to hover or your flight speed x 1.5   |
@@ -41,6 +41,7 @@ Endowments are Abilities or features bestowed upon you by your unique birth, cre
 | Striking Appearance | 25 xp | Grants a bonus equal to your ES to social roles. (Stacks with Striking Looks) |
 | Swarm Self | 75 xp, Hive Mind and Monstrous Appearance | You are a swarm of creatures rather than just one. You can only be dealt 1 point of lethal at a time from piercing weapons and other abilities. |
 | Tail | 5 xp, 10 xp | Gain a vestigial or prehensile tail |
+| Threadbare Vision | 10 xp | Gain the ability to see auras and magic. |
 | Tough [1] | 25 xp | gain 3 health dots. |
 | Zero G Adaptation | 10 xp | You Ignore the penalties of operating in low and zero G environments |
 
