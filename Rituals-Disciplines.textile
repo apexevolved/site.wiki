@@ -24,7 +24,7 @@ The first thing a player must choose when designing a Discipline is choosing two
 | Seils | A complicated seal must be drawn or depicted as part of the ritual. |
 | Verbal | Words must be spoken in order to complete this ritual. |
 | Seasons | These Rituals require it to be a certain season on a certain planet. |
-| Tactile | Requires some sort of sensation. | 
+| Tactile | Requires some sort of sensation. |
 | Material | Requires certain objects or materials to complete this Ritual. |
 | Meditation | One must meditate to complete this ritual. |
 | Mutilation | Some Rituals require you to mutilate yourself in some fashion. |
