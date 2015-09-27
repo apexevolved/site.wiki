@@ -20,7 +20,7 @@ The first thing a player must choose when designing a Discipline is choosing two
 | Symbols | The ritual requires drawing details symbols or shapes. |
 | Effigy | This ritual requires effigies of the targets involved. |
 | Technology | The ritual involves building complicated technology. |
-| Seals | A complicated seal must be drawn or depicted as part of the ritual. |
+| Seils | A complicated seal must be drawn or depicted as part of the ritual. |
 | Oral | Words must be spoken in order to complete this ritual. |
 | Seasons | These Rituals require it to be a certain season on a certain planet. |
 | Tactile | Bodily movements or dance moves are required for this ritual. |
