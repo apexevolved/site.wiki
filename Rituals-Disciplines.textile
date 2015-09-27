@@ -37,4 +37,4 @@ The first thing a player must choose when designing a Discipline is choosing two
 
 *Weaving a Discipline*
 
-To enable others to use and rite new rituals into a Discipline you must first weave it into the Tapestry just like the rituals themselves. This costs either one point of a player's G,M,S or for a Ritual to be created and performed with an increased Purview cost of one and the cast length of this Ritual is increased by one.
+To enable others to use and write new rituals into a Discipline you must first weave it into the Tapestry just like the rituals themselves. This costs either one point of a player's G,M,S or for a Ritual to be created and performed with an increased Purview cost of one and the cast length of this Ritual is increased by one.
