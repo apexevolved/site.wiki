@@ -31,6 +31,7 @@ h2. Physical
 h2. Social
 
 | Franchise | (• to •••) | +1 to Fame and resources per dot |
+| Coven | (• to •••••) | Gain a bonus to ritual rolls made with this group of people both ranging from 1 to 5. |
 | Nemesis | (• to •••••) | Bonus for each on roles investigate each other and grants a sympathetic connection |
 | Secret Identity | (• to •••••) | -1 per dot on rolls to determine your true identity |
 | Groupies | (• to •••••) | Ever increasing pool of sexual attention when you need it. Dots equal quality |
