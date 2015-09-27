@@ -22,6 +22,7 @@ The first thing a player must choose when designing a Discipline is choosing two
 | Technology | The ritual involves building complicated technology. |
 | Movement | Bodily movements or dance moves are required for this ritual. |
 | Seils | A complicated seal must be drawn or depicted as part of the ritual. |
+| Ornaments | Requires talismans, statues or like objects. | 
 | Verbal | Words must be spoken in order to complete this ritual. |
 | Seasons | These Rituals require it to be a certain season on a certain planet. |
 | Tactile | Requires some sort of sensation. |
