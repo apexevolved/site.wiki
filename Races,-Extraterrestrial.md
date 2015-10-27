@@ -2,7 +2,6 @@
 * [Balith](./Balith)
 * [Helian](./Helian)
 * [Nefilim](./Nefilim)
-* [People of the Thinking Plant](./People-of-the-Thinking-Plant)
 * [Slukteevis Mentalis ](Slukteevis Mentalis )
 * [Sulane](./Sulane)
 * [Tarcis](./Tarcis)
