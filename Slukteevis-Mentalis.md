@@ -33,7 +33,7 @@ though they spend most of their lives alone they are not inherently hostile to t
 
 ## Allies
 
-Allies are few and generally limited to family and in a few cases the people of the thinking plant and psychotics. Lets face it there are very few creatures in Cosmos that wish to relinquish control of their bodies.
+Allies are few and generally limited to family and in a few cases the plant people and psychotics. Lets face it there are very few creatures in Cosmos that wish to relinquish control of their bodies.
 
 ## Enemies
 
