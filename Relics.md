@@ -17,7 +17,6 @@
 * [Ring of Cowardice](./Ring Of Cowardice)
 * [Ring of Nothingness](./Ring Of Nothingness)
 * [Smoke of True Horror](./Smoke Of True Horror)
-* [Tears of the Mother](./Tears-of-the-Mother)
 * [Temple of the Unending](./Temple of the Unending)
 * [The Crown of Sygnakk](./The Crown of Sygnakk)
 * [The Darklight Prism](./The Darklight Prism)
