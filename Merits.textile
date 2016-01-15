@@ -18,7 +18,7 @@ h2. Mental
 
 h2. Physical    
 
-| Alien Anatomy* | (• to •••••)(Must Be Taken at Character Creation) | Gain Endowments equal to your dots in Alien Anatomy Ignoring scale and xp cost. |
+| Alien Anatomy* | (• to •••••)(Must Be Taken at Character Creation) | Gain EXP equal to 25 x your dots in Alien Anatomy. |
 | Feel no pain | (••••)Pre* Alien Anatomy •••+ or Composure •••+ | Ignore damage penalties equal to your size |
 | Power assist | (•••)Pre* relevant power | Gives bonus equal to dots in relevant power on selected skill roll |
 | No guts no glory | (••••)Pre* Feel no pain  | Take Bashing rather than Lethal when Pushing your limits |
