@@ -2,7 +2,7 @@ There are many heroes and villains that have alternate forms and those forms ver
 
 h2. Building a Form.
 
-When a player purchases this Endowment she gains an amount of FXP or Form Experience Points based on the xp spent on the Endowment at the time of purchase in which to describe the changes their new form bestows upon them. 50 xp = 500 FXP, 75 xp = 750 FXP or 100 xp = 1000 FXP can be spent on either Endowments or Form Specific Endowments that stay active while transformed. You record the bonuses you gain from Endowments this way on your forms sheet.
+When a player purchases this Endowment she gains an amount of FXP or Form Experience Points based on the xp spent on the Endowment at the time of purchase in which to describe the changes their new form bestows upon them. 50 xp = 500 FXP, 75 xp = 750 FXP or 100 xp = 1000 FXP can be spent on Attributes, Endowments, Form Specific and Powers Endowments that stay active and accessible only while transformed. You record the bonuses you gain from Endowments this way on your forms sheet.
 
 **Form Specific Endowments**
 
