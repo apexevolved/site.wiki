@@ -19,6 +19,8 @@
 
 
 ## Powers
+
+* [Purchasing Powers](./Purchasing Powers) 
 * [Use of Powers](./Use-of-Powers)
 * [Passive and Active Powers](./Passive and Active Powers)
 * [Endowments](./Endowments)
