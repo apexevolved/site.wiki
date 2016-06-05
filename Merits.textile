@@ -87,6 +87,7 @@ h2. Combat Styles
 | Hurl to the Horizon | (•••)Pre* Strength ••••••+,Alpha or Super Strength | x2 range for thrown items |
 | Deft Hands | (•••)Pre* Quickdraw, Dex or Wits ••••••+ | Auto succeed when catching item moving slower than sound while your hands are free |
 | Calculated Combat |  (•••)Pre* Int ••••••+ or skill mathematics ••••• | Upon buying this merit you choose Brawl, Firearms or Weaponry. You may use a mathematics skill in place of the chosen skill on combat roles and as a bonus when making a defencive action. |
+| Quick Scoping | (•••)Pre* ••••••+ Firearms and Sniping ••••• or Sniping ••••• •••••+ firearms and Dexterity | This merit allows a sniper to receive the first turns bonus when aiming as a swift action. Each additional aim bonus is acued at the normal rate of one per turn. |
 
 h2. Form Specific Merits
 
