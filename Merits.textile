@@ -93,3 +93,7 @@ h2. Form Specific Merits
 
 | Breaking Chains | (••••) 2 or more linked alternate forms | Skip the chain of forms and transform to an earlier or later one. |
 | Perfect Form Affinity | (••••) Perfect Form | Use your G,M,S rather than your ES when calculating the number of turns your can spend in a Final Form. |
+
+h2. Other Merits
+
+| Power of Practice. | (•) * Can only be purchased with a power. | Ties a Powers Threshold to a skill rather than an atribute. |
