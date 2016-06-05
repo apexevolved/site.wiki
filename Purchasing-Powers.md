@@ -6,4 +6,4 @@ A players threshold for furthering the limit of their power is determined by the
 
 *Linked Powers
 
-Any Power that can be gained or emulated by a Power a player already possesses can be purchased at the normal 5 x dots or 7 x dots ignoring the initial cost of 75 exp. The new Power uses the Linked parent Power that is creating the effect as its Threshold. All Powers that branch from the original are rendered inert if a Power that parent Power is lost or suppressed.
+Any Power that can be gained or emulated by a Power a player already possesses can be purchased at the normal 5 x dots or 7 x dots ignoring the initial cost of 75 exp. The new Power uses the Linked parent Power that is creating the effect as its Threshold. All Powers that branch from the original are rendered inert if a Power that parent Power is lost or suppressed. Because of this dots purchased in a linked power cannot exceed the dots a player has in their parent power.
