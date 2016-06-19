@@ -5,7 +5,7 @@
 * **Personal strength** (+1 bonus Attribute of choice)  
 * **Archetype** (Alpha, Omega or Desmos)
 * **Origin** (Gamma, Mana, Source)
-* **Passive & Activated Powers** (First dot of first power is free , 75 XP for first dot in new power, 5 XP times the dot after the first.)
+* **Passive & Activated Powers** (First dot of first power is free , 75 XP for first dot in new power, 5 XP times the dot after the first if Favored 7 xp times new dot if not.)
 * (Buying the fifth dot in Attributes, Skills or Merits costs two points with starting dots)
 * **Health** = Stamina + Size
 * **Willpower** = Resolve + Composure
