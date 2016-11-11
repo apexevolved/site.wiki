@@ -7,3 +7,5 @@
 * [O'Reune](./O'Reune)
 
 * [Zhalruum](./Zhalruum)
+
+* [Vedea](./Vedea)
