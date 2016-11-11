@@ -2,10 +2,10 @@
 
 * [Races and Regional Merits of Demarah](./Races and Regional Merits of Demarah)
 
-* [Kingdoms and Territories](./Kingdoms and Territories)
+* [Kingdoms and Territories of Demarah](./Kingdoms and Territories of Demarah)
 
-* [Weapons and equipment](./Weapons and equipment)
+* [Weapons and equipment of Demarah](./Weapons and equipment of Demarah)
 
-* [Monsters, Flora and Fauna](./Monsters, Flora and Fauna)
+* [Monsters, Flora and Fauna of Demarah](./Monsters, Flora and Fauna of Demarah)
 
-* [Relics and Artifacts](./Relics and Artifacts)
+* [Relics and Artifacts of Demarah](./Relics and Artifacts of Demarah)
