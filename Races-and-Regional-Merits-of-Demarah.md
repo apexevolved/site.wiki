@@ -4,6 +4,6 @@
 
 * [Ahkraam](./Ahkraam)
 
-* [Oreuun](./Oreuun)
+* [O'Reune](./O'Reune)
 
-* [Ne'Vak](./Ne'Vak)
+* [Zhalruum](./Zhalruum)
