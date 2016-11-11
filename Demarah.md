@@ -1,6 +1,6 @@
 ![](https://cl.ly/093i33371Z0j/The%20Zaderah.jpg)
 
-* [Races and Regional Merits](./Races and Regional Merits)
+* [Races and Regional Merits of Demarah](./Races and Regional Merits of Demarah)
 
 * [Kingdoms and Territories](./Kingdoms and Territories)
 
