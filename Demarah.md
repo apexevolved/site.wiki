@@ -1,1 +1,1 @@
-![Demarah](http://cl.ly/image/0I1t3z34352M/The%20Zaderah.jpg)
+![](https://cl.ly/093i33371Z0j/The%20Zaderah.jpg)
