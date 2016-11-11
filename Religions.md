@@ -16,3 +16,7 @@
 * [Nauctice](./Araksool)
 
 * [Seeraq](./Seeraq)
+
+* [Church of Aemon](./Church of Aemon)
+
+* [Holistic Chaos](./Holistic Chaos)
