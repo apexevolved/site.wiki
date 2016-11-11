@@ -2,7 +2,7 @@
 
 * [Topography](./Topography)
 
-* [Races and Regional Merits](./Races and Regional Merits)
+* [Races and Regional Merits of Ajira](./Races and Regional Merits of Ajira)
 
 * [Kingdoms and Territories](./Kingdoms and Territories)
 
