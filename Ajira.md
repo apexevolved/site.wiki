@@ -4,13 +4,13 @@
 
 * [Races and Regional Merits of Ajira](./Races and Regional Merits of Ajira)
 
-* [Kingdoms and Territories](./Kingdoms and Territories)
+* [Kingdoms and Territories of Ajira](./Kingdoms and Territories of Ajira)
 
-* [Weapons and equipment](./Weapons and equipment)
+* [Weapons and equipment of Ajira](./Weapons and equipment of Ajira)
 
-* [Monsters, Flora and Fauna](./Monsters, Flora and Fauna)
+* [Monsters, Flora and Fauna of Ajira](./Monsters, Flora and Fauna of Ajira)
 
-* [Relics and Artifacts](./Relics and Artifacts)
+* [Relics and Artifacts of Ajira](./Relics and Artifacts of Ajira)
 
 
 
