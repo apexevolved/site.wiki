@@ -1,6 +1,4 @@
 
-* [The Reade](./The Reade)
-
 * [Da'a](./Da'a)
 
 * [Demarah](./Demarah)
