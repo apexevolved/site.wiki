@@ -45,6 +45,7 @@
 
 * [Earth](./Earth)
 * [Space](./Space)
+* [Zeraquia](./Zeraquia)
 
 
 ## Other Races
