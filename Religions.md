@@ -9,9 +9,9 @@
 
 * [Ne'Vak](./Ne'Vak)
 
-* [The Thuum](./Araksool)
+* [Hindu](./Hindu)
 
-* [Nauctice](./Araksool)
+* [Nauctice](./Nauctice)
 
 * [Seeraq](./Seeraq)
 
