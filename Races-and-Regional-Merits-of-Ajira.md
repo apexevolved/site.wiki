@@ -2,6 +2,8 @@
 
 * [Rodhi](./Rodhi)
 
+* [Ouari](./Ouari)
+
 * [Ahkraam](./Ahkraam)
 
 * [O'Reune](./O'Reune)
