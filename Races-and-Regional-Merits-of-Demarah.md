@@ -6,6 +6,6 @@
 
 * [O'Reune](./O'Reune)
 
-* [Zhalruum](./Zhalruum)
+* [Zhal](./Zhal)
 
 * [Vedea](./Vedea)
