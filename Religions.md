@@ -9,7 +9,7 @@
 
 * [Ne'Vak](./Ne'Vak)
 
-* [Hindu](./Hindu)
+* [Dah'Grohm'Dhi](./Dah'Grohm'Dhi)
 
 * [Nauctice](./Nauctice)
 
