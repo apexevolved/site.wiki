@@ -13,6 +13,7 @@
 * [The Order of Dane](./The Order of Dane)
 * [Consortium of Mothers](./Consortium of Mothers)
 * [Demerahn Alliance](./Demerahn Alliance)
+* [The Trade Authority](./The Trade Authority)
 
 ### Waters
 
