@@ -11,6 +11,7 @@
 ## Important Political Factions
 
 * [The Order of Ad'ach](./The Order of Ad'ach)
+* [Alliance Covert Affairs](./Alliance Covert Affairs)
 * [Demerahn Alliance](./Demerahn Alliance)
 * [Basque art Council](./Basque Art Council)
 * [The Alliance Knighthood](./The Alliance Knighthood)
