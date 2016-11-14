@@ -20,7 +20,6 @@
 ### Waters
 
 * [The Kings Flag](./The Kings Flag)
-* [The Banner of Industry](./The Banner of Industry)
 * [Flag of Blades](./Flag of Blades)
 * [Demarahn Alliance Fleet ](./Demarahn Alliance Fleet)
 * [Red Star Flag](./Red Star Flag)
