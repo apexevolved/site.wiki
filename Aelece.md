@@ -11,9 +11,13 @@
 ## Important Political Factions
 
 * [The Order of Dane](./The Order of Dane)
+* [Consortium of Mothers](./Consortium of Mothers)
+
+### Waters
+
 * [The Kings Flag](./The Kings Flag)
 * [The Banner of Industry](./The Banner of Industry)
-
+* [Flag of Blades](./Flag of Blades)
 
 
 
