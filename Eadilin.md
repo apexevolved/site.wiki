@@ -18,6 +18,8 @@
 * [Araan Trading Company](./Araan Trading Company)
 * [The Samoht Legion](./The Samoht Legion)
 * [The Trade Authority](./The Trade Authority)
+* [Rede Priesthood](./Rede Priesthood)
+* [The Nauctice](./The Nauctice)
 
 ### Waters
 
