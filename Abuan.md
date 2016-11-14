@@ -18,6 +18,12 @@
 * [Rede Priesthood](./Rede Priesthood)
 * [The Nauctice](./The Nauctice)
 
+### Waters
+
+* [The Flag of Kuurieg](./The The Flag of Kuurieg)
+* [Red Star Flag](./Red Star Flag)
+* [The Black Flag](./The Black Flag)
+
 
 
 
