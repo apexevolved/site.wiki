@@ -7,7 +7,7 @@
 * [Aunaar](./Aunaar)
 * [Buani](./Buani)
 * [Ghkaar](./Ghkaar)
-* [Phatar](./Phatar) __Capital Settlement__ 
+* [Phatar](./Phatar) _Capital Settlement_ 
 * [Uravi](./Uravi)
 * [Rede](./Rede)
 * [Yllyka](./Yllyka)
