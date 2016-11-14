@@ -72,14 +72,14 @@ Strength is the minimum Strength needed to use a weapon effectively. A wielder w
 
 h2. Machine Pistols
 
-Type	Damage	Ranges	Clip	Strength	Size	Special
-9mm Luger (Generic)	2	20/40/80	20 + 1	2(3/4/5)	1	-
-Beretta Model 93R	2	20/40/80	20 + 1	2(3/-/-)	1	-
-CZ Skorpion	1	15/30/60	20 + 1	1(2/3/4)	1	-
-H&K MP5K	2	20/40/80	15 + 1	2(3/4/5)	1	-
-Intratec TEC	2	10/20/40	32 + 1	2(3/4/5)	1	-
-MAC M10	3	20/40/80	32 + 1	-(-/4/5)	1	-
-Stechkin APS	2	20/40/80	20 + 1	2(3/4/5)	1	-
+| Type | Damage | Ranges | Clip | Strength | Size | Special |
+| 9mm Luger (Generic) | 2 | 20/40/80 | 20 + 1 | 2 | (3/4/5) | 1 | - |
+| Beretta Model 93R | 2 | 20/40/80 | 20 + 1 | 2 | (3/-/-) | 1 | - |
+| CZ Skorpion | 1 | 15/30/60 | 20 + 1 | 1 | (2/3/4) | 1 | - |
+| H&K MP5K | 2 | 20/40/80 | 15 + 1 | 2 | (3/4/5) | 1 | - |
+| Intratec TEC | 2 | 10/20/40 | 32 + 1 | 2 | (3/4/5) | 1 | - |
+| MAC M10 | 3 | 20/40/80 | 32 + 1 | - | (-/4/5) | 1 | - |
+| Stechkin APS | 2 | 20/40/80 | 20 + 1 | 2 | (3/4/5) | 1 | - |
 Damage indicates the number of bonus dice added to your dice pool for using the weapon. Firearms deliver lethal damage against ordinary people. The type of damage may vary against supernatural enemies such as vampires, which suffer only bashing damage from conventional firearms.
 
 Ranges represent short/medium/long ranges in yards. Attacks at medium and long range suffer a -2 and -4 penalty, respectively.
@@ -92,21 +92,21 @@ Strength is the minimum Strength needed to use a weapon effectively. A wielder w
 
 h2. Revolvers
 
-Type	Damage	Ranges	Clip	Strength	Size	Special
-.40 S&W (Generic)	2	25/50/100	12 + 1	2	1	9-Again Rule
-.45 ACP (Generic)	3	30/60/120	8 + 1	2	1	-
-9mm Luger (Generic)	2	20/40/80	15 + 1	2	1	-
-Beretta Model 92	2	20/40/80	15 + 1	2	1	-
-Colt M1911A1	3	30/60/120	7 + 1	2	1	-
-FN Five-seven	2	30/60/120	20 + 1	2	1	-
-Glock 17	2	20/40/80	17 + 1	2	1	-
-Glock 26	2	10/20/40	10 + 1	2	1	-
-H&K Mk. 23	3	30/60/120	12 + 1	2	2	-
-Holdout (Generic)	1	5/10/20	6 + 1	1	1	-
-Luger Parabellum P08	2	15/30/60	8 + 1	2	1	-
-Magnum Research Desert Eagle	4	50/100/200	7 + 1	3	1	-
-RSA Makarov PM	2	15/30/60	8 + 1	1	1	-
-Ruger Mark II	1	15/30/60	10 + 1	1	1	-
+| Type | Damage | Ranges | Clip | Strength | Size | Special |
+| .40 S&W (Generic) | 2 | 25/50/100 | 12 + 1 | 2 | 1 | 9-Again Rule |
+| .45 ACP (Generic) | 3 | 30/60/120 | 8 + 1 | 2 | 1 | - |
+| 9mm Luger (Generic) | 2 | 20/40/80 | 15 + 1 | 2 | 1 | - |
+| Beretta Model 92 | 2 | 20/40/80 | 15 + 1 | 2 | 1 | - |
+| Colt M1911A1 | 3 | 30/60/120 | 7 + 1 | 2 | 1 | - |
+| FN Five-seven | 2 | 30/60/120 | 20 + 1 | 2 | 1 | - |
+| Glock 17 | 2 | 20/40/80 | 17 + 1 | 2 | 1 | - |
+| Glock 26 | 2 | 10/20/40 | 10 + 1 | 2 | 1 | - |
+| H&K Mk. 23 | 3 | 30/60/120 | 12 + 1 | 2 | 2 | - |
+| Holdout (Generic) | 1 | 5/10/20 | 6 + 1 | 1 | 1 | - |
+| Luger Parabellum P08 | 2 | 15/30/60 | 8 + 1 | 2 | 1 | - |
+| Magnum Research Desert Eagle | 4 | 50/100/200 | 7 + 1 | 3 | 1 | - |
+| RSA Makarov PM | 2 | 15/30/60 | 8 + 1 | 1 | 1 | - |
+| Ruger Mark II | 1 | 15/30/60 | 10 + 1 | 1 | 1 | - |
 Damage indicates the number of bonus dice added to your dice pool for using the weapon. Firearms deliver lethal damage against ordinary people. The type of damage may vary against supernatural enemies such as vampires, which suffer only bashing damage from conventional firearms.
 
 Ranges represent short/medium/long ranges in yards. Attacks at medium and long range suffer a -2 and -4 penalty, respectively.
@@ -119,13 +119,13 @@ Strength is the minimum Strength needed to use a weapon effectively. A wielder w
 
 h2. Rifles
 
-Type	Damage	Ranges	Clip	Strength	Size	Special
-Anti-Material Rifle (Generic)	5	300/600/1200	5 + 1	3	4	8-Again Rule
-Big-Game Rifle (Generic)	5	250/500/1000	3 + 1	3	3	-
-Hunting Rifle (Generic)	4	200/400/800	4 + 1	2	3	9-Again Rule
-Plinking Rifle (Generic)	1	30/60/120	5 + 1	1	2	-
-Sniper Rifle (Generic)	4	250/500/1000	10 + 1	2	3	9-Again Rule
-Target Rifle (Generic)	4	150/300/600	5 + 1	2	3	-
+| Type | Damage | Ranges | Clip | Strength | Size | Special |
+| Anti-Material Rifle (Generic) | 5 | 300/600/1200 | 5 + 1 | 3 | 4 | 8-Again Rule |
+| Big-Game Rifle (Generic) | 5 | 250/500/1000 | 3 + 1 | 3 | 3 | - |
+| Hunting Rifle (Generic) | 4 | 200/400/800 | 4 + 1 | 2 | 3 | 9-Again Rule |
+| Plinking Rifle (Generic) | 1 | 30/60/120 | 5 + 1 | 1 | 2 | - |
+| Sniper Rifle (Generic) | 4 | 250/500/1000 | 10 + 1 | 2 | 3 | 9-Again Rule |
+| Target Rifle (Generic) | 4 | 150/300/600 | 5 + 1 | 2 | 3 | - |
 Damage indicates the number of bonus dice added to your dice pool for using the weapon. Firearms deliver lethal damage against ordinary people. The type of damage may vary against supernatural enemies such as vampires, which suffer only bashing damage from conventional firearms.
 
 Ranges represent short/medium/long ranges in yards. Attacks at medium and long range suffer a -2 and -4 penalty, respectively.
@@ -138,13 +138,13 @@ Strength is the minimum Strength needed to use a weapon effectively. A wielder w
 
 h2. Rifles (Assault)
 
-Type	Damage	Ranges	Clip	Strength	Size	Special
-5.56mm AR (Generic)	4	150/300/600	30 + 1	2(2/3/4)	3	Has autofire
-5.56mm Bullpup AR (Generic)	4	150/300/600	30 + 1	2(2/3/4)	2	Has autofire
-7.62mm AR (Generic)	4	200/400/800	20 + 1	3(3/4/5)	3	9-Again Rule; Has autofire
-Colt M16	4	150/300/600	30 + 1	2(2/3/4)	3	Has autofire
-RSA AK-47	4	125/250/500	30 + 1	2(2/3/4)	3	Has autofire
-Steyr AUG	4	150/300/600	42 + 1	2(2/3/4)	2	Has autofire
+| Type | Damage | Ranges | Clip | Strength | Size | Special |
+| 5.56mm AR (Generic) | 4 | 150/300/600 | 30 + 1 | 2 | (2/3/4) | 3 | Has autofire |
+| 5.56mm Bullpup AR (Generic) | 4 | 150/300/600 | 30 + 1 | 2 | (2/3/4) | 2 | Has autofire |
+| 7.62mm AR (Generic) | 4 | 200/400/800 | 20 + 1 | 3 | (3/4/5) | 3 | 9-Again Rule; Has autofire |
+| Colt M16 | 4	150/300/600 | 30 + 1 | 2 | (2/3/4) | 3 | Has autofire |
+| RSA AK-47 | 4	125/250/500 | 30 + 1 | 2 | (2/3/4) | 3 | Has autofire |
+| Steyr AUG | 4	150/300/600 | 42 + 1 | 2 | (2/3/4) | 2 | Has autofire |
 Damage indicates the number of bonus dice added to your dice pool for using the weapon. Firearms deliver lethal damage against ordinary people. The type of damage may vary against supernatural enemies such as vampires, which suffer only bashing damage from conventional firearms.
 
 Ranges represent short/medium/long ranges in yards. Attacks at medium and long range suffer a -2 and -4 penalty, respectively.
@@ -157,11 +157,11 @@ Strength is the minimum Strength needed to use a weapon effectively. A wielder w
 
 h2. Rifles (Bolt-Action)
 
-Type	Damage	Ranges	Clip	Strength	Size	Special
-AI AW Covert	3	100/200/400	10 + 1	2	3	-
-Mauser Model 1898	4	200/400/800	5 + 1	2	3	9-Again Rule
-Remington Model 700	4	200/400/800	4 + 1	2	3	9-Again Rule
-Weatherby Mk. V	5	250/500/1000	2 + 1	3	3	-
+| Type | Damage | Ranges | Clip | Strength | Size | Special |
+| AI AW Covert | 3 | 100/200/400 | 10 + 1 | 2 | 3 | - |
+| Mauser Model 1898 | 4 | 200/400/800 | 5 + 1 | 2 | 3 | 9-Again Rule |
+| Remington Model 700 | 4 | 200/400/800 | 4 + 1 | 2 | 3 | 9-Again Rule |
+| Weatherby Mk. V | 5 | 250/500/1000 | 2 + 1 | 3 | 3 | - |
 Damage indicates the number of bonus dice added to your dice pool for using the weapon. Firearms deliver lethal damage against ordinary people. The type of damage may vary against supernatural enemies such as vampires, which suffer only bashing damage from conventional firearms.
 
 Ranges represent short/medium/long ranges in yards. Attacks at medium and long range suffer a -2 and -4 penalty, respectively.
@@ -174,9 +174,9 @@ Strength is the minimum Strength needed to use a weapon effectively. A wielder w
 
 h2. Rifles (Lever-Action)
 
-Type	Damage	Ranges	Clip	Strength	Size	Special
-Spencer Repeating Carbine	3	75/150/300	7 + 1	2	3	-
-Winchester Model 1873	3	125/250/500	12 + 1	2	3	-
+| Type | Damage | Ranges | Clip | Strength | Size | Special |
+| Spencer Repeating Carbine | 3 | 75/150/300 | 7 + 1 | 2 | 3 | - |
+| Winchester Model 1873 | 3 | 125/250/500 | 12 + 1 | 2 | 3 | - |
 Damage indicates the number of bonus dice added to your dice pool for using the weapon. Firearms deliver lethal damage against ordinary people. The type of damage may vary against supernatural enemies such as vampires, which suffer only bashing damage from conventional firearms.
 
 Ranges represent short/medium/long ranges in yards. Attacks at medium and long range suffer a -2 and -4 penalty, respectively.
@@ -189,15 +189,15 @@ Strength is the minimum Strength needed to use a weapon effectively. A wielder w
 
 h2. Rifles (Semi-Automatic)
 
-Type	Damage	Ranges	Clip	Strength	Size	Special
-Barrett M107	5	300/600/1200	10 + 1	3	4	8-Again Rule
-H&K PSG-1	4	250/500/1000	20 + 1	2	3	8-Again Rule
-KAC SR-25	4	125/250/500	20 + 1	2	3	9-Again Rule
-RSA "Dragunov" SVD	4	250/500/1000	10 + 1	2	3	9-Again Rule
-Ruger 10/22	1	30/60/120	10 + 1	1	2	-
-Ruger Mini-14	4	150/300/600	30 + 1	2	3	-
-Simonov SKS	4	200/400/800	10 + 1	2	3	-
-Springfield Armory M1 Garand	4	225/450/900	8 + 1	3	3	9-Again Rule
+| Type | Damage | Ranges | Clip | Strength | Size | Special |
+| Barrett M107 | 5 | 300/600/1200 | 10 + 1 | 3 | 4 | 8-Again Rule |
+| H&K PSG-1 | 4 | 250/500/1000 | 20 + 1 | 2 | 3 | 8-Again Rule |
+| KAC SR-25 | 4 | 125/250/500 | 20 + 1 | 2 | 3 | 9-Again Rule |
+| RSA "Dragunov" SVD | 4 | 250/500/1000 | 10 + 1 | 2 | 3 | 9-Again Rule |
+| Ruger 10/22 | 1 | 30/60/120 | 10 + 1 | 1 | 2 | - |
+| Ruger Mini-14 | 4 | 150/300/600 | 30 + 1 | 2 | 3 | - |
+| Simonov SKS | 4 | 200/400/800 | 10 + 1 | 2 | 3 | - |
+| Springfield Armory M1 Garand | 4 | 225/450/900 | 8 + 1 | 3 | 3 | 9-Again Rule |
 Damage indicates the number of bonus dice added to your dice pool for using the weapon. Firearms deliver lethal damage against ordinary people. The type of damage may vary against supernatural enemies such as vampires, which suffer only bashing damage from conventional firearms.
 
 Ranges represent short/medium/long ranges in yards. Attacks at medium and long range suffer a -2 and -4 penalty, respectively.
@@ -210,12 +210,12 @@ Strength is the minimum Strength needed to use a weapon effectively. A wielder w
 
 h2. Shotguns
 
-Type	Damage	Ranges	Clip	Strength	Size	Special
-Break-Action (Generic)	4	20/40/80	2	3	3	9-Again Rule
-KAC Masterkey	4	5/15/30	3 + 1	3	1	9-Again Rule
-Lever-Action (Generic)	4	20/40/80	2 + 1	3	3	9-Again Rule
-Pump-Action (Generic)	4	20/40/80	8 + 1	3	3	9-Again Rule
-Winchester Model 1897	4	20/40/80	6 + 1	3	3	9-Again Rule
+| Type | Damage | Ranges | Clip | Strength | Size | Special |
+| Break-Action (Generic) | 4 | 20/40/80 | 2 | 3 | 3 | 9-Again Rule |
+| KAC Masterkey | 4 | 5/15/30 | 3 + 1 | 3 | 1 | 9-Again Rule |
+| Lever-Action (Generic) | 4 | 20/40/80 | 2 + 1 | 3 | 3 | 9-Again Rule |
+| Pump-Action (Generic) | 4 | 20/40/80 | 8 + 1 | 3 | 3 | 9-Again Rule |
+| Winchester Model 1897 | 4 | 20/40/80 | 6 + 1 | 3 | 3 | 9-Again Rule |
 Damage indicates the number of bonus dice added to your dice pool for using the weapon. Firearms deliver lethal damage against ordinary people. The type of damage may vary against supernatural enemies such as vampires, which suffer only bashing damage from conventional firearms.
 
 Ranges represent short/medium/long ranges in yards. Attacks at medium and long range suffer a -2 and -4 penalty, respectively.
@@ -251,28 +251,28 @@ Clip is the number of shells a gun can hold -- a "+1" indicates a bullet can be 
 Strength is the minimum Strength needed to use a weapon effectively. A wielder with a lower Strength suffers a -1 penalty on attack rolls.
 
 
-Gauge	Damage	Ranges	Clip	Strength	Special
-.410	2	-10/-20/-30	+2	-1	9-Again Rule
-28	2	-10/-20/-30	+2	-1	9-Again Rule
-20	3	-5/-10/-15	+1	-1	9-Again Rule
-16	4	Same	Same	Same	-
-10	5	+5/+10/+15	-1	+1	-
+| Gauge | Damage | Ranges | Clip | Strength | Special |
+| .410 | 2 | -10/-20/-30 | +2 | -1 | 9-Again Rule |
+| 28 | 2 | -10/-20/-30 | +2 | -1 | 9-Again Rule |
+| 20 | 3 | -5/-10/-15 | +1 | -1 | 9-Again Rule |
+| 16 | 4 | Same | Same | Same | - |
+| 10 | 5 | +5/+10/+15 | -1 | +1	- |
 A break-action shotgun's clip does not change with different gauges.
 
 
 
 h2. Submachine Guns
 
-Type	Damage	Ranges	Clip	Strength	Size	Special
-.45 ACP (Generic)	3	30/60/120	30 + 1	2(2/3/4)	2	-
-9mm Luger (Generic)	2	30/60/120	32 + 1	2(2/3/4)	2	-
-American 180	1	20/40/80	275 + 1	1(2/2/2)	3	-
-FN P90	2	40/80/160	50 + 1	2(2/3/3)	2	-
-H&K MP5	2	40/80/160	30 + 1	2(2/3/3)	2	Has autofire
-H&K MP7	2	40/80/160	20 + 1	2(2/3/3)	2	Has autofire
-Ingram Mac-10 (9mm)	2	25/50/100	30 + 1	2	2	-
-RSA Bizon-2	2	30/60/120	64 + 1	2(2/3/3)	2	-
-Thompson M1928	3	25/50/100	30 + 1	2(2/3/3)	-
+| Type | Damage | Ranges | Clip | Strength | Size | Special |
+| .45 ACP (Generic) | 3	30/60/120 | 30 + 1 | 2 | (2/3/4) | 2 | - |
+| 9mm Luger (Generic) | 2 | 30/60/120 | 32 + 1 | 2 | (2/3/4) | 2 | - |
+| American 180 | 1 | 20/40/80 | 275 + 1 | 1 | (2/2/2) | 3 | - |
+| FN P90 | 2 | 40/80/160 | 50 + 1 | 2 | (2/3/3) | 2 | - |
+| H&K MP5 | 2 | 40/80/160 | 30 + 1 | 2 | (2/3/3) | 2 | Has autofire |
+| H&K MP7 | 2 | 40/80/160 | 20 + 1 | 2 | (2/3/3) | 2 | Has autofire |
+| Ingram Mac-10 (9mm) | 2 | 25/50/100 | 30 + 1 | 2 | 2 | - |
+| RSA Bizon-2 | 2 | 30/60/120 | 64 + 1 | 2 | (2/3/3) | 2 | - |
+| Thompson M1928 | 3 | 25/50/100 | 30 + 1 | 2 | (2/3/3) | - |
 Damage indicates the number of bonus dice added to your dice pool for using the weapon. Firearms deliver lethal damage against ordinary people. The type of damage may vary against supernatural enemies such as vampires, which suffer only bashing damage from conventional firearms.
 
 Ranges represent short/medium/long ranges in yards. Attacks at medium and long range suffer a -2 and -4 penalty, respectively.
