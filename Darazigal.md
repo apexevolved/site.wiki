@@ -15,6 +15,7 @@
 * [The Red School](./The Red School)
 * [The Alliance Knighthood](./The Alliance Knighthood)
 * [Magics Shadow](./Magics Shadow)
+* [The Trade Authority](./The Trade Authority)
 
 ### Waters
 
