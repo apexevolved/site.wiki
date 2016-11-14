@@ -24,7 +24,6 @@
 * [Flag of Blades](./Flag of Blades)
 * [Demarahn Alliance Fleet ](./Demarahn Alliance Fleet)
 * [Red Star Flag](./Red Star Flag)
-* [The Crimson Flag](./The Crimson Flag)
 * [The Black Flag](./The Black Flag)
 * [The Flag of Kuurieg](./The Flag of Kuurieg)
 * [Demerahn Alliance](./Demerahn Alliance)
