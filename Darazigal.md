@@ -11,19 +11,6 @@
 ## Important Political Factions
 
 * [Maz'Herah'Yti](./Maz'Herah'Yti)
-* # Major Settlements 
-
-* [Aurza](./Aurza) 
-* [Arcza & Degaal](./Arcza & Degaal) _Capital Settlement_
-* [Dilada](./Dikada)
-* [Dougal](./Dougal)
-* [Thezar](./Thezar)  
-* [Zazritaar](./Zazritaar)
-* [Zrinn](./Zrinn)
-
-## Important Political Factions
-
-* [Maz'Herah'Yti](./Maz'Herah'Yti)
 * [Demerahn Alliance](./Demerahn Alliance)
 * [The Red School](./The Red School)
 * [The Alliance Knighthood](./The Alliance Knighthood)
