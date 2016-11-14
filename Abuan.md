@@ -6,7 +6,7 @@
 * [Ahnaucala](./Ahnaucala)
 * [Aunaar](./Aunaar)
 * [Buani](./Buani)
-* [Ghkaar](./Ghkaar)P
+* [Ghkaar](./Ghkaar)
 * [Phatar](./Phatar) Capital Settlement* 
 * [Uravi](./Uravi)
 * [Rede](./Rede)
