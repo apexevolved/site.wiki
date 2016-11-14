@@ -1,7 +1,7 @@
  
 
 
-# Major Settlements* 
+# Major Settlements 
 
 * [Ahnaucala](./Ahnaucala)
 * [Aunaar](./Aunaar)
