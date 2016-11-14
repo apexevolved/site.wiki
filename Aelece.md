@@ -14,6 +14,8 @@
 * [Consortium of Mothers](./Consortium of Mothers)
 * [Demerahn Alliance](./Demerahn Alliance)
 * [The Trade Authority](./The Trade Authority)
+* [Rede Priesthood](./Rede Priesthood)
+* [The Nauctice](./The Nauctice)
 
 ### Waters
 
