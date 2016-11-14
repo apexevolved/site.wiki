@@ -3,7 +3,7 @@
 
 * [Demarah](./Demarah)
 
-* [The Reade](./The Reade)
+* [The Rede](./The Rede)
 
 * [Araksool](./Araksool)
 
