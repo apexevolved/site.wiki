@@ -13,7 +13,7 @@
 
 * [Nauctice](./Nauctice)
 
-* [Seeraq](./Seeraq)
+* [Zhe'raq](./Zhe'raq)
 
 * [Church of Aemon](./Church of Aemon)
 
