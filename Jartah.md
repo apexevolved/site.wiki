@@ -26,5 +26,6 @@
 * [The Black Flag](./The Black Flag)
 * [The Flag of Kuurieg](./The Flag of Kuurieg)
 * [Demerahn Alliance](./Demerahn Alliance)
+* [The Coming Doom](./The Coming Doom)
 
 
