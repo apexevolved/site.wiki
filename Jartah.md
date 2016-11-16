@@ -1,8 +1,8 @@
 # Major Settlements 
 
 * [Danton](./Danton) 
-* [Fabelle](./Fabelle) _Capital Settlement_
-* [Jahn](.Jahn)
+* [Fabelle](./Fabelle) 
+* [Jahn](.Jahn) _Capital Settlement_
 * [Matross](./Matross)
 * [Traders Cove](./Traders Cove)  
 
