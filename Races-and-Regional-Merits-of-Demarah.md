@@ -9,3 +9,5 @@
 * [Zhal](./Zhal)
 
 * [Vedea](./Vedea)
+
+* [Garathan](./Garathan)
