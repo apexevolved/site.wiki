@@ -1,6 +1,6 @@
 ## Description
 
-The temple itself is a portal of sorts into the demi plane of Nesadah. The temple is named not only for the powers it grants, but for the fate of those who wield its power; a fate most can never escape. One who enters the temples central chamber becomes the Vessel of Ne'Sad. To become the vessel gain this power, one must complete an ancient ritual that binds a piece of the dark god Ne Sad and its powers to the bearer. These powers are fueled by the blood and life force they have to consume. 
+The temple itself is a portal of sorts into the demi plane of Nesadah. The temple is named not only for the powers it grants, but for the fate of those who wield its power; a fate most can never escape. One who enters the temples central chamber can become the Vessel of Ne'Sad. To become the vessel and gain this power, one must complete an ancient ritual that binds a piece of the dark god Ne Sad and its powers to the bearer. These powers are fueled by the blood and life force they have to consume. 
 
 ## Location
 
@@ -18,8 +18,8 @@ The temple can be summoned to any world with potential hosts. This is done(accor
 **Other abilities**
 
 * The transformed being no longer requires any of the life requirement she's had in life. For example a human would needs no water, food, air or rest.
-* Ne Sad are the source of vampirism in the multiverse. A such they can spend a point of their Blood to turn a near dead victim(or someone they drained for this purpose) into a vampire.
-*  The Ne Sad are like the hive parents of vampires(or Vak as they are known on Zeriquia and some other places.)and as such they can see through they eyes of any vampire created from his line. She can also detect if her kin are in a frenzied state.
+* Ne Sad are progenitor vampires and like other progenitor types they can spend a point of their Blood to turn a near dead victim(or someone they drained for this purpose) into a vampire. This Vampire/Vak becomes the first of a new bloodline with powers that are chosen by the storyteller to reflect the character of the character the player is playing. Weather or not the storyteller takes player input when a player is involved is up the storyteller. 
+*  The Ne Sad are like the hive parents of vampires(or Vak as they are known on Zeriquia and some other places.)and as such they can see through they eyes of any vampire/Vak created from his line. She can also detect if her kin are in a frenzied state.
 * Ne Sad gain fangs and a bite attack with a weapon value of 2 and the other qualities of vampire fangs .
 
 ## Drawbacks
