@@ -21,7 +21,6 @@
 * [The Great Sea](./The Great Sea)
 * [The Long Path](./The Long Path)
 * [Seraquias Sorrow](./Seraquias Sorrow)
-* [The Oceans](./The Oceans)
 * [The Purged Lands](./The Purged Lands)
 * [The Span](./The Span)
 * [Xitia](./Xitia)
