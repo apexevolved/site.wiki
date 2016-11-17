@@ -11,11 +11,10 @@
 
 ## Important Political Factions
 
-* [The Blades of Asali](./The Blades of Asali)
+* [Shytuu](./Shytuu)
 * [The Mindtrust](./The Mindtrust)
 * [The Nauctice](./The Nauctice)
 * [The Lume](./The Lume)
-* [The legion of Samoht](./The legion of Samoht)
 
 ### Waters
 
