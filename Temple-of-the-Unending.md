@@ -1,30 +1,31 @@
 ## Description
 
-The temple itself is a portal of sorts into the demi plane of Nesadah. The temple is named not only for the powers it grants, but for the fate of those who wield its power; a fate most can never escape. To gain its power, one must complete an ancient ritual that binds a piece of the dark god Ne Sad and its powers to the bearer. These powers are fueled by the blood and lifeforce in which they have consumed. 
+The temple itself is a portal of sorts into the demi plane of Nesadah. The temple is named not only for the powers it grants, but for the fate of those who wield its power; a fate most can never escape. One who enters the temples central chamber becomes the Vessel of Ne'Sad. To become the vessel gain this power, one must complete an ancient ritual that binds a piece of the dark god Ne Sad and its powers to the bearer. These powers are fueled by the blood and life force they have to consume. 
 
 ## Location
 
-The temple can be summoned to any world with potential hosts. This is done(according to legend) by using  the blood of 100 beings to write the words "Nesadah Become" with it in one connected image. It must contain the blood of all 100 sentient beings. If done correctly the temple itself forms around the summoner and transforms them. The temple stays in this location and can be reactivated through the sacrifice of A sentient being's blood to the Altar that forms its center. The temple is currently located on the planet Zeriquia in the countrey of Kilva Druc. 
+The temple can be summoned to any world with potential hosts. This is done(according to legend) by using  the blood of 100 beings to write the words "Nesadah Become" with it in one connected image. It must contain the blood of all 100 sentient beings. If done correctly the temple itself forms around the summoner and transforms them. The temple stays in this location and can be reactivated through the sacrifice of A sentient being's blood to the Altar that forms its center. The temple is currently located on the planet Zeriquia in the country of Kilva or Druc. 
 
 ## Abilities granted
 
 **Powers**
-* Regeneration ••••• With the hitch Fire overcomes your power.
-* Specimen •••••
+* Regeneration ••••• With the hitch Damage by Fire cannot be regenerated.
+* Super Attributes All •••••
 * Blood Control •••••
 * Immortality ••••• Tied to the same Curse as Regeneration
+* Source of the Beast: Can use any vampire power than his childe have access to.
 
 **Other abilities**
-* The transformed being can spend a point of Willpower to to increase his physical stats equal to her G,M,S for the scene.
+
 * The transformed being no longer requires any of the life requirement she's had in life. For example a human would needs no water, food, air or rest.
-* Ne Sad are the source of vampirism in the multiverse. A such they can permanently spend a point of their Source to turn a near dead victim(or someone they drained for this purpose) into a vampire.
-*  The Ne Sad are like the hive parents of vampires(or Vak as they are known on zeriquia and some other places.)and as such they can see through they eyes of any vampire created from his line. She can also detect if her kin are in a frenzied state.
-* Ne Sad gain fangs and a bite attack with a weapon value of 2.
+* Ne Sad are the source of vampirism in the multiverse. A such they can spend a point of their Blood to turn a near dead victim(or someone they drained for this purpose) into a vampire.
+*  The Ne Sad are like the hive parents of vampires(or Vak as they are known on Zeriquia and some other places.)and as such they can see through they eyes of any vampire created from his line. She can also detect if her kin are in a frenzied state.
+* Ne Sad gain fangs and a bite attack with a weapon value of 2 and the other qualities of vampire fangs .
 
 ## Drawbacks
 
-When a being are transformed this way the change on many levels. The are from that point forward considered Undead and become a Desmos, Source from that point forward. They take on a form that most would call monstrous. Their skin become tight and drawn and their skin appears to that of an anemic person/being. They also always take aggravated damage from fire and heat based weapons. This gives them an innate fear of fire and because of this they must also make a Resolve + Composure roll against fear at the sight of fire(a point of willpower my be spent to auto succeed on this role.)
+When a being are transformed this way the change on many levels. The are from that point forward considered Undead and become a Desmos, Source from that point forward. They take aggravated damage from fire and Starlight. These sources of are the only sources of damage that are not reduced to nonlethal damage and that overcome the hosts regeneration. Damage received this way can only be healed by spending 2 points of blood per point of damage This gives them an innate fear of fire and starlight. Because of this they must also make a Resolve + Composure roll against fear at the sight of fire(a point of willpower my be spent to auto succeed on this role.)
 
-The new beings power is now based on the blood and liveforce of those they have eaten. The beings G,M,S becomes one + the number of powerful or beings they have completely consumed. Their Blood Pool or BP replaces there GP,MP or PP the had and if they didn't it becomes there pool. This can only be regenerated by consuming one pint of blood ber pp they wish to restore. This must be blood from a living being. Though these things seem bad they are not the worst part of becoming (Ne Sad)the beast.
+The new beings power is now based on the blood and live force of those they have eaten. The beings G,M,S becomes one + the number of powerful or beings they have completely consumed. Their Blood Pool or BP replaces there GP,MP or PP the had and if they didn't it becomes there pool. This can only be regenerated by consuming one pint of blood per pp they wish to restore. This must be blood from a living being. Though these things seem bad they are not the worst part of becoming (Ne Sad)the beast.
 
-Being Ne Sad means that you only have primal emotions. They can only experience pleasure when eating, dominating others or "making love". Because of this the must make a role against the Depression derangement whenever they have not experienced pleasure in a 48 hour period. A Ne Sads hunger is always present and have to fight to not treat every on ally and a potential dinner.
+Being Ne Sad means that you only have primal emotions. They can only experience pleasure when eating, dominating others or "making love". Because of this the must make a role against the Depression derangement whenever they have not experienced pleasure in a 48 hour period. A Ne Sads hunger is always present and have to fight to not treat everyone as a potential dinner. If they have fewer than BP in their pool they must succeed on a Resolve + Composure roll to resist the urge to make a meal of the nearest feasible target.  
