@@ -16,7 +16,7 @@
 * [Rede Priesthood](./Rede Priesthood)
 * [The Gypsy Court](./The Gypsy Court)
 * [Roagar, The Army For Hire](./Roagar, The Army For Hire)
-* [Demerahn Alliance Army](./Demerahn Alliance Army)
+* [Demerahn Alliance](./Demerahn Alliance)
 
 ### Waters
 
