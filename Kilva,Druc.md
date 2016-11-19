@@ -2,7 +2,7 @@
 
 * [Kilika](./Kilika) 
 * [Ku'Dric](./Ku'Dric) 
-* [Temple of Unending](.Temple of Unending)
+* [Temple of the Unending](./Temple of the Unending)
 * [Tenninna](./Tenninna)
 * [The Dark Bazaar](./The Dark Bazaar)  
 * [Verova](./Verova) _Capital Settlement_
