@@ -1,11 +1,9 @@
 # Major Settlements 
 
-* [Danton](./Danton) 
-* [Fabelle](./Fabelle) 
-* [Jahn](.Jahn) _Capital Settlement_
-* [Matross](./Matross)
-* [Traders Cove](./Traders Cove)  
-
+* [Matrons Hand](./Matrons Hand) 
+* [Reu Outpost](./Reu Outpost)
+* [Camp Orr](./Camp Orr)  
+ 
 ## Important Political Factions
 
 * [The Gypsy Court](./The Gypsy Court)
