@@ -2,10 +2,13 @@
 
 * [Matrons Hand](./Matrons Hand) 
 * [Reu Outpost](./Reu Outpost)
-* [Camp Orr](./Camp Orr)  
+* [Camp Orr](./Camp Orr)
+* [Elga'San](./Elga'San)
+* [Oho'San](./Oho'San)  
  
 ## Important Political Factions
 
+* [The Halgan](./The Halgan)
 * [The Gypsy Court](./The Gypsy Court)
 * [Demerahn Alliance](./Demerahn Alliance)
 * [The Red School](./The Red School)
