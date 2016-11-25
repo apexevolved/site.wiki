@@ -15,6 +15,8 @@
 * [The Mindtrust](./The Mindtrust)
 * [The Nauctice](./The Nauctice)
 * [The Lume](./The Lume)
+* [Army of the God King](./Army of the God King)
+
 
 ### Waters
 
