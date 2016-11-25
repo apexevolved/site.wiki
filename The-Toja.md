@@ -16,10 +16,12 @@
 
 * [The Serk Zga](./The Serk Zga)
 * [The Gypsy Court](./The Gypsy Court)
+* [The Graceful](./The Graceful)
 * [The Ziuka](./The Ziuka)
 * [The Red School](./The Red School)
 * [Magics Shadow](./Magics Shadow)
 * [The Samoht Legion](./The Samoht Legion)
+* [Selunes Hunters](./Selunes Hunters)
 * [Rede Priesthood](./Rede Priesthood)
 * [The Garothan Unity](./The Garothan Unity)
 * [Da'Ak'Du Crusaders](./Da'Ak'Du Crusaders)
