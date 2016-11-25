@@ -11,6 +11,7 @@
 * [The Cast Councils](./The Cast Councils)
 * [The Red School](./The Red School)
 * [The Broken Cog](./The Broken Cog)
+* [Da'Ak'Du Crusaders](./Da'Ak'Du Crusaders)
 
 ### Waters
 
