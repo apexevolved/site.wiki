@@ -14,6 +14,7 @@
  
 ## Important Political Factions
 
+* [Disciples of Vasuun](./Disciples of Vasuun)
 * [The Serk Zga](./The Serk Zga)
 * [The Gypsy Court](./The Gypsy Court)
 * [The Graceful](./The Graceful)
