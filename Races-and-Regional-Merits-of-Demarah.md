@@ -10,4 +10,4 @@
 
 * [Vedea](./Vedea)
 
-* [Garathan](./Garathan)
+* [Garothan](./Garothan)
