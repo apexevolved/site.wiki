@@ -16,7 +16,7 @@ Garothan have stronger muscles and tendons as well as a hardier tolerance for en
 
 ###Shunned People 
 
-Garothan are treated with much prejudice by those of Zyl decent and because of this they get a -3 penalty on social roles anyone other than O'Reune or other people of Zho decent and also cannot receive the 8,9,or 10 again qualities during these interactions. | 
+Garothan are treated with much prejudice by those of Zyl decent and because of this they get a -3 penalty on social roles anyone other than O'Reune or other people of Zho decent and also cannot receive the 8,9,or 10 again qualities during these interactions.  
 
 * [Demerahn Gorathan](./Demerahn Gorathan)
 * [Ajiran Gorathan](./Ajiran Gorathan)
