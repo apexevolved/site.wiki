@@ -6,7 +6,7 @@ Garothan, or Zhae as they call themselves in Demarah or Gralli in Ajira, are gia
 
 ### Giant  
 
-Garothan are huge people and are treated as having the Giant merit and gain all the benifits of have it. |
+Garothan are huge people and are treated as having the Giant merit and gain all the benefits of have it. 
   
 ###Strong Body  
 
