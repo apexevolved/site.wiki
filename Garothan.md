@@ -4,13 +4,19 @@ Garothan, or Zhae as they call themselves in Demarah or Gralli in Ajira, are gia
 
 ## Racial Benefits and Drawbacks
 
-### Giant:  Garothan are huge people and are treated as having the Giant merit and gain all the benifits of have it. |
+### Giant  
+
+Garothan are huge people and are treated as having the Giant merit and gain all the benifits of have it. |
   
-###Strong Body:  Garothan have stronger muscles and tendons as well as a hardier tolerance for environmental conditions. Because of the gain the 9 again quality on strength based checks and reduce all strength requirements by one. They are also treated as have environmental tolerance hot and cold. |
+###Strong Body  
+
+Garothan have stronger muscles and tendons as well as a hardier tolerance for environmental conditions. Because of the gain the 9 again quality on strength based checks and reduce all strength requirements by one. They are also treated as have environmental tolerance hot and cold. |
 
 ## Drawbacks 
 
-###Shunned People: Garothan are treated with much prejudice by those of Zyl decent and because of this they get a -3 penalty on social roles anyone other than O'Reune or other people of Zho decent and also cannot receive the 8,9,or 10 again qualities during these interactions. | 
+###Shunned People 
+
+Garothan are treated with much prejudice by those of Zyl decent and because of this they get a -3 penalty on social roles anyone other than O'Reune or other people of Zho decent and also cannot receive the 8,9,or 10 again qualities during these interactions. | 
 
 * [Demerahn Gorathan](./Demerahn Gorathan)
 * [Ajiran Gorathan](./Ajiran Gorathan)
