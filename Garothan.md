@@ -10,7 +10,7 @@ Garothan are huge people and are treated as having the Giant merit and gain all 
   
 ###Strong Body  
 
-Garothan have stronger muscles and tendons as well as a hardier tolerance for environmental conditions. Because of the gain the 9 again quality on strength based checks and reduce all strength requirements by one. They are also treated as have environmental tolerance hot and cold. |
+Garothan have stronger muscles and tendons as well as a hardier tolerance for environmental conditions. Because of the gain the 9 again quality on strength based checks and reduce all strength requirements by one. They are also treated as have environmental tolerance hot and cold. 
 
 ## Drawbacks 
 
