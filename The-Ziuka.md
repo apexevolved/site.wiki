@@ -1,10 +1,10 @@
 
 ## General appearance 
 
-* Eye Color: Bright Blue
+* Eye Color: Bright Blue or Bright Green
 * Hair Color: Dark brown
-* Hair Type: Soft, Strait or Wavy
-* Skin Color: Light Tan to Pale
+* Hair Type: Soft, Strait 
+* Skin Color: White to Pale
 
 Male: ![](https://cl.ly/0Q3a0k3r3W46/blackbolt_barbarian_by_erikvonlehmann-d4jal5g.jpg)   
 
