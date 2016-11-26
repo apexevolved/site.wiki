@@ -2,9 +2,9 @@
 
 ## General appearance 
 
-* Eye Color: Bright Blue
+* Eye Color: Dark Brown
 * Hair Color: Dark brown
-* Hair Type: Soft, Strait or Wavy
+* Hair Type: Soft, Strait 
 * Skin Color: Olive
 
 Male: ![](https://cl.ly/2I3Z3j3a0Q1T/blind_gladiator_by_tomasoleksak-daoozu3.png)  
