@@ -10,6 +10,4 @@ h2. Racial Benefits and Drawbacks
 
 "Demerahn Gorathan":./Demerahn_Gorathan
 
-"Alternate Form":./Alternate_Form
-
 "Ajiran Gorathan":./Ajiran_Gorathan)
