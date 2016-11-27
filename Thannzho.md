@@ -30,4 +30,4 @@ Though Thanzho are travelers and can be found in many places their highest conce
 
 Male: ![](https://cl.ly/1A2L3135152j/the_eagles_by_lucife56-d5jz8ur.jpg)
 
-Female: https://cl.ly/0J3Y2L1H211k/comission39_by_sayara_s-d7606nu.jpg
+Female: ![](https://cl.ly/0J3Y2L1H211k/comission39_by_sayara_s-d7606nu.jpg) 
