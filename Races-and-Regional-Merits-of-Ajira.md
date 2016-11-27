@@ -4,11 +4,13 @@
 
 * [Ouari](./Ouari)
 
+* [Rohari](./Rohari)
+
+* [Roui](./Roui)
+
 * [Ahkraam](./Ahkraam)
 
 * [O'Reune](./O'Reune)
-
-* [Zhal](./Zhal)
 
 * [Vedea](./Vedea)
 
