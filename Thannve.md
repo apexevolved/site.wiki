@@ -13,7 +13,7 @@ In the modern day this ethnic group is mostly isolated to the southern shores of
 ## General appearance 
 
 * Eye Color: Dark Brown, Light Brown, Green or Gold
-* Hair Color: Bark Brown, Light Brown
+* Hair Color: Dark Brown, Light Brown
 * Hair Type: Soft, Strait or Wavy 
 * Skin Color: Tan
 
