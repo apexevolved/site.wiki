@@ -12,7 +12,6 @@
 * [Halnas](./Halnas)
 * [Jartah](./Jartah)
 * [Jhanass](./Jhanass)
-* [Jartah](./Jartah)
 * [Kilva,Druc](./Kilva,Druc)
 * [Naruula](./Naruula)
 * [Salab](./Salab)
