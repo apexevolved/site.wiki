@@ -23,7 +23,7 @@ Though Thanzho are travelers and can be found in many places their highest conce
 
 ## General appearance 
 
-* Eye Color: Dark Brown
+* Eye Color: Dark Brown, Green or Blue
 * Hair Color: Dark Brown or Black
 * Hair Type: Soft, Strait or Wavy 
 * Skin Color: White or Pale
