@@ -18,7 +18,7 @@ The Word Thann is the term is the term for a light skinned person of mixed Aemon
 
 * [Rohari](./Rohari)
 
-* [Rohve](./Rohve)
+* [Rogrove'](./Rogrove')
 
 * [Grazhe](./Grazhe)
 
