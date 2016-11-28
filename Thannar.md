@@ -20,4 +20,4 @@ Though Thanzho are travelers and can be found in many places their highest conce
 
 Male: ![](https://cl.ly/0j0A052t1L1j/gouka_by_omupied-d5ol9gw.jpg)
 
-Female: ![](https://cl.ly/0j0A052t1L1j/gouka_by_omupied-d5ol9gw.jpg) 
+Female: ![](https://cl.ly/3g1k012b0S0z/Amilla%20Roway.jpg) 
