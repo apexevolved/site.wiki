@@ -18,6 +18,10 @@ Though Thanzho are travelers and can be found in many places their highest conce
 * Hair Type: Soft, Strait or Wavy 
 * Skin Color: White or Pale
 
-Male: ![](https://cl.ly/1R1O0P2i0H0Q/Telmin%20Umble.jpg)
+Male/Dougan: ![](https://cl.ly/0G172I0c361L/dante_by_omupied-d4q4ksg.jpg)
 
-Female: ![](https://cl.ly/403H1E2c2h22/snow_woman_by_andreaccastaneda-d8zkh34.jpg) 
+Transgender/Eigan: ![](https://cl.ly/1R1O0P2i0H0Q/Telmin%20Umble.jpg) 
+
+Female/Gargan: ![](https://cl.ly/1S0z0u0K0q11/manon_blackbeak_by_merwild-dakw3ij.png)
+
+Hermaphrodite/Rogda: ![](https://cl.ly/0U0H3x1P0w1d/wing_leader_by_merwild-dapc24f.png) 
