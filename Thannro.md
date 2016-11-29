@@ -1,13 +1,13 @@
-Thannar are spawned from the mixing of Ouari blood and Demarahn blood. The Genes for red and orange hair are the strongest and always show prevalence in offspring of mixed blood. Culturally they tend to be caught in the endless war in for the westlands in Ajira though this isn't always so as some have sought out to conquer the world sexually or have been sold to slave traders.   
+Thaanar are Rohdai with deluded blood if only for one generation. Like their more demonic for-bearers they have tendencies towards sexual deviancy and domineering behavior. Also like their ancestors they have for distinctively recognized genders. They are Male/Dougan, Transgender/Eigan, Female/Gargan and Hermaphrodite/Rogda.         
 
 ## Home Regions
 
-Though Thanzho are travelers and can be found in many places their highest concentration is on the Rede wheel trail as the gypsy lifestyle holds much allure to them.
+Thannro are the beating heart of Rod'alah and not only largely consider it their home land but make up most of its population.
 
-* [Angels Port](./Angels Port)
+* [Rod'alah](./Rod'alah)
 * [Fawrd](./Fawrd)
 * [Monaou](./Monaou)
-* [Rod'alah](./Rod'alah)
+* [Thade'](./Thade')
 * [The Devils Bazaar](./The Devils Bazaar)
 * [The train Authority Nation](./The train Authority Nation)
 
