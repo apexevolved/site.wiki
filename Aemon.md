@@ -6,7 +6,7 @@ Garothan, or Zhae as they call themselves in Demarah or Gralli in Ajira, are gia
 
 ### Perfect Humanoid Form  
 
-Aemon have a nearly perfect human form. Because of this they receive the _Specimen_ Endowment at character creation. They are considered Gamma and receive one point of gamma if they do not already have one. The Endowment is not lost if a template is gained.
+Aemon have a nearly perfect human form. Because of this they receive the _Specimen_ Endowment at character creation. They are considered Gamma and receive one point of gamma if they do not already have one. The Endowment is not lost if a template is gained. They also receive a 1 dot bonus to Appearance making their base 2 rather than 1. 
   
 ###  Imposing Presence  
 
