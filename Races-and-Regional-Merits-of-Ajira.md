@@ -16,5 +16,5 @@
 
 * [Vedea](./Vedea)
 
-* [Zhove](./Zhove)
+
 
