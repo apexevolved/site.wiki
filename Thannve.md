@@ -15,7 +15,7 @@ In the modern day this ethnic group is mostly isolated to the southern shores of
 * Eye Color: Dark Brown, Light Brown, Green or Gold
 * Hair Color: Dark Brown, Light Brown
 * Hair Type: Soft, Strait or Wavy 
-* Skin Color: Tan
+* Skin Color:  Pale to Tan or Olive
 
 Male: ![](https://cl.ly/2f0M3n3v040z/066b0375403b9a3edd6f0dd0819074c8-d5l4b21.jpg)
 
