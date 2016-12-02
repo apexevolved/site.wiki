@@ -4,6 +4,8 @@
 
 * [Ouari](./Ouari)
 
+* [Rogrove'](./Rogrove')
+
 * [Rohari](./Rohari)
 
 * [Roui](./Roui)
@@ -13,4 +15,6 @@
 * [O'Reune](./O'Reune)
 
 * [Vedea](./Vedea)
+
+* [Zhove](./Zhove)
 
