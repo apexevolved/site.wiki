@@ -11,7 +11,7 @@ The Zhove people treat the Zalara desert as their ancestral homeland and ted to 
 
 ## General appearance 
 
-* Eye Color: Grey or Dark Brown
+* Eye Color: Grey, Brown or Dark Brown
 * Hair Color: Dark Brown or Black
 * Hair Type: Soft, Strait or Wavy 
 * Skin Color: olive or tanned 
