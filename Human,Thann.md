@@ -16,7 +16,7 @@ The Word Thann is the term is the term for a light skinned person of mixed Aemon
 
 * [Thannro](./Thannro)
 
-* [Grazhe](./Grazhe)
+* [Zhove](./Zhove)
 
 ## Racial Benefits and Drawbacks
 
