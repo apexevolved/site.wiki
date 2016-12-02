@@ -26,3 +26,14 @@ The Birthplace of the Aemon is Zylaga though where Zylagas borders lye have chan
 * [Jartah](./Jartah)
 * [Old Zylaga War Zone](./Old Zylaga War Zone)
 * [Zylaga](./Zylaga)
+
+## General appearance 
+
+* Eye Color: Blue or gold
+* Hair Color: Blonde
+* Hair Type: Soft, Strait or Wavy 
+* Skin Color: White or Pale
+
+Male: ![](https://cl.ly/0W2n3H1N3a1a/wulfgar__son_of_beornegar_by_svanha-d9m85r1.png)
+
+Female: ![](https://cl.ly/0W2n3H1N3a1a/wulfgar__son_of_beornegar_by_svanha-d9m85r1.png) 
