@@ -19,4 +19,4 @@ In the modern day this ethnic group is mostly isolated to the southern shores of
 
 Male: ![](https://cl.ly/2f0M3n3v040z/066b0375403b9a3edd6f0dd0819074c8-d5l4b21.jpg)
 
-Female: ![](https://cl.ly/0V191y0X0A1E/farah_from_prince_of_persia_by_blackby.png)
+Female: ![](https://cl.ly/2w0h00403Y2T/bellydancer_in_red_by_bellsandy.jpg)
