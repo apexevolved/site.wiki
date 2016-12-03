@@ -30,7 +30,7 @@ The Birthplace of the Aemon is Zylaga though where Zylagas borders lye have chan
 ## General appearance 
 
 * Eye Color: Blue or gold
-* Hair Color: Blonde
+* Hair Color: Blonde or White
 * Hair Type: Soft, Strait or Wavy 
 * Skin Color: White or Pale
 
