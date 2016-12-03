@@ -17,4 +17,4 @@ Upon permanently sacrificing a dot of Willpower the marked being gains the follo
 
 ## Drawbacks
 
-The bearer must sacrifice a dot of Willpower every time they activate the mark, which also causes the mark to become larger. When the bearer's Willpower reaches 0, the Mark covers the bearer's body; at this point, their mind is destroyed and they become the Avatar of Gryvvr. The only way to remove the mark is to remove the affected flesh from the bearer. The mark will also spread by contact with the blood of the bearer. More than one person can be a bearer of the Mark of Gryvvr.
+The bearer must sacrifice a dot of Willpower every time they activate the mark, which also causes the mark to become larger. In the event the bearer's Willpower or Morality become 0, the Mark covers the bearer's body; at this point, their mind is destroyed and they become the Avatar of Gryvvr. The only way to remove the mark is to remove the affected flesh from the bearer. The mark will also spread by contact with the blood of the bearer. More than one person can be a bearer of the Mark of Gryvvr.
