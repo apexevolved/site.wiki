@@ -23,7 +23,7 @@ The Thannzyl home region like the true Aemon is Zylaga but are found all over wh
 ## General appearance 
 
 * Eye Color: Blue or gold
-* Hair Color: Blonde or white
+* Hair Color: Blonde or Dirty Blonde
 * Hair Type: Soft, Strait or Wavy 
 * Skin Color: White, Pale or Tan
 
