@@ -1,6 +1,6 @@
 ## Description
 
-The Mark is a black liquid contained in a vial. When touched, it permeates the skin of the victim and finds its new home. The moment the recipient touches her mouth, eyes or gets an open wound it metastasizes itself to its new hosts cells on a multidimensional level. The Marked is a Desmos from the time they are marked. This state reverts only after the mark has been flayed from the Marked ones' flesh.
+The Mark is a black liquid contained in a vial. When touched, it permeates the skin of the victim and transforms the bearer on a multidimensional level where the mark resides. The bearer is a Desmos from this time forward. This state reverts only after the mark has been flayed from the bearer's flesh.
 
 ## Location 
 
