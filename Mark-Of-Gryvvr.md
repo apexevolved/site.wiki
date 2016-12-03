@@ -10,9 +10,9 @@ The mark is on the unconscious undecaying body of its last bearer. She is in a c
 
 Upon permanently sacrificing a dot of Willpower the marked being gains the following benefits for a scene:
 * Physical Invulnerability ••••• with the hitch that the user can be harmed by someone they trust.
-* Specimen at a value of ••••• with same hitch as for Physical Invulnerability.
+* Specimen with same hitch as for Physical Invulnerability.
 * +5 to all Persuasion, Intimidation and Subterfuge rolls
-* Touch of the Ages: Whatever the bearer touches ages at the rate of 10 years per second, and each round they are in physical contact suffer 1 point of aggravated damage and heals that same value to its user. The bearer cannot wear clothes nor wield weapons and leaves a very obvious trail.
+* Touch of the Ages: Whatever the bearer touches ages at the rate of 10 years per second, and each round the subject is in physical contact suffers 1 point of aggravated damage. This damage heals the marked by the same value (1 Aggravated = 2 Lethal = 4 Bashing). The marked weapons, clothes and anything else they touch are affected thusly.
 
 
 ## Drawbacks
