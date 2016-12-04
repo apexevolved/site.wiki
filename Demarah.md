@@ -1,4 +1,4 @@
-![](https://cl.ly/093i33371Z0j/The%20Zaderah.jpg)
+![](https://cl.ly/402P2U3C1D3s/download/The%20Zaderah.jpg)
 
 * [Races and Regional Merits of Demarah](./Races and Regional Merits of Demarah)
 
