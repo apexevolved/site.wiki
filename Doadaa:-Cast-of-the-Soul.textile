@@ -1,9 +1,9 @@
 Alien Anatomy Cost:  •••
 
-Doadaa have 3 clans just like their Gauraak brothers. Doadaa are separated into Vkorrum(The Entertainers), Aelkur(The Liars) and Rakaa(The Monks). Each clan has it own purposes in society and gain different benefits from their training. At character creation a Doadaa chooses only one of these paths and are forbidden from teaching their secrets to those outside their clans. These clan merits are only available to Doadaa and members of the high cast and only at character creation.
+Doadaa have 3 clans just like their Gauraak brothers. Doadaa are separated into Vkorrum(The Entertainers), Aelkur(The Liars) and Rakaa(The Monks). Each clan has it own purposes in society and gain different benefits from their training. At character creation a Doadaa chooses only one of these paths and are forbidden from teaching their secrets to those outside their clans. These clan merits are only available to Doadaa only at character creation and members of the high cast at their discretion.
 
 | *Merit* | *Cost/Requirements* | *Effect* |
 
-| Vkorrum(The Entertainers) | NA | Gain the 9 again quality on rolls that can be tied to their Presence and can mezmorize those who they entertain with an opposed Presence + preform vs resolve + pwr stat.  |
-| Aelkur(The Liars) | NA | Gain the 9 again quality on manipulation roles and can make manipulation + Persuasion vs resolve + pwr stat to plant false memories or change facts someone remembers. |
-| Rakaa(The Monks) | NA | Gain the 9 again quality on Composure based roles including Willpower and Morality roles. Rakaa are also immune to attempts to read or affect their emotions Magical or otherwise. This also means they are immune to fear effects. |
+| Vkorrum(The Entertainers) | •••• | Gain the 9 again quality on rolls that can be tied to their Presence and can mezmorize those who they entertain with an opposed Presence + preform vs resolve + pwr stat.  |
+| Aelkur(The Liars) | •••• | Gain the 9 again quality on manipulation roles and can make manipulation + Persuasion vs resolve + pwr stat to plant false memories or change facts someone remembers. |
+| Rakaa(The Monks) | •••• | Gain the 9 again quality on Composure based roles including Willpower and Morality roles. Rakaa are also immune to attempts to read or affect their emotions Magical or otherwise. This also means they are immune to fear effects. |
