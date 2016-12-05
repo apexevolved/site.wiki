@@ -1,3 +1,9 @@
-Gauraak pride strength of the body above all other virtues. Weather its extreme stealth skill or just skill with an axe all physical focuses can find a home within this cast. The physical  
+## Alien Anatomy Cost:  •••
+
+Gauraak pride strength of the body above all other virtues. Weather its extreme stealth skill or just skill with an axe all physical focuses can find a home within this cast. The physical prowess's they posses comes from their clan lineage. The three clans are Gathuuk, Tharg and Oogaar. As these clans commonly interbreed they could have any mixture of the clans strengths. They only however receive one free racial bonus merit that is chosen from the list below. Each additional merit taken cost 2 of a players starting merit dots. This means that it takes all seven starting dot to have all three.
 
 | *Merit* | *Cost/Requirements* | *Effect* |
+
+| Gauraakai | •• | Gain the 9 again quality on Strength based roles and strength requirements are reduced by 1 |
+| Thargari | •• | Gain the 9 again quality on Dexterity based roles and increase scent range to 1 mile |
+| Oogaaruum | •• | Gain the 9 again quality on Stamina based roles and ignore damage penalties equal to your Stamina |
