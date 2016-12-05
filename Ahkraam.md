@@ -23,6 +23,8 @@ All ahkraam can sense the slightest smell of the air. Part of natural communicat
 
 The ahkraam tendency towards brutal honesty can rub most other beings the wrong way. Because of this other beings that know of ahkraam ways tend to try to keep their distance from them and avoid conversation with them whenever possible. Members of the church of Aemon ignore the presence of ahkraam as if the don't exsist and only acknowledge them in most cases when they have directly wronged them or threatened them. Because of this they have a racial -4 penalty on social roles when dealing with non ahkraam and automatically fail social roles on members of the Church of Aemon.
 
+## [Ahkraam Specific Merits](./Ahkraam Specific Merits)
+
 ## Home Regions
 
 The Ahkraam can trace their beginnings to the forests of Dordoon. They tell a story of being created by a being called Myconid in order to protect the planet from corruption. 
