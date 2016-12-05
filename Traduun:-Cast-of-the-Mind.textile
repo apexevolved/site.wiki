@@ -1,12 +1,15 @@
 Alien Anatomy Cost:  •••
 
-Traduun are of the belief that the mind is the greatest tool available to you in any situation. It was in attempt to sharpen that mind that set them apart form the old traditions of their kin. They have chosen to do away with clans and the schools they study is how differ from one another rather than physical or social differences. Traduun have a racial +1 bonus to Intelligence and Resolve. They also Gain the 9 again quality on Mental skills they choose to specialize in. On top of this they can choose to gain special bonuses for having attended Higher Education. Ahkraam of this cast may return for further education at any time in there life and purchase more of these merits and don't need to be purchased with starting merit dots.
+Traduun are of the belief that the mind is the greatest tool available to you in any situation. It was in attempt to sharpen that mind that set them apart form the old traditions of their kin. They have chosen to do away with clans and the schools they study is how differ from one another rather than physical or social differences. Traduun have a racial +1 bonus to Intelligence and Resolve. They also Gain the 9 again quality on Mental skills they choose to specialize in. On top of this they can choose to gain special bonuses for having attended Higher Education. Ahkraam of this cast may return for further education at any time in there life and purchase more of these merits and don't need to be purchased with starting merit dots. 
 
 | *Merit* | *Cost/Requirements* | *Effect* |
 
 | Thylaak Teachers Training | •• | Time to gain mental skill dots is reduced to the dot x 8 days. |
-| Thargari | •• | Gain the 9 again quality on Dexterity based roles and increase scent range to 1 mile |
-| Oogaaruum | •• | Gain the 9 again quality on Stamina based roles and ignore damage penalties equal to your Stamina |
-| Oogaaruum | •• | Gain the 9 again quality on Stamina based roles and ignore damage penalties equal to your Stamina |
-| Oogaaruum | •• | Gain the 9 again quality on Stamina based roles and ignore damage penalties equal to your Stamina |
-| Zyhiruum The forbidden School | •••• | Success requirements on roles to invent new tech are deduced by 5 x your Intelligence |
+| Tdyshuuk | (•••) Pre* mathematics specialization | Take your whole turn to replace a combat roll with a mathematics roll. |
+| Thaduuks Eye | ••• | Learn to use all of you seances when uncovering information and gain the 8 again quality on investigation rolls in non snowy or sandy climates. |
+| Oondrorum | •••• | Gain the benefits of the surgery merit and gain the 8 again quality on surgery related medicine roles. |
+| Wy'Kia | •••• | Gain the benefits of the Ritualist merit and learn one free one dot ritual. |
+| Hulakra | ••• | Gain the 9 again quality on social rolls in political situation. |
+| Zyhiruum The forbidden School | •••• | Success requirements on rolls to invent new technology are deduced by 5 x your Intelligence |
+
+Other beings can learn these merits but only through instruction by a Traduun. That being said it is considered an unforgivable act and if found out will be hunted down and killed.
