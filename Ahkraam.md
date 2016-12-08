@@ -21,7 +21,11 @@ All ahkraam can sense the slightest smell of the air. Part of natural communicat
 
 ### Uncomfortable Honesty
 
-The ahkraam tendency towards brutal honesty can rub most other beings the wrong way. Because of this other beings that know of ahkraam ways tend to try to keep their distance from them and avoid conversation with them whenever possible. Members of the church of Aemon ignore the presence of ahkraam as if the don't exsist and only acknowledge them in most cases when they have directly wronged them or threatened them. Because of this they have a racial -4 penalty on social roles when dealing with non ahkraam and automatically fail social roles on members of the Church of Aemon.
+The ahkraam tendency towards brutal honesty can rub most other beings the wrong way. Because of this other beings that know of ahkraam ways tend to try to keep their distance from them and avoid conversation with them whenever possible. Members of the church of Aemon ignore the presence of ahkraam as if the don't exist and only acknowledge them in most cases when they have directly wronged them or threatened them. Because of this they have a racial -4 penalty on social roles when dealing with non ahkraam and automatically fail social roles on members of the Church of Aemon. 
+
+### Inhuman mind
+
+Ahkraam have minds that communicate through chemical rather than electrical signals. Because of this humanoids and other non plant or fungus based beings receive a - 2 penalty  and do not receive the 8, 9 or 10 again qualities on mind affecting attempts of any nature. Unfortunately this difference effects the ahkraam as well and they also receive these penalties as well when dealing with non plant or fungus lifeforms. Also because of their unique brains they require the Read the Fungus merit before purchasing second sight merits. All effects become biological in function and any non damage effect is treated as a poison effect as it is being caused by spores or pheromones. 
 
 ## [Ahkraam Specific Merits](./Ahkraam Specific Merits)
 
