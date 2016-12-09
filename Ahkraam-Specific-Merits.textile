@@ -1,8 +1,10 @@
 Ahkraam have inherent and culturally learned abilities that are unique to them. They must learn to use these abilities however. With instruction and a little experience( xp ) you can learn them. The art of tree reading is openly taught among ahkraam but the Mycouun Arts have been forbidden to use or teach in ahkraam culture since before the other races arrived. However the secrets of these arts are still hidden is ancient trees all over the world.
 
+| *Merit* | *Cost/Requirements* | *Effect* |
+
 Ahkraam can learn to read and write information into the inner rings of a tree and store the information for ages. 
 
-| Tree Reading | (• to •••••) | Make an Intelligence + Composure + dots roll to read or write information on tree rings. On a exceptional success you can read layered information. |
+| Tree Reading | (• to •••••) | Make an Intelligence + Composure + dots roll to read or write information on tree rings. On a exceptional success you can read layered information. Others connected to your tree can tell what you are reading. |
 
 Information stored in tree can be stored layers, shapes and variations in the trees inner structure that are invisible from the outside. This only provides a small level of protection and any can still find the information on an exceptional success when making a Tree Reading roll.  
 
@@ -11,3 +13,23 @@ Information stored in tree can be stored layers, shapes and variations in the tr
 When two ahkraam wish to communicate across a forest the can learn to do so. They must select a tree between them ahead of time. They can then read that tree through the root network of the other trees between them.
 
 | Network Communication | (••) | Communicate with other ahkraam over a distance. | 
+
+h2. Reading the Fungus and the Mycouun Arts 
+
+Ahkraam derive their ego from their fungal side and they can learn to commune with other fungal lifeforms in much the same way they read trees. Any ahkraam can learn to make the most basic connections and reap the benifits of reading the fungus. All other mycouun related merits must be either taught by a mentor or found hidden in trees. Mycouun secrets could be found anywhere but are found most often in only the most ancient of trees or Qualla trees.
+
+| Read the Fungus | (•••)Pre* Tree Reading • and Network Communication | An ahkraam that learns to read fungi gains the ability to read the suface thoughts and emotions of other beings by way of a Manipulation + Empathy roll. They may also read a number of trees at once equal to 10 x Resolve. | 
+
+h3. Other Arts
+
+| Interstellar Explorer | (• to •••••) | Chance you may know something about locations within your galaxy |
+| Intergalactic Explorer | (• to •••••) (pre* interstellar Explorer •••••) | Same as _Interstellar Explorer_ but at universal scale |
+| Disillusion | (•••)Pre* Resolve •••+ | Ignore penalties due to range when making power rolls. |
+| Emotionless | (•••) (Pre* Alien Anatomy •+ or Morality •••• or less | You exist without emotion |
+| DHC | (•••)(Pre* Immortal or Alien Anatomy •••+ | Ignore morality but get no 10 agains on social roles |
+| Practiced Ritual | (•••) Ritualist | Reduce the time it takes to perform a ritual by one step. |
+| Ranger | (• to •••••) | Gain a 1 to 5 bonus on survival rolls in a chosen environment. |
+| Ritualist | (••) | Gain the ability to use and Weave rituals of a chosen discipline |
+| Ritual Focus | (••) | Posses an item that when used in rituals either reduces the preform time by a tep or effect in regard to a chosen Discipline. |
+
+
