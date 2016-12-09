@@ -2,6 +2,10 @@ Ahkraam have inherent and culturally learned abilities that are unique to them. 
 
 | *Merit* | *Cost/Requirements* | *Effect* |
 
+Not all ahkraam were brought up in ahkraam sosiety. Some were raised around or by humans and don't have the awkward mannerisms of their kin.
+
+| House Plant | (•) | Ignore the -2 penalty on social roles with humanoids. This merit must be taken at character creation. |
+
 Ahkraam can learn to read and write information into the inner rings of a tree and store the information for ages. 
 
 | Tree Reading | (• to •••••) | Make an Intelligence + Composure + dots roll to read or write information on tree rings. On a exceptional success you can read layered information. Others connected to your tree can tell what you are reading. |
@@ -20,16 +24,16 @@ Ahkraam derive their ego from their fungal side and they can learn to commune wi
 
 | Read the Fungus | (•••)Pre* Tree Reading • and Network Communication | An ahkraam that learns to read fungi gains the ability to read the suface thoughts and emotions of other beings by way of a Manipulation + Empathy roll. They may also read a number of trees at once equal to 10 x Resolve. | 
 
-h3. Other Arts
+h3. Mycouun Arts
 
-| Interstellar Explorer | (• to •••••) | Chance you may know something about locations within your galaxy |
-| Intergalactic Explorer | (• to •••••) (pre* interstellar Explorer •••••) | Same as _Interstellar Explorer_ but at universal scale |
-| Disillusion | (•••)Pre* Resolve •••+ | Ignore penalties due to range when making power rolls. |
-| Emotionless | (•••) (Pre* Alien Anatomy •+ or Morality •••• or less | You exist without emotion |
-| DHC | (•••)(Pre* Immortal or Alien Anatomy •••+ | Ignore morality but get no 10 agains on social roles |
-| Practiced Ritual | (•••) Ritualist | Reduce the time it takes to perform a ritual by one step. |
-| Ranger | (• to •••••) | Gain a 1 to 5 bonus on survival rolls in a chosen environment. |
-| Ritualist | (••) | Gain the ability to use and Weave rituals of a chosen discipline |
-| Ritual Focus | (••) | Posses an item that when used in rituals either reduces the preform time by a tep or effect in regard to a chosen Discipline. |
+| Ugryyms Whisper | (•••) | Learn to form a link of telepathic communication anywhere on the land mass you are on that is connected to the mycelium that covers every land mass or connected to a tree. You can also see everyone who is connected at the time by making a Wits + Resolve role. A successful role also tells you their location. |
+| Ugryyms Poisen | (• to •••••) (pre* Ugryyms Whisper) | Poison the group of trees you are connected with. The poison has strength equal to your successes on a Manipulation + Composure roll. |
+| Ugryyms Wrath | (••)Pre*  Ugryyms Call | Use mycouun and second sight powers against those who share a link with. |
+| Ugryyms Reach | (• to •••••) (Pre* Ugryyms Whisper | Extend you pheromone and spore clouds to 3 meters per dot in this merit. This also extends the reach of your myocuun and second sight powers when not connected. |
+| Push the network | (••)(Pre* Pre* Ugryyms Whisper | Plant a thought or emotion in the head of a person or persons with a Manipulation + Composure roll. This roll receives a - 1 penalty for each target after the first. |
+| Awaken the Horde | (•••)(Pre* Push the network | Increase the level of hostility a crowed within your range by one level. |
+| Calm the storm | (•••)(Pre* Push the network | Decrease the level of hostility a crowed within your range by one level. |
+| Network Ritualist | (••)(Pre* Ugryyms Whisper and Ritualist | Preform rituals with other you are connected with. |
+| Plant the Spore | (••) | Posses a person and see through their eyes. You must make a contested Manipulation + Persuasion + Number of Mycouun Merits vs Resolve + G,M,S,O. the host gets another roles for every hour that passes that they are under control and take one point of Bashing damage every time they fail. The Ahkraam can release their victim at any time they wish and even when they escape the host has no memory of the events that transpired while under control. The ahkraam preforming this skill is rendered in a helpless trance while they are in their host. |
 
 
