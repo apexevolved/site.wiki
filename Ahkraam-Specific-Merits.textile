@@ -34,6 +34,6 @@ h3. Mycouun Arts
 | Awaken the Horde | (•••)(Pre* Push the network | Increase the level of hostility a crowed within your range by one level. |
 | Calm the storm | (•••)(Pre* Push the network | Decrease the level of hostility a crowed within your range by one level. |
 | Network Ritualist | (••)(Pre* Ugryyms Whisper and Ritualist | Preform rituals with other you are connected with. |
-| Plant the Spore | (••) | Posses a person and see through their eyes. You must make a contested Manipulation + Persuasion + Number of Mycouun Merits vs Resolve + G,M,S,O. the host gets another roles for every hour that passes that they are under control and take one point of Bashing damage every time they fail. The Ahkraam can release their victim at any time they wish and even when they escape the host has no memory of the events that transpired while under control. The ahkraam preforming this skill is rendered in a helpless trance while they are in their host. |
+| Plant the Spore | (••••)(Pre* Push the network | Posses a person and see through their eyes. You must make a contested Manipulation + Persuasion + Number of Mycouun Merits vs Resolve + G,M,S,O. the host gets another roles for every hour that passes that they are under control and take one point of Bashing damage every time they fail. The Ahkraam can release their victim at any time they wish and even when they escape the host has no memory of the events that transpired while under control. The ahkraam preforming this skill is rendered in a helpless trance while they are in their host. |
 
 
