@@ -30,6 +30,10 @@ Though Thanzho are travelers and can be found in many places their highest conce
 * Hair Type: Soft, Strait or Wavy 
 * Skin Color: White or Pale
 
+Average/Weight Height Male: 1.72m/70.3kg
+
+Average/Weight Height Female: 1.62m/54.3kg
+
 Male: ![](https://cl.ly/1A2L3135152j/the_eagles_by_lucife56-d5jz8ur.jpg)
 
 Female: ![](https://cl.ly/0J3Y2L1H211k/comission39_by_sayara_s-d7606nu.jpg) 
