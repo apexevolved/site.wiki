@@ -10,7 +10,6 @@ Though Thanzho are travelers and can be found in many places their highest conce
 * [Aelece](./Aelece)
 * [Alliance of Araksool](./Alliance of Araksool)
 * [Darazigal](./Darazigal)
-* [Dordoon](./Dordoon)
 * [Eadilin](./Eadilin)
 * [Fein](./Fein)
 * [Halnas](./Halnas)
