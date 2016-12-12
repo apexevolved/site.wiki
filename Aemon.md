@@ -16,7 +16,9 @@ Aemon are universally feared and envied on zeriquia. They receive the 9 again qu
 
 ### Hated
 
-The Aemon people have committed some offal atrocities from genocide to covert genetic engineering and their peoples popular religious beliefs don't make them popular with their various victims ancestors either. Due to this they can't receive any bonuses or get the 8,9, or 10 again qualities on social roles when dealing with Zhal, Vedea, Ahkraam or O'reune.   
+The Aemon people have committed some offal atrocities from genocide to covert genetic engineering and their peoples popular religious beliefs don't make them popular with their various victims ancestors either. Due to this they can't receive any bonuses or get the 8,9, or 10 again qualities on social roles when dealing with Zhal, Vedea, Ahkraam or O'reune.
+
+## [Aemon Specific Merits](./Aemon Merits)   
 
 ## Home Regions
 
@@ -34,6 +36,10 @@ The Birthplace of the Aemon is Zylaga though where Zylagas borders lye have chan
 * Hair Color: Blonde or White
 * Hair Type: Soft, Strait or Wavy 
 * Skin Color: White or Pale
+
+Average/Weight Height Male: 1.98m/95.25kg
+
+Average/Weight Height Female: 1.85m/61.23kg
 
 Male: ![](https://cl.ly/0W2n3H1N3a1a/wulfgar__son_of_beornegar_by_svanha-d9m85r1.png)
 
