@@ -1,4 +1,6 @@
-Thannbre are the unique mixture of the blood of Aemon, Zhal and that of a human from another world named Thomsegregore who took over a hundred wives and waving sons with all of them while he conquered western Demarah and eventually rose to be the emperor of Brae for over eight hundred years. He continued to sire children during much of this time both legitimate heirs and bastards. Their disgustingly darker shade of blonde to light-brown hair is their most recognizable feature.
+Thannbre are the unique mixture of the blood of Aemon, Zhal and that of a human from another world named Thomsegregore who took over a hundred wives and having sons with all of them while he conquered western Demarah and eventually rose to be the emperor of Bre for over eight hundred years. He continued to sire children during much of this time both legitimate heirs and bastards. Their darker shade of blonde to light-brown hair is their most recognizable feature and makes them stand out from their Thannzyl Cousins. Thannbre in the bre heartland they are very polite while Thannbre abroad have an extreme talent for profanity. Thannbre are they most common racial group across both Demarah and Ajira.    
+
+## [Thannbre Specific Merits](./Thannbre Specific Merits)
 
 ## Home Regions
 
@@ -14,6 +16,10 @@ Thannbre are the most common ethnic group in Demarah and can be found all over b
 * [The train Authority Nation](./The train Authority Nation)
 
 ## General appearance 
+
+Average/Weight Height Male: 1.8m/68kg
+
+Average/Weight Height Female: 1.62m/47.62kg
 
 * Eye Color: Blue, Green, Teal, light Brown
 * Hair Color: Dirty Blonde, Blonde or Light Brown
