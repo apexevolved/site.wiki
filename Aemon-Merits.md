@@ -8,4 +8,4 @@ The Ancient Zylagan lords learned to liquefy diamond and coat their armor and we
 
 Some aemon have a natural smell that has a intoxifying effect on others.    
 
-| Musk of Aemos | (••) | The effect is that anyone standing within 2 meters of such an aemon feels one step friendlier towards that aemon. Those who are immune to poison are immune to the effects but others receive no resistance. |  
+| Musk of Aemos* | (••) | The effect is that anyone standing within 2 meters of such an aemon feels one step friendlier towards that aemon. Those who are immune to poison are immune to the effects but others receive no resistance. |  
