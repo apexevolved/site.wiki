@@ -1,4 +1,6 @@
-The Thannzho people Zhal with mixed blood. Like the Zhal the matron is all in the line of the Thanzho and the fathers presence is not usually considered necessary. Like their ancestors they are made up mostly of gypsies, wanderers and thrill seekers and because of this and being the children of wanderers they have no true home region. Despite this Thanzho can be found in many places in Demarah.    
+The Thannzho people Zhal with mixed blood. Like the Zhal the matron is all in the line of the Thanzho and the fathers presence is not usually considered necessary. Like their ancestors they are made up mostly of gypsies, wanderers and thrill seekers and because of this and being the children of wanderers they have no true home region. Despite this Thanzho can be found in many places in Demarah.
+
+## [Thannzho Specific Merits](./Thannzho Specific Merits)    
 
 ## Home Regions
 
