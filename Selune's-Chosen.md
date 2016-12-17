@@ -10,7 +10,7 @@ Oblation: The Mage must surround itself in a shell of magical energy, and go int
 
 ##*1st: Well Of Power*
 ###Prerequisites: Gnosis 3, Occult 3, Willpower 6, and must have at least 3 dots in a single Ruling Arcanum. 
-The Mage increases his maximum Mana Points by an amount equal to his dots in Occult.
+The Mage increases its maximum Mana Points by an amount equal to his dots in Occult.
 
 *Optional Arcanum: Prime 3* 
 
