@@ -6,7 +6,7 @@ Parent Path: None.
 Nickname: Sorcerers
 Oblation: The Mage must surround itself in a shell of magical energy, and go into a meditative trance. Remaining in the state for one hour allows the Mage to replenish a number of Mana Points equal to his dots in Occult.
 
-Attainments
+##Attainments
 
 ##*1st: Well Of Power*
 Prerequisites: Gnosis 3, Occult 3, Willpower 6, and must have at least 3 dots in a single Ruling Arcanum.
