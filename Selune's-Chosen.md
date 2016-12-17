@@ -14,7 +14,7 @@ The Mage increases his maximum Mana Points by an amount equal to his dots in Occ
 
 *Optional Arcanum: Prime 3* 
 
-If the Mage also possesses Prime 3, he is considered to have Supernal Vision (as the Prime 1 spell) permanently active, unless the Mage chooses to suppress it. The Maximum Mana the Mage may spend per turn also increases by one.
+If the Mage also possesses Prime 3, he is considered to have Supernal Vision (as the Prime 1 spell) permanently active, unless the Mage chooses to suppress it. The maximum Mana the Mage may spend per turn also increases by one.
 
 ##*2nd: Font of Power*
 ###Prerequisites: Gnosis 5, Occult 4, Willpower 7, and must have at least 4 dots in a single Ruling Arcanum. 
