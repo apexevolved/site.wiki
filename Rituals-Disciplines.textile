@@ -22,7 +22,7 @@ When describing a Ritual Discipline you must select a source of power in which y
 
 | *Dark* | Harness the powers of the Dark Tapestry. Gain a + 1 on rolls to preform these rituals for each derangement you are currently afflicted with. Suffer a -2 penalty on rolls to preform these rituals without the DHC or Disillusioned merits. | Exert influence over emotion, the mind, darkness, time, space and immortality.  |
 
-| *Chaos* | Harness the power of pure chaos. Failed attempts of chaos spells still have an effect but not the intended effects. | Have influence over Fate, reaction, emotion and entropy. |
+| *Chaos* | Harness the power of pure chaos. Failed attempts of chaos spells still have an effect but not the intended effects. | Have influence over Fate, reaction, emotion, weather and entropy. |
 
 | *Fell* | Call forth power from the Deep. Use of these rituals corrupts the user and the surrounding areas. Ritual performers must always make an Ego or Morality roll and the ritual distorts 5 meters x dots of ritual in evil ways. | Use the deep energy to have power over influence, contracts, negative emotion, strength, corruption, sexuality and pride. |
 
