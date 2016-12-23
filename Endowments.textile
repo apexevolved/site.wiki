@@ -15,9 +15,9 @@ Endowments are Abilities or features bestowed upon you by your unique birth, cre
 | Dead Inside | 25 xp | You feel no emotion and are immune to effects of emotion |
 | Digital | 75 xp | Your mind exists as digital code and isn't subject to normal mind affecting effects but is subject to cyber attacks. |
 | Disguise | 25 xp, 50 xp | Able to imitate like creatures or Able to imitate anything of your size with a Wits/Intelligence + expression or crafts roll.  |
-| ESP | 25 xp(Evolved Beings Only) | Gain 5 dots in second sight merits. |
+| ESP | (Certain Beings Only) | Gain 5 dots in second sight merits. |
 | Environmental Tolerance | 10 xp | You can survive in an additional terrestrial environment type |
-| Extradimensional| 50 xp | You are not from this dimension. You gain Particle sight and are immune to negatives from extradimensional disorientation. When rendered unconscious return to your native plane. |
+| Extra dimensional| 50 xp | You are not from this dimension. You gain Particle sight and are immune to negatives from extra dimensional disorientation. When rendered unconscious return to your native plane. |
 | Extraordinary Ability | 25 xp | Add you ES to a special ability or a skill.  |
 | Extremophile | 125 xp | Can survive in any environment and reduce all aggravated damage to lethal from selected damage types equal to your ES. |
 | Flight [1] | 25 xp/ 50 xp | Gain bird flight at your speed or you can either upgrade your maneuverability to hover or your flight speed x 1.5   |
