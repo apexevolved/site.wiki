@@ -7,6 +7,7 @@
 | Favored Powers cost after first dot | New dots x 5 |
 | Other Powers cost after first dot  | New dots x 7 |
 | Signature Moves | New Dots x 5 |
+| Rituals Discipline | New Dots x 2 |
 | Rituals | New Dots x 2 |
 | Artifacts/Supertech | New dots x 2 |
 | Merit | New dots x 2 |
