@@ -1,4 +1,6 @@
-Their are no people more misunderstood and at odds with themselves than Zhove. The result of mixing Zho and Vedea blood they have the potential to have the abilities of their for-bearers but that doesn't necessarily have either. Because of this and also because of hailing from regions dominated by both zealotry, inhibition, wonder and terror the Zhove tend to treated with occasional prejudice or even violence. Though this is true instances of this are rare enough that they do not obtain any penalties or infamy unless they act particularly unscrupulously. Zhove are known by Ahkraam as the people seeking identity.       
+Their are no people more misunderstood and at odds with themselves than Zhove. The result of mixing Zho and Vedea blood they have the potential to have the abilities of their for-bearers but that doesn't necessarily have either. Because of this and also because of hailing from regions dominated by both zealotry, inhibition, wonder and terror the Zhove tend to treated with occasional prejudice or even violence. Though this is true instances of this are rare enough that they do not obtain any penalties or infamy unless they act particularly unscrupulously. Zhove are known by Ahkraam as the people seeking identity.
+
+## [Zhove Specific Merits](./Zhove Specific Merits)       
 
 ## Home Regions
 
