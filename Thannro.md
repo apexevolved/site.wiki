@@ -1,4 +1,6 @@
-Thaanar are Rohdai with deluded blood if only for one generation. Like their more demonic for-bearers they have tendencies towards sexual deviancy and domineering behavior. Also like their ancestors they have for distinctively recognized genders. They are Male/Dougan, Transgender/Eigan, Female/Gargan and Hermaphrodite/Rogda.         
+Thaanro are Rohdai with deluded blood if only for one generation. Like their more demonic for-bearers they have tendencies towards sexual deviancy and domineering behavior. Also like their ancestors they have for distinctively recognized genders. They are Male/Dougan, Transgender/Eigan, Female/Gargan and Hermaphrodite/Rogda.
+
+## [Thannro Specific Merits](./Thannro Specific Merits)         
 
 ## Home Regions
 
