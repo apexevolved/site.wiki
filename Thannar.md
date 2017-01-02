@@ -13,10 +13,10 @@ Thannar consider the Oron plains to be their ancestral homelands.
 
 ## General appearance 
 
-* Eye Color: Red, Green, Yellow
-* Hair Color: Red
-* Hair Type: Soft, Strait or Wavy 
-* Skin Color: White or Pale
+* Eye Color: blue, Green, Yellow
+* Hair Color: Orange
+* Hair Type: Course/Soft, Curly or Wavy 
+* Skin Color: White or Pale with freckles 
 
 Male: ![](https://cl.ly/271G2A221400/sketch_by_toryonodoroppu-dal38iu.jpg)
 
