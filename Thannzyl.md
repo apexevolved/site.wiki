@@ -1,4 +1,6 @@
-Thanzyl(or just zyl to each other and in Zylaga) are people who are almost but not completely purely Aemon blooded. They are only referred to as Thannzyl by around 60% of people and the others just call them Zyl out of respect. They tend to flock towards the Church of Aemon and this either leads them to intense xenophobia or in taking a pure race parter of another race in order to thin the enemy bloodlines. This system of pretending to love a person you loath is called Mylquaarum and ends when a child is conceived. They would then murder their pretend love and raise the child back in zylaga. Those that don't proscribe to the Church of Aemons teachings tend to rebel and shoot for real relationships with people of different colors.         
+Thanzyl(or just zyl to each other and in Zylaga) are people who are almost but not completely purely Aemon blooded. They are only referred to as Thannzyl by around 60% of people and the others just call them Zyl out of respect. They tend to flock towards the Church of Aemon and this either leads them to intense xenophobia or in taking a pure race partner of another race in order to thin the enemy bloodlines. This system of pretending to love a person you loath is called Mylquaarum and ends when a child is conceived. They would then murder their pretend love and raise the child back in zylaga. Those that don't proscribe to the Church of Aemons teachings tend to rebel and shoot for real relationships with people of different colors.
+
+## [Thannzyl Specific Merits](./Thannzyl Specific Merits)         
 
 ## Home Regions
 
