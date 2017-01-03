@@ -1,4 +1,6 @@
-Thannve are the are the combination of Aemon or other thann and Vedea blood. In Demarah they decended from Vedas from the fallen empire of Xiashan that once stretched from the Xitia to Abuan. Xiashan was the First empire of Zeriquia and their traditions of spirit worship still live on in both their people and in the modern traditions of the O'xti. The greatest honor in the Xiashan tradition is to become a feral kin and be inducted into the Legion of Samoht.   
+Thannve are the are the combination of Aemon or other thann and Vedea blood. In Demarah they decended from Vedas from the fallen empire of Xiashan that once stretched from the Xitia to Abuan. Xiashan was the First empire of Zeriquia and their traditions of spirit worship still live on in both their people and in the modern traditions of the O'xti. The greatest honor in the Xiashan tradition is to become a feral kin and be inducted into the Legion of Samoht.
+
+## [Thannve Specific Merits](./Thannve Specific Merits)   
 
 ## Home Regions
 
