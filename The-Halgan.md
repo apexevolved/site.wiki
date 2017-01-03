@@ -1,4 +1,9 @@
+##Example Names 
 
+True Aemon have used single names since the birth of the first. When spoken formally or when introducing ones self "of" and "Fathers Name" should proceed after you own name. When creating a child's name Most Aemon like to insert parts of the Name of Aemon or their holy land zylaga into the name. Exsample: Aesol of Zylkaar 
+
+* Male: Aedon, Aemos, Zylmon, Zylon, Aezyl, Thyzyl, Aega   
+* Female: Zylae, Aga, Ylon, Zyla, Zymae, Monaga, Laza
 
 ## General appearance 
 
