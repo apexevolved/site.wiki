@@ -6,11 +6,11 @@ Aemon believe they are the decedents of the first major leader of the largest em
 
 ### Perfect Humanoid Form  
 
-Aemon have a nearly perfect human form. Because of this they receive the _Specimen_ Endowment at character creation. They are considered Gamma and receive one point of gamma if they do not already have one. The Endowment is not lost if a template is gained. They also receive a 1 dot bonus to Appearance making their base 2 rather than 1. 
+Aemon have a nearly perfect human form. Because of this they receive the _Specimen_ Endowment at character creation. They are considered Gamma and receive one point of gamma if they do not already have one. The Endowment is not lost if a template is gained. They also receive a 1 dot bonus to Presence making their base 2 rather than 1. 
   
 ###  Imposing Presence  
 
-Aemon are universally feared and envied on zeriquia. They receive the 9 again quality on social roles to deal with Thannzyl and members of the church of Aemon. 
+Aemon are universally feared and envied on Seeraqui. They receive the 9 again quality on social roles to deal with Thannzyl and members of the church of Aemon. 
 
 ## Drawbacks 
 
