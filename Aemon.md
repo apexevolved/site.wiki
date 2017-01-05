@@ -16,17 +16,17 @@ Aemon are universally feared and envied on Seeraqui. They receive the 9 again qu
 
 ### Hated
 
-The Aemon people have committed some offal atrocities from genocide to covert genetic engineering and their peoples popular religious beliefs don't make them popular with their various victims ancestors either. Due to this they can't receive any bonuses or get the 8,9, or 10 again qualities on social roles when dealing with Zhal, Vedea, Ahkraam or O'reune.
+The Aemon people have committed some awful atrocities from genocide to covert genetic engineering and their peoples popular religious beliefs don't make them popular with their various victims ancestors either. Due to this they can't receive any bonuses or get the 8,9, or 10 again qualities on social roles when dealing with Zhal, Vedea, Ahkraam or O'reune.
 
 ### Genetic sexual attraction (GSA)
 
-Genetic sexual attraction (GSA) is the action of or the protencity towards incest between close relatives, such as siblings or half-siblings, a parent and offspring, or first and second cousins, they meet or know. Aemon tend to select mates who are like themselves, which is known as assortative mating or Thrjtzaga. (GSA) Counts as a permanent Derangement that you have from birth. This Derangement can be recovered from with either therapy or a large amount of time spent in other cultures. 
+Genetic sexual attraction (GSA) is the action of or the propensity towards incest between close relatives, such as siblings or half-siblings, a parent and offspring, or first and second cousins, they meet or know. Aemon tend to select mates who are like themselves, which is known as assortative mating or Thrjtzaga. (GSA) Counts as a permanent Derangement that you have from birth. This Derangement can be recovered from with either therapy or a large amount of time spent in other cultures. 
 
 ## [Aemon Specific Merits](./Aemon Merits)   
 
 ## Home Regions
 
-The Birthplace of the Aemon is Zylaga though where Zylagas borders lye have changed many times and are still changing. Can be found in thier former territory as well in Arakzool.
+The Birthplace of the Aemon is Zylaga, though where Zylaga's borders lie have changed many times and are still changing. Can be found in their former territory as well in Araksool.
 
 * [Alliance of Araksool](./Alliance of Araksool)
 * [Jartah](./Jartah)
