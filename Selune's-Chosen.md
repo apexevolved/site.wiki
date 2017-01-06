@@ -2,8 +2,10 @@ Selune's Chosen sacrifice a portion of their versatility in order to channel esp
 As a Chosen, every mage makes a trade-off to gain greater power: they sacrifice an Arcanum completely, gaining a Banned Arcanum, in exchange for a third Ruling Arcanum.
 
 
-Parent Path: None. 
+Parent Path: None.
+
 Nickname: Sorcerers
+
 Oblation: The Mage must surround itself in a shell of magical energy, and go into a meditative trance. Remaining in the state for one hour allows the Mage to replenish a number of Mana Points equal to his dots in Occult.
 
 ##Attainments
