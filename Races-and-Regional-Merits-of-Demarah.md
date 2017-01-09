@@ -12,4 +12,3 @@
 
 * [Garothan](./Garothan)
 
-* [Grazhe](./Grazhe)
