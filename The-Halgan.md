@@ -19,9 +19,9 @@ Like many other things in a Halans life their Birth Sign also determines the end
 ## General appearance 
 
 * Eye Color: Bright Blue
-* Hair Color: Dark brown
+* Hair Color: Dark brown or Black
 * Hair Type: Soft, Strait or Wavy
-* Skin Color: Olive
+* Skin Color: Olive or Olive with Freckles 
 
 Male: ![](https://cl.ly/2c1x270i2h2y/berserker_wallpaper_by_erikvonlehmann-d4y5kaa.jpg) 
 
