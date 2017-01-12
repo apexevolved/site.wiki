@@ -33,7 +33,7 @@ A Roa's name is made up of three parts. The first part is chosen bu their parent
 ## General appearance 
 
 * Eye Color: Dark Brown
-* Hair Color: Dark brown
+* Hair Color: Dark brown or Black
 * Hair Type: Soft, Strait 
 * Skin Color: Olive
 
