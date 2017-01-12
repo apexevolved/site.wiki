@@ -10,7 +10,7 @@ Halgans are very exotic looking looking to foreigners and their commonly naked f
 
 Pre*: Halgan, Rede Religion, Stamina ••• or Greater  
 
-| Holy Defender | (•) | Chose either an O'reune or Rede ally and stand next to them in combat granting them a bonus to their defense equal to half your own minimum 1. |
+| Holy Defender | (•) | Choose either an O'reune or Rede ally and stand next to them in combat granting them a bonus to their defense equal to half your own minimum 1. |
 | Take the Burden | (••) | Spend a willpower point to force an enemy to target you that attempts to target the ally you are defending. |
 | Eire for Aemon | (•••) | Gain a defense bonus when fighting Aemon equal to half your resolve minimum 1. |
 | Motivation of Purpose  | (••••) | Ignore penalties from injuries you have taken while you defend an ally. |
