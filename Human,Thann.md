@@ -2,6 +2,10 @@ The Word Thann is the term is the term for a person of mixed Aemon, Zhal and Ved
 
 ## Alien Anatomy Cost:  None 
 
+##Example Names
+
+_See Region_ 
+
 ## Ethnic Groups
 
 * [Thannbre](./Thannbre)
