@@ -12,7 +12,7 @@ The Roa consider the Aga'Ro mountains in Salab to be their home land and holy la
 
 ##Example Names 
 
-A Roa's name is made up of three parts. The first part is chosen bu their parents at birth and though is usually a traditional Roa name can be anything. The second part of a Roas name is chosen by them at the age of 13 out of the ahkraam names that they have heard the Roa birds say. The third part of their name is a description of their profession which they choose at 19 years of age. This profession establishes your place in Roa society until your life is forced to change at which point you re-choose your last name.   Example: Mo'ad Uraag Asa
+A Roa's name is made up of three parts. The first part is chosen bu their parents at birth and though is usually a traditional Roa name can be anything. The second part of a Roas name is chosen by them at the age of 13 out of the ahkraam names that they have heard the Roa birds say. The third part of their name is a description of their profession which they choose at 19 years of age. This profession establishes your place in Roa society until your life is forced to change at which point you re-choose your last name. Roa Adventurers often take Asa, Hava, Fasa or Zerah. Example: Mo'ad Uraag Asa
 
 * Male: Bahni, Bava, Mo'ad, Meskada, Salar, Sarabi, Salga, Zereeq  
 * Female: Afa, Aur, Rhu, Kfi, Saliba, Ta'ara, Thana, Zera
