@@ -12,7 +12,7 @@ The Roa People keep record of the parts of the Zeriquia that are uttered by the 
 
 *Fighting Style: Argara*
 
-Pre*: Roa, , Strength ••• or Greater, Resolve ••• or Greater   
+Pre*: Roa, Strength ••• or Greater, Resolve ••• or Greater   
 
 | Holy Defender | (•) | Chose either an O'reune or Rede ally and stand next to them in combat granting them a bonus to their defense equal to half your own minimum 1. |
 | Thurak | (••) | Relinquish your defense and let an enemy strike you in melee to gain a bonus equal to their successes on your next attack roll. |
