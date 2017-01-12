@@ -1,7 +1,7 @@
 
 ## General appearance 
 
-* Eye Color: Bright Blue, Bright Green or Gold
+* Eye Color: Bright Blue, Bright Green, Gold and Grey
 * Hair Color: Dark Purple or Black Hair Type: Soft, Strait 
 * Skin Color: White to Pale
 
