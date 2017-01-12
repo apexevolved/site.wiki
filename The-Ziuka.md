@@ -2,8 +2,7 @@
 ## General appearance 
 
 * Eye Color: Bright Blue, Bright Green or Gold
-* Hair Color: Dark brown
-* Hair Type: Soft, Strait 
+* Hair Color: Dark Purple or Black Hair Type: Soft, Strait 
 * Skin Color: White to Pale
 
 Male: ![](https://cl.ly/0D3W431h231V/zebra_african_tribe_dude__sketch__by_princessisaac-d7xjslg.png) 
