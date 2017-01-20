@@ -8,7 +8,7 @@
 
 * [Araksool](./Araksool)
 
-* [Ne'Vak](./Ne'Vak)
+
 
 * [Nauctice](./Nauctice)
 
@@ -23,5 +23,7 @@
 # Minor Religions
 
 * [Zha'Sara](./Zha'Sara)
+
+* [Ne'Vak](./Ne'Vak)
 
 * [Dah'Grohm'Dhi](./Dah'Grohm'Dhi)
