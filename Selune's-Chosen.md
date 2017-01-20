@@ -1,7 +1,6 @@
 Selune's Chosen sacrifice a portion of their versatility in order to channel especially concentrated magical energy.
 As a Chosen, every mage makes a trade-off to gain greater power: they sacrifice an Arcanum completely, gaining a Banned Arcanum, in exchange for a third Ruling Arcanum.
 
-
 Parent Path: None.
 
 Nickname: Sorcerers
@@ -16,7 +15,7 @@ The Mage increases its maximum Mana Points by an amount equal to his dots in Occ
 
 *Optional Arcanum: Prime 3* 
 
-If the Mage also possesses Prime 3, he is considered to have Supernal Vision (as the Prime 1 spell) permanently active, unless the Mage chooses to suppress it. The maximum Mana the Mage may spend per turn also increases by one.
+If the Mage also possesses Prime 3, he is considered to have Supernal Vision (as the Prime 1 spell) permanently active, unless the Mage chooses to suppress it. The maximum Mana the Mage may spend per turn also increases by one. Adopting this makes their eyes never stop glowing and makes it impossible to hide their magical nature.
 
 ##*2nd: Font of Power*
 ###Prerequisites: Gnosis 5, Occult 4, Willpower 7, and must have at least 4 dots in a single Ruling Arcanum. 
