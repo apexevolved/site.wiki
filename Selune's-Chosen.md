@@ -27,8 +27,8 @@ If the Mage also has Prime 4, he may reduce the casting time of any Rote Spell h
 
 ##*3rd: Unsuppressible Power*
 ###Prerequisites: Gnosis 7, Occult 5, Willpower 8, and must have at least 5 dots in a single Ruling Arcanum.
-The Mage eliminates the possibility of causing Paradox when casting spells that only include magic from one or more of his Ruling Arcanums, or when casting a spell that does not cost Mana. 
+The Mage eliminates the possibility of of others altering and unweaving your casting spells when they only include magic from one or more of his Ruling Arcanums, or when casting a spell that does not cost Mana. 
 
 *Optional Arcanum: Prime 5* 
 
-If the Mage also has Prime 5, anyone attempting to alter or unweave a magical effect created by the Mage suffers an additional penalty equal to the Mage's dots in their ES. The Mage also gain a bonus to altering and unweaving magical effects equal to their dots in their ES.
+If the Mage also has Prime 5, anyone attempting to alter or unweave a magical effect created by the Mage suffers an additional penalty equal to the Mage's dots in your ES. The Mage also gain a bonus to altering and unweaving magical effects equal to their dots in your ES.
