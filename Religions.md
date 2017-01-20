@@ -1,3 +1,4 @@
+# Major Religions
 
 * [Da'a](./Da'a)
 
@@ -9,16 +10,18 @@
 
 * [Ne'Vak](./Ne'Vak)
 
-* [Dah'Grohm'Dhi](./Dah'Grohm'Dhi)
-
 * [Nauctice](./Nauctice)
-
-* [Zhe'raq](./Zhe'raq)
 
 * [Church of Aemon](./Church of Aemon)
 
 * [Rohgna](./Rohgna)
 
-* [Holistic Chaos](./Holistic Chaos)
+* [Chaos](./Chaos)
 
 * [Thade'](./Thade')
+
+# Minor Religions
+
+* [Zha'Sara](./Zha'Sara)
+
+* [Dah'Grohm'Dhi](./Dah'Grohm'Dhi)
