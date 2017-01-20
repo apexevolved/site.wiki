@@ -6,7 +6,7 @@ Parent Path: None.
 
 Nickname: Sorcerers
 
-Oblation: The Mage must surround itself in a shell of magical energy, and go into a meditative trance. Remaining in the state for one hour allows the Mage to replenish a number of Mana Points equal to his dots in Occult.
+Oblation: The Mage must surround itself in a shell of magical energy, and go into a meditative trance. Remaining in the state for one hour allows the Mage to replenish a number of Mana Points equal to his dots in Occult. This process of charging causesthe Mage's eyes glow bright turquoise and any spell cast is considered Vulgar for 24 hrs after.
 
 ##Attainments
 
@@ -28,8 +28,8 @@ If the Mage also has Prime 4, he may reduce the casting time of any Rote Spell h
 
 ##*3rd: Unsuppressible Power*
 ###Prerequisites: Gnosis 7, Occult 5, Willpower 8, and must have at least 5 dots in a single Ruling Arcanum.
-The Mage eliminates the possibility of causing Paradox when casting spells that only include magic from one or more of his Ruling Arcanums, or when casting a spell that does not cost Mana. When casting spells this way, the Mage's eyes glow bright turquoise and any spell cast is considered Vulgar.
+The Mage eliminates the possibility of causing Paradox when casting spells that only include magic from one or more of his Ruling Arcanums, or when casting a spell that does not cost Mana. 
 
 *Optional Arcanum: Prime 5* 
 
-If the Mage also has Prime 5, anyone attempting to alter or unweave a magical effect created by the Mage suffers an additional penalty equal to the Mage's dots in Occult. The Mage also gain a bonus to altering and unweaving magical effects equal to their dots in Occult.
+If the Mage also has Prime 5, anyone attempting to alter or unweave a magical effect created by the Mage suffers an additional penalty equal to the Mage's dots in their ES. The Mage also gain a bonus to altering and unweaving magical effects equal to their dots in their ES.
