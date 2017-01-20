@@ -4,5 +4,4 @@ The word Zeraquia means our mothers story in the old jahli tongue. The Jahlruum 
 # [Religions](./Religions)
 # [Wyrum,The](./Wyrum,The)
 # [The Oceans](./The Oceans)
-# [Templates](./Templates)
 # [Disciplines and Rituals](./Disciplines and Rituals)
