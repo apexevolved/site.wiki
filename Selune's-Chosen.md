@@ -5,7 +5,7 @@ Parent Path: None.
 
 Nickname: Sorcerers
 
-Oblation: The Mage must surround itself in a shell of magical energy, and go into a meditative trance. Remaining in the state for one hour allows the Mage to replenish a number of Mana Points equal to his dots in Occult. This process of charging causesthe Mage's eyes glow bright turquoise and any spell cast is considered Vulgar for 24 hrs after.
+Oblation: The Mage must surround itself in a shell of magical energy, and go into a meditative trance. Remaining in the state for one hour allows the Mage to replenish a number of Mana Points equal to his dots in Occult. For the next 24 hours the Mage's eyes glow bright turquoise and any spell cast is considered Vulgar.
 
 ##Attainments
 
@@ -15,7 +15,7 @@ The Mage increases its maximum Mana Points by an amount equal to his dots in Occ
 
 *Optional Arcanum: Prime 3* 
 
-If the Mage also possesses Prime 3, he is considered to have Supernal Vision (as the Prime 1 spell) permanently active, unless the Mage chooses to suppress it. The maximum Mana the Mage may spend per turn also increases by one. Adopting this makes their eyes never stop glowing and makes it impossible to hide their magical nature.
+If the Mage also possesses Prime 3, he is considered to have Supernal Vision (as the Prime 1 spell) permanently active, unless the Mage chooses to suppress it. As long as this ability is active, their eyes glow as they would for performing the oblation listed prior. The maximum Mana the Mage may spend per turn also increases by one.
 
 ##*2nd: Font of Power*
 ###Prerequisites: Gnosis 5, Occult 4, Willpower 7, and must have at least 4 dots in a single Ruling Arcanum. 
@@ -27,8 +27,8 @@ If the Mage also has Prime 4, he may reduce the casting time of any Rote Spell h
 
 ##*3rd: Unsuppressible Power*
 ###Prerequisites: Gnosis 7, Occult 5, Willpower 8, and must have at least 5 dots in a single Ruling Arcanum.
-The Mage eliminates the possibility of of others altering and unweaving your casting spells when they only include magic from one or more of his Ruling Arcanums, or when casting a spell that does not cost Mana. 
+The Mage's spells cannot be altered or unwoven when they only include magic from one or more of his Ruling Arcanums, or when casting a spell that does not cost Mana. 
 
 *Optional Arcanum: Prime 5* 
 
-If the Mage also has Prime 5, anyone attempting to alter or unweave a magical effect created by the Mage suffers an additional penalty equal to the Mage's dots in your ES. The Mage also gain a bonus to altering and unweaving magical effects equal to their dots in your ES.
+If the Mage also has Prime 5, anyone attempting to alter or unweave a magical effect created by the Mage suffers an additional penalty equal to the Mage's ES. The Mage also gain a bonus to altering and unweaving magical effects equal to their ES.
