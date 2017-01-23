@@ -1,3 +1,9 @@
+Depending on where you are different Ritual Disciplines are available to you. Universal Disciplines however are always available for purchase. You generally have access to both Rituals from the world you live on and Universal Disciplines also. The storyteller get to chose however and they should always be consulted when selected from Disciplines. 
+
+# [Universal Disciplines](./Universal Disciplines)
+# [Earth Specific Disciplines](./Earth Specific Disciplines)
+# [Zeraquia Specific Disciplines ](./Zeraquia Specific Disciplines)
+
 Rituals are performed in a plethora of ways in an even larger ever expansive group of ritual using of civilizations. The list of rituals and the specific ways that these different cultures perform their rituals are called disciplines. Which disciplines a player may choose to use, either their own or another's, is entirely up to the player. Each dot in a discipline grants a player a new ritual of there choosing that cannot exceed the number of dots they have in you have the chosen discipline. 
 
 h3. Cost: 5 x dots
