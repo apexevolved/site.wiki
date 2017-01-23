@@ -2,6 +2,6 @@ Universal Disciplines are Disciplines that can always be learned and accessed no
 
 * [Chaos Rituals](./Chaos Rituals)
 
-* [Seals of the Old Ones](./Seals of the Old One)
+* [Seals of the Old Ones](./Seals of the Old Ones)
 
     
