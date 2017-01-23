@@ -2,9 +2,9 @@ Depending on where you are different Ritual Disciplines are available to you. Un
 
 "Universal Disciplines":./Universal_Disciplines
 
-[Earth Specific Disciplines](./Earth Specific Disciplines)
+"Earth Specific Disciplines":./Earth_Specific_Disciplines
 
-[Zeraquia Specific Disciplines ](./Zeraquia Specific Disciplines)
+"Zeraquia Specific Disciplines":./Zeraquia_Specific_Disciplines
 
 Rituals are performed in a plethora of ways in an even larger ever expansive group of ritual using of civilizations. The list of rituals and the specific ways that these different cultures perform their rituals are called disciplines. Which disciplines a player may choose to use, either their own or another's, is entirely up to the player. Each dot in a discipline grants a player a new ritual of there choosing that cannot exceed the number of dots they have in you have the chosen discipline. 
 
