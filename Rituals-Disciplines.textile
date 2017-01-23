@@ -38,7 +38,7 @@ When describing a Ritual Discipline you must select a source of power in which y
 
 *Purviews*
 
-The Second thing a player must choose when designing a Discipline is choosing two(up to 5) Purviews in which must describe the actions required to perform rituals in the desired Discipline. A Theban witch must stick within the purviews of Circle Magic, Altered State,Astrological,Community and Sacrifice when describing a ritual. A third, fourth and fifth, additional Purviews may be chosen to reduce the cost of a Ritual with additional purviews in this discipline by one step.
+The Second thing a player must choose when designing a Discipline is choosing two(up to 5) Purviews in which must describe the actions required to perform rituals in the desired Discipline. A Theban witch must stick within the purviews of Circle Magic, Altered State, Astrological, Community and Sacrifice when describing a ritual. A third, fourth and fifth, additional Purviews may be chosen to reduce the cost of a Ritual with additional purviews in this discipline by one step.
 
 *Example Purviews:*
 
