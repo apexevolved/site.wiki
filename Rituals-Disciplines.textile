@@ -28,7 +28,7 @@ When describing a Ritual Discipline you must select a source of power in which y
 
 | *Cosmic* | Harness the raw power of the multiverse. This is the same power that mages draw upon. Ritualists must be a mage, sleepwalker or have the Disillusioned merit when using of Rituals from disciplines that have a cosmic source or suffer a -5 penalty of rolls to preform said rituals. Rituals with this source require at least 3 purviews. | Can create any effect that a mage could create with dots in the discipline substituting as dots in magic school. |
 
-| *Dark* | Harness the powers of the Dark Tapestry. Gain a + 1 on rolls to preform these rituals for each derangement you are currently afflicted with. Suffer a -2 penalty on rolls to preform these rituals without the DHC or Disillusioned merits. | Exert influence over emotion, the mind, darkness, time, space and immortality.  |
+| *Dark* | Harness the powers of the Dark Tapestry. Gain a + 1 on rolls to preform these rituals for each derangement you are currently afflicted with. Suffer a -2 penalty on rolls to preform these rituals without the DHC or Disillusioned merits. | Exert influence over emotion, the mind, darkness, Knowledge, time, space and immortality.  |
 
 | *Chaos* | Harness the power of pure chaos. Failed attempts of chaos spells still have an effect but not the intended effects. | Have influence over Fate, reaction, emotion, weather and entropy. |
 
