@@ -1,9 +1,9 @@
 
-h2 Discipline Source: Dark
+h2. Discipline Source: Dark
 
-h2 Purviews: Altered State, Sacrifice, Symbols, Seals and Mutilation
+h2. Purviews: Altered State, Sacrifice, Symbols, Seals and Mutilation
 
-h3 One Dot Rituals
+h3. One Dot Rituals
  
 |_. Ritual |_. Effect |
 | Move Equivalent Action | 0 |
