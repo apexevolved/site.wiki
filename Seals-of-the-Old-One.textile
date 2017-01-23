@@ -1,7 +1,10 @@
+The Seals of the Old ones are part of a sort of universal source code for the Dark Tapestry. They are used to open  direct links to certain Powerful beings in the Dark Tapestry known here as the old ones. These seals can be used to help you in a number of ways as can be seen below.  
 
 h2. Discipline Source: 
 
-h3. Dark
+Seals draw power from the Dark Tapestry and because of this its source is obviously Dark.
+ 
+h3. Dark 
 
 h2. Purviews: 
 
@@ -11,9 +14,20 @@ h2. One Dot Rituals
  
 |_. Ritual |_. Effect |
 | Move Equivalent Action | 0 |
-| 1 min/6 rounds | 1 |
-| 1 scene/hour | 2 |
-| 24 hours | 3 |
-| 2 days | 4 |
-| 1 week | 5 |
-| 1/2 dots weeks RU | 6+ |
+
+h2. Two Dot Rituals
+
+|_. Ritual |_. Effect |
+| Move Equivalent Action | 0 |
+
+h2. Three Dot Rituals
+
+|_. Ritual |_. Effect |
+| Move Equivalent Action | 0 |
+
+h2. Four Dot Rituals
+
+|_. Ritual |_. Effect |
+| Move Equivalent Action | 0 |
+
+h2. Five Dot Rituals
