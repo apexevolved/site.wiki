@@ -1,6 +1,6 @@
 Depending on where you are different Ritual Disciplines are available to you. Universal Disciplines however are always available for purchase. You generally have access to both Rituals from the world you live on and Universal Disciplines also. The storyteller get to chose however and they should always be consulted when selected from Disciplines. 
 
-[Universal Disciplines](./Universal Disciplines)
+"Universal Disciplines":./Universal_Disciplines
 
 [Earth Specific Disciplines](./Earth Specific Disciplines)
 
