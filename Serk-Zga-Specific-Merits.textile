@@ -8,15 +8,15 @@ The bear friends are masters of bear interaction. They can learn to even speak b
 
 The Serk Zga are masters of the hunt and are unequaled in their home territory when it comes to hunting. It is said they can stalk like a bear.
 
-| Bear Stalk | (• to •••••)Pre* Wits ••• or greater | this merit counts are the merit Ranger except that it also imposes a penalty equal to your dots in Bear Stalk on attempts to track you and a equivalent bonus to track others that stacks with dots you have in ranger. This works only in the Toja and Jhanass Mountains. |  
+| Bear Stalk | (• to •••••)Pre* Wits ••• | The benefits of this merit stack with the Ranger merit. It also imposes a penalty equal to your dots in Bear Stalk on attempts to track you and an equivalent bonus to track others. This works only in the Toja and Jhanass Mountains. |  
 
 *Fighting Style: Ratar Warrior*
 
-To become a Ratar Warrior you must be the eldest son alive at the time of your bear mothers death or survive a battle in which your bear father has not. You then wear their skin and make a Ryk from one of their claws. Bears tend to treat Ratar warriors like other bears.
+To become a Ratar Warrior you must be the eldest son alive at the time of your bear mothers death or survive a battle which your bear father did not. You then wear their skin and make a Ryk from one of their claws. Bears tend to treat Ratar warriors like other bears.
 
-Pre*: Serk Zga, Strength •••• or Greater, Stamina ••• or Greater, must use a Ryk(Hand Claw) and Maul or Greatsword to gain this merits benefits.  
+Pre*: Serk Zga, Strength ••••, Stamina •••, must use a Ryk(Hand Claw) and either a Maul or Greatsword to gain this merits' benefits.  
 
 | Stunning Smash | (•) | You may choose to relinquish your defense for 2 turns and make one attack that makes an enemy you hit lose the ability to attack on their next turn. |
-| Ratar Hide | (••) | The act of rubbing on rocks and trees toughens up a Ratar Warrior. This grants them 1/1 Armour. |
-| Bear Toss | (•••) | Hold your attack action of your turn then make an apposed attack against an opponents melee attack with a plus 2 bonus. If you succeed than you end the opponents turn and have them pinned. |
-| Rake | (••••) | Burn a point of willpower to do aggravated damage with your claws when you have an enemy pinned. |
+| Ratar Hide | (••) | The act of rubbing on rocks and trees toughens up a Ratar Warrior. This grants them 1/1 Armor. |
+| Bear Toss | (•••) | Hold your attack action then make an apposed attack against an opponents melee attack with a plus 2 bonus. If you succeed than you end the opponents turn and have them pinned. |
+| Rake | (••••) | Burn a point of Willpower to do aggravated damage with your claws when you already have an enemy pinned. |
