@@ -18,7 +18,7 @@ Serk Zga descriptively name a male Ratar(Bear) that mates with their Ratar(Bear)
 
 * (Ru'ku) Red Sun a.k.a. Ranu Attributed with Summer and Battle
 * (Se'Lu) Blue Sun a.k.a. Selune Attributed with Winter and Sex
-* (Ru'Ne) White Moon a.k.a. Ruune' Attributed with Fall and Harvest
+* (Ru'Ne) White Moon a.k.a. Ruune Attributed with Fall and Harvest
 * (Lu'Mu) Black Moon a.k.a. Lemuule Attributed with Spring and Emotion
 * (Nac'Tu) Green Moon a.k.a. Naucta Attributed with Dreams and Guilt
 * (Se'Ru) Starmoon a.k.a. Seeraqui Attributed with Life and Spirits
