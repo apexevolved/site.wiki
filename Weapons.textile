@@ -5,6 +5,7 @@ h3. Knives and Daggers
 Knives have been used in combat for thousands of
 years.
 
+| Break Away Blade | 1(L) | 1 | 2 | • | D,A | O• | One time use. Blade stay in them dealing 1L per hour til remove with surgery. |
 | Moon Knife | 2(L) | 1 | 3 | • | D,A | O• | 9 again on targeted attacks* |  
 
 h3. Swords
