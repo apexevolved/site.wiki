@@ -53,9 +53,9 @@ even heads. Axes and hammers may not have required the
 finesse of a proper swordsman, but these brutal devices did
 not demand that level of grace to draw blood.
 
-| Moon-Ax | 3(L) | 3/N | 3 | •• | D,A | O• | Deals Aggravated damage to a kneeling or prone opponent. |
-| Arrgun | 3(L/B) | 3/N | 3 | •••• | D,A | O•• | Deals Aggravated damage to a kneeling or prone opponent. |
-| Moon-Ax | 3(L) | 3/N | 3 | •• | D,A | O• | Deals Aggravated damage to a kneeling or prone opponent. |
+| Moon-Ax* | 3(L) | 3/N | 3 | •• | D,A | O• | Deals Aggravated damage to a kneeling or prone opponent. |
+| Arrgun | 3(L/B) | 3/N | 10 | •••• | D,A | O•• | AP3 |
+| Urarg* | 3(B) | 3/N | 2 | ••• | D,A | O• | 9 Again quality |
 
 h3. Polearms 
 
