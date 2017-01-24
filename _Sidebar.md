@@ -11,6 +11,7 @@
 * [Effects of Gamma, Mana or Source](./Effects-of-Gamma,-Mana-or-Source,-The)
 * [Ego](./Ego)
 * [Firearms](./Firearms)
+* [Other Arms](./Other Arms)
 * [Legacies](./Legacies)
 * [Merits](./Merits)
 * [Morality](./Morality)
