@@ -19,4 +19,4 @@ Pre*: Serk Zga, Strength ••••, Stamina •••, must use a Ryk(Hand Cl
 | Stunning Smash | (•) | You may choose to relinquish your defense for 2 turns and make one attack that makes an enemy you hit lose the ability to attack on their next turn. |
 | Ratar Hide | (••) | The act of rubbing on rocks and trees toughens up a Ratar Warrior. This grants them 1/1 Armor. |
 | Bear Toss | (•••) | Hold your attack action then make an apposed attack against an opponents melee attack with a plus 2 bonus. If you succeed than you end the opponents turn and have them pinned. |
-| Rake | (••••) | Burn a point of Willpower to do aggravated damage with your claws when you already have an enemy pinned. |
+| Rake | (••••) | Burn a point of Willpower to do aggravated damage with your claws to an immobilized enemy. |
