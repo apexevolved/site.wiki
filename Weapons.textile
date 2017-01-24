@@ -19,7 +19,6 @@ but mostly as items of vanity or ceremony
 | *Type* | *Damage* | *Size* | *Durability* | *Cost* | *Availability* | *Import Cost* | *Notes* |
 | Moon Blade | 3(L) | 2 | 3 | ••| D,A | O• | +1 Damage from positions of height* |
 | Moon Knife | 2(L) | 1 | 3 | • | D,A | O• | 9 again on targeted attacks* |
-| Moon-Ax | 3(L) | 3/N | 3 | •• | D,A | O• | Deals Aggravated damage to a kneeling or prone opponent. |
 | Urrzu | 4(L) | 4/N | 3 | ••• | D,A | O• | 9 again quality and - 1 defense |
 | Whale Hook | 2(L) | 2/N | 3 | 2• | D,A | O• | Move an armored opponent at a penalty of -1 |
 
@@ -34,6 +33,20 @@ bones and crack heads
 
 | Re'donn | 4(B) | 4/N | 3 | ••• | D'A | O• | Take -1 to ignore a shield* |
 | Shard Hammer | 4(B) | 3/N | 5* | ••• | D | A••, O•• | One use. Reduces Diamond armor by 2 |
+
+h3. Axes and Hammers
+
+Axes and hammers were tools before they were weapons,
+but over time, their value in battle became clear. While generally
+unwieldy, axes and hammers could bring tremendous
+damage in the hands of the strong. Hammers could break
+bones and crumple armor, while axes could cleave through
+the vulnerable joints in mail suits, thus lopping off arms, legs,
+even heads. Axes and hammers may not have required the
+finesse of a proper swordsman, but these brutal devices did
+not demand that level of grace to draw blood.
+
+| Moon-Ax | 3(L) | 3/N | 3 | •• | D,A | O• | Deals Aggravated damage to a kneeling or prone opponent. |
 
 h3. Polearms 
 
