@@ -6,7 +6,7 @@ The Roa Are named as such because they worship the Roa bird as a holy messenger.
 
 ## Home Regions
 
-The Roa consider the Aga'Ro mountains in Salab to be their home land and holy land and defend it fiercely. 
+The Roa consider the Aga'Ro mountains in Salab to be their home land and holy land and defend it fiercely though these days you find them all across Salab. 
 
 * [Salab](./Salab)
 
