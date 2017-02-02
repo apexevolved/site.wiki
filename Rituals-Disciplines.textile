@@ -1,4 +1,4 @@
-Depending on where you are different Ritual Disciplines are available to you. Universal Disciplines however are always available for purchase. You generally have access to both Rituals from the world you live on and Universal Disciplines also. The storyteller get to chose however and they should always be consulted when selected from Disciplines. 
+Depending on where you are, different Ritual Disciplines are available to you. Universal Disciplines, however, are always available for purchase. You generally have access to both Rituals from the world you live on and Universal Disciplines. The storyteller, as always, has the final word.
 
 "Universal Disciplines":./Universal_Disciplines
 
@@ -6,7 +6,7 @@ Depending on where you are different Ritual Disciplines are available to you. Un
 
 "Zeraquia Specific Disciplines":./Zeraquia_Specific_Disciplines
 
-Rituals are performed in a plethora of ways in an even larger ever expansive group of ritual using of civilizations. The list of rituals and the specific ways that these different cultures perform their rituals are called disciplines. Which disciplines a player may choose to use, either their own or another's, is entirely up to the player. Each dot in a discipline grants a player a new ritual of there choosing that cannot exceed the number of dots they have in you have the chosen discipline. 
+Rituals are performed in a plethora of ways. Lists of rituals and the specific ways that they are used are called Disciplines. Each dot in a discipline grants a player a new ritual of their choosing that cannot exceed the number of dots they have in the chosen Discipline. 
 
 h3. Cost: 5 x dots
 
@@ -14,7 +14,7 @@ h2. Designing A Discipline
 
 *Describing A Discipline*
 
-First a player must describe the origins and style of the Discipline that she is trying to define. She must explain how the discipline started and who practices it now. This part is entirely art and is left up to the describer to decide. One does this by selecting a Source and a selection of Purviews.
+First a player must describe the origins and style of the Discipline that she is trying to define. She must explain how the discipline started and who practices it now. This part is entirely art and is left up to the describer to decide. One does this by selecting a Source and Burdens.
 
 *Discipline Source*
 
@@ -67,4 +67,4 @@ The Second thing a player must do when designing a Discipline is choosing at lea
 
 *Weaving a Discipline*
 
-To enable others to use and write new rituals into a Discipline you must first weave it into the Tapestry just like the rituals themselves. This costs either one point of a player's G,M,S or for a Ritual to be created and performed with an increased Purview cost of one and the cast length of this Ritual is increased by one.
+To enable others to use and write new rituals into a Discipline you must first weave it into the Tapestry just like the rituals themselves. This costs either one point of a player's G,M,S or for a Ritual to be created and performed with an increased Burden cost of one and the cast length of this Ritual is increased by one step.
