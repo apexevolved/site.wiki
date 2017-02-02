@@ -25,4 +25,4 @@ To Weave a ritual is to take a small part of oneself or another and sacrifice it
 
 h2. Cost
 
-Rituals cost 2 x dots when not involved in the creation of it.
+Ranks in the Ritualist Merit cost 2 x dots. Each dot bought this way allows the player to learn one ritual of the appropriate rank. Additional Rituals are bought at a cost of 2 x rank of ritual. The player can only buy Rituals whose rank is equal to or lesser than the number of dots they possess in the Ritualist Merit. If a player somehow gains a ritual that has a rank higher than their dots in Ritualist, they are unable to use it until they possess the required ranks.
