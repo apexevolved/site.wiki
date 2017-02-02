@@ -21,7 +21,7 @@ First a player need to determine the source of the rituals power. If the player 
 
 h2. Weave
 
-To Weave a ritual is to take a small part of oneself or another and sacrifice it in order to weave its effects into the Tapestry itself. When a ritualist wants to make a discipline they have created usable by others she must first weave it. Weaving a Ritual requires a roll equal to Occult + G,M,S + relevant power if applicable, and costs one dot of her G,M,S or a meaningful sacrifice. If the attempt fails the point of her G,M,S is lost. On a critical failure the weave succeeds but with a curse attached to it. The effects of this curse are determined by the storyteller. Only one Discipline can be weaved every 24 hours.
+To Weave a Discipline is to take a small part of oneself or another and sacrifice it in order to weave its effects into the Tapestry itself. When a ritualist wants to make a discipline they have created usable by others she must first weave it. Weaving a Ritual requires a roll equal to Occult + G,M,S + relevant power if applicable, and costs one dot of her G,M,S or a meaningful sacrifice. If the attempt fails the point of her G,M,S is lost. On a critical failure the weave succeeds but with a curse attached to it. The effects of this curse are determined by the storyteller. Only one Discipline can be weaved every 24 hours.
 
 h2. Cost
 
