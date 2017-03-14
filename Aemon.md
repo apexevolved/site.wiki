@@ -28,11 +28,11 @@ Genetic sexual attraction (GSA) is the action of or the propensity towards inces
 
 The Birthplace of the Aemon is Zylaga, though where Zylaga's borders lie have changed many times and are still changing. Can be found in their former territory as well in Araksool.
 
-* [Alliance of Araksool](./Alliance of Araksool)
+* [Alliance of Araksool](./Alliance-of-Araksool)
 * [Jartah](./Jartah)
-* [Old Zylaga War Zone](./Old Zylaga War Zone)
+* [Old Zylaga War Zone](./Old-Zylaga-War-Zone)
 * [Zylaga](./Zylaga)
-* [The train Authority Nation](./The train Authority Nation)
+* [The train Authority Nation](./The-train-Authority-Nation)
 
 ##Example Names 
 
