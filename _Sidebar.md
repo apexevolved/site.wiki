@@ -15,7 +15,7 @@
 * [Legacies](./Legacies)
 * [Merits](./Merits)
 * [Morality](./Morality)
-* [Other Rules](./Other Rules)
+* [Other Rules](./Other-Rules)
 * [Resistance](./Resistance)
 * [Templates](./Templates)  
 * [XP Cost](./XP-Cost) 
