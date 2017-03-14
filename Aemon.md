@@ -22,7 +22,7 @@ The Aemon people have committed some awful atrocities from genocide to covert ge
 
 Genetic sexual attraction (GSA) is the action of or the propensity towards incest between close relatives, such as siblings or half-siblings, a parent and offspring, or first and second cousins, they meet or know. Aemon tend to select mates who are like themselves, which is known as assortative mating or Thrjtzaga. (GSA) Counts as a permanent Derangement that you have from birth. This Derangement can be recovered from with either therapy or a large amount of time spent in other cultures. 
 
-## [Aemon Specific Merits](./Aemon Merits)   
+## [Aemon Specific Merits](./Aemon-Specific-Merits)   
 
 ## Home Regions
 
