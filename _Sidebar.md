@@ -1,6 +1,6 @@
 * [Wiki Home](./Home)
 * [Useful Links](./Useful-Links)
-* [Beta NDA](./Beta NDA)
+* [Beta NDA](./Beta-NDA)
 
 # Rules
 
@@ -23,14 +23,14 @@
 
 ## Powers
 
-* [Purchasing Powers](./Purchasing Powers) 
+* [Purchasing Powers](./Purchasing-Powers) 
 * [Use of Powers](./Use-of-Powers)
-* [Passive and Active Powers](./Passive and Active Powers)
+* [Passive and Active Powers](./Passive-and-Active-Powers)
 * [Endowments](./Endowments)
-* [Creating Rituals](./Creating Rituals)
-* [Ritual Disciplines](./Rituals Disciplines) 
-* [Signature Moves](./Signature Moves)
-* [Superhuman Benefits and Drawbacks](./Superhuman Benefits and Drawbacks)
+* [Creating Rituals](./Creating-Rituals)
+* [Ritual Disciplines](./Rituals-Disciplines) 
+* [Signature Moves](./Signature-Moves)
+* [Superhuman Benefits and Drawbacks](./Superhuman-Benefits-and-Drawbacks)
 
 ## Archetypes
 
