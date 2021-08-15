@@ -12,7 +12,7 @@
 
 * [Nauctice](./Nauctice)
 
-* [Church of Aemon](./Church of Aemon)
+* [Church of Aemon](./Church_of)_Aemon)
 
 * [Rohgna](./Rohgna)
 
