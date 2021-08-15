@@ -4,7 +4,7 @@
 
 * [Demarah](./Demarah)
 
-* [The Rede](./The Rede)
+* [The Rede](./The_Rede)
 
 * [Araksool](./Araksool)
 
